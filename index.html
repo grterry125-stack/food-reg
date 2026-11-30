@@ -168,12 +168,19 @@ function saveCustom(){try{localStorage.setItem("kw_custom",JSON.stringify(CUSTOM
 function has(t,k){return t.toLowerCase().indexOf(k.toLowerCase())>=0}
 function kwTerms(){var o=[];KWL.forEach(function(k){if(SEL[k])o.push(k)});CUSTOM.forEach(function(c){if(SEL[c])o.push(c)});
 if(o.length)return o;return ALLKW?KWL.concat(CUSTOM):[]}
-function kwRender(){var rows=KWL.map(function(k,i){return{k:k,i:i,c:LIVE.filter(function(d){return has(d.title,k)}).length}});
-rows.sort(function(a,b){return b.c-a.c||a.i-b.i});var h="";
-rows.forEach(function(r){if(r.c||SHOWZERO||SEL[r.k])h+='<button class="chip" data-kw="'+r.i+'" aria-pressed="'+(!!SEL[r.k])+'">'+esc(r.k)+' ('+r.c+')</button>'});
-CUSTOM.forEach(function(c,i){h+='<span class="kwc"><button class="chip" data-kc="'+i+'" aria-pressed="'+(!!SEL[c])+'">'+esc(c)+' ('+LIVE.filter(function(d){return has(d.title,c)}).length+')</button><button class="chip" data-kx="'+i+'" aria-label="移除 '+esc(c)+'">✕</button></span>'});
+var KWC={key:"",rows:[],cust:[],all:0};
+function kwCache(){var key=LIVE.length+"|"+CUSTOM.join(",");if(KWC.key===key)return;
+var lo=LIVE.map(function(d){return d.title.toLowerCase()});
+function count(k){var kk=k.toLowerCase(),n=0;for(var x=0;x<lo.length;x++)if(lo[x].indexOf(kk)>=0)n++;return n}
+KWC.rows=KWL.map(function(k,i){return{k:k,i:i,c:count(k)}});KWC.rows.sort(function(a,b){return b.c-a.c||a.i-b.i});
+KWC.cust=CUSTOM.map(function(c){return count(c)});
+var kl=KWL.map(function(k){return k.toLowerCase()}),all=0;for(var x=0;x<lo.length;x++){for(var y=0;y<kl.length;y++){if(lo[x].indexOf(kl[y])>=0){all++;break}}}
+KWC.all=all;KWC.key=key}
+function kwRender(){kwCache();var h="";
+KWC.rows.forEach(function(r){if(r.c||SHOWZERO||SEL[r.k])h+='<button class="chip" data-kw="'+r.i+'" aria-pressed="'+(!!SEL[r.k])+'">'+esc(r.k)+' ('+r.c+')</button>'});
+CUSTOM.forEach(function(c,i){h+='<span class="kwc"><button class="chip" data-kc="'+i+'" aria-pressed="'+(!!SEL[c])+'">'+esc(c)+' ('+KWC.cust[i]+')</button><button class="chip" data-kx="'+i+'" aria-label="移除 '+esc(c)+'">✕</button></span>'});
 $("kw").innerHTML=h;$("kwall").setAttribute("aria-pressed",String(ALLKW));
-$("kwall").textContent="符合關鍵字清單（"+LIVE.filter(function(d){return KWL.some(function(k){return has(d.title,k)})}).length+" 則）"}
+$("kwall").textContent="符合關鍵字清單（"+KWC.all+" 則）"}
 function kwMatch(title){var lt=title.toLowerCase(),r=[];KWL.concat(CUSTOM).forEach(function(k){var i=lt.indexOf(k.toLowerCase());if(i>=0&&!r.some(function(x){return x.k===k}))r.push({k:k,i:i})});
 r.sort(function(a,b){return a.i-b.i||b.k.length-a.k.length});return r.map(function(x){return x.k})}
 function kwLine(m){return m.length?'<div class="meta"><span>關鍵字：</span>'+m.map(function(k){return'<span class="tag">'+esc(k)+'</span>'}).join("")+'</div>':'<div class="meta"><span>關鍵字：無關鍵字</span></div>'}
