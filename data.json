@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:46",
+ "updated": "2026-11-30 18:20",
  "schema": 2,
  "moj_bad": [],
  "moj_cooldown_until": "",
@@ -12,7 +12,8 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-30"
  ],
  "items": [
   {
@@ -33,6 +34,466 @@
    "dept": "全國法規資料庫",
    "title": "修正「臺中市市有非公用土地設定地上權作業要點」第七點、第九點，並自即日生效，請查照。",
    "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200755",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169813",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "客家委員會",
+   "title": "客家委員會令：修正「客家委員會臺灣客語語音資料庫應用程式介面管理要點」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169813&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169813",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "客家委員會",
+   "title": "客家委員會令：修正「客家委員會臺灣客語語音資料庫應用程式介面管理要點」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169813&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169803",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "內政部",
+   "title": "內政部公告：預告「營建土石方再生利用管理辦法」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169803&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169803",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "內政部",
+   "title": "內政部公告：預告「營建土石方再生利用管理辦法」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169803&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169800",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "內政部",
+   "title": "內政部公告：預告「營建事業再生資源再生利用管理辦法」修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169800&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169800",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "內政部",
+   "title": "內政部公告：預告「營建事業再生資源再生利用管理辦法」修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169800&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169789",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "內政部移民署",
+   "title": "內政部移民署對大陸地區人民史濤廢止停留許可並註銷多次入出境許可證處分書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169789&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169791",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "內政部移民署",
+   "title": "內政部移民署對HO VAN HAI等37人廢止居留許可並註銷外僑居留證處分書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169791&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169808",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "內政部",
+   "title": "內政部函：更正第032卷第211期本部115年11月16日台內地字第1150264804號令「地政士專業訓練機關構學校團體認可辦法」第7條及第14條修正條文如勘誤表",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169808&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169805",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "法務部",
+   "title": "法務部公告：預告「法務部主管政府捐助財團法人監督辦法」第12條及第5條附件1、第6條附件2修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169805&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169805",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "法務部",
+   "title": "法務部公告：預告「法務部主管政府捐助財團法人監督辦法」第12條及第5條附件1、第6條附件2修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169805&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169806",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "經濟部",
+   "title": "經濟部令：修正「再生能源憑證實施辦法」部分條文",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169806&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169806",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "經濟部",
+   "title": "經濟部令：修正「再生能源憑證實施辦法」部分條文",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169806&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169807",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "經濟部",
+   "title": "經濟部令：修正「再生能源發電設備設置管理辦法」部分條文",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169807&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169807",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "經濟部",
+   "title": "經濟部令：修正「再生能源發電設備設置管理辦法」部分條文",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169807&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169815",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "經濟部",
+   "title": "經濟部公告：預告「中華民國一百十六年度再生能源電能躉購費率及其計算公式」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169815&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169815",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "經濟部",
+   "title": "經濟部公告：預告「中華民國一百十六年度再生能源電能躉購費率及其計算公式」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169815&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169797",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "經濟部智慧財產局",
+   "title": "經濟部智慧財產局公告：公告「辦理智慧財產權交流及協助產業創新活動」之補助資格條件及補助比率",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169797&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169802",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "文化部",
+   "title": "文化部令：修正「國際藝術節慶展演提升計畫補助作業要點」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169802&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169802",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "文化部",
+   "title": "文化部令：修正「國際藝術節慶展演提升計畫補助作業要點」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169802&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169809",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "交通部公路局高雄區監理所",
+   "title": "交通部公路局高雄區監理所對尤○南等146件公路使用養護安全管理費催繳通知書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169809&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169811",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "交通部公路局臺北市區監理所",
+   "title": "交通部公路局臺北市區監理所對職業汽車駕駛人徐亨職業汽車駕駛執照逾審1個月舉發通知單公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169811&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169810",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "交通部公路局臺北市區監理所",
+   "title": "交通部公路局臺北市區監理所對職業汽車駕駛人王志倫職業汽車駕駛執照逾審1年舉發通知單公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169810&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169795",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "行政院公共工程委員會",
+   "title": "行政院公共工程委員會公告：核准行人工程顧問股份有限公司申請換發工程技術顧問公司登記證，並變更登記事項之公司所在地",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169795&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169793",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "行政院公共工程委員會",
+   "title": "行政院公共工程委員會公告：核准天成技術顧問有限公司申請換發工程技術顧問公司登記證，並變更登記事項之營業範圍之科別",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169793&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169796",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "行政院公共工程委員會",
+   "title": "行政院公共工程委員會公告：核准億九工程顧問有限公司申請核發工程技術顧問公司登記證",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169796&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169794",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "行政院公共工程委員會",
+   "title": "行政院公共工程委員會公告：核准建竹工程顧問有限公司申請換發工程技術顧問公司登記證，並變更登記事項之董事長或代表人姓名及身分證統一編號",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169794&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169801",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "農業部",
+   "title": "農業部公告：公告屏東縣長治鄉、九如鄉及枋寮鄉為辦理香蕉及蓮霧115年薔琵颱風農業天然災害低利貸款地區",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169801&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169798",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "農業部",
+   "title": "農業部公告：公告屏東縣長治鄉、九如鄉及枋寮鄉為辦理香蕉及蓮霧115年薔琵颱風農業天然災害現金救助地區",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169798&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169788",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "農業部",
+   "title": "農業部公告：解除臺南市東山區及楠西區編號第2024號土砂捍止保安林一部面積2.058099公頃，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169788&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169804",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "勞動部",
+   "title": "勞動部令：修正「技術士技能檢定規費收費標準」第5條、第9條條文及第6條附表",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169804&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169804",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "勞動部",
+   "title": "勞動部令：修正「技術士技能檢定規費收費標準」第5條、第9條條文及第6條附表",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169804&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169799",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "勞動部",
+   "title": "勞動部令：修正「勞工職業災害保險預防職業病健康檢查及健康追蹤檢查辦法」第13條條文及第2條附表1、附表2",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169799&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:gz-gazette-169799",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-11-30",
+   "dept": "勞動部",
+   "title": "勞動部令：修正「勞工職業災害保險預防職業病健康檢查及健康追蹤檢查辦法」第13條條文及第2條附表1、附表2",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169799&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169812",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "衛生福利部中央健康保險署",
+   "title": "衛生福利部中央健康保險署對張○杰等被保險人積欠全民健康保險保險費暨滯納金繳款單公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169812&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "gazette:gazette-169790",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-11-30",
+   "dept": "勞動部",
+   "title": "勞動部對附表所列之應受送達人應負擔繳納行蹤不明外國人收容及遣返費用處分函公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169790&log=detailLog",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200758",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "勞動部令：修正「勞工職業災害保險預防職業病健康檢查及健康追蹤檢查辦法」第13條條文及第2條附表1、附表2",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200758",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200759",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "內政部公告：預告「營建事業再生資源再生利用管理辦法」修正草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200759",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200760",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "文化部令：修正「國際藝術節慶展演提升計畫補助作業要點」，自即日生效",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200760",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200761",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "內政部公告：預告「營建土石方再生利用管理辦法」草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200761",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200762",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "勞動部令：修正「技術士技能檢定規費收費標準」第5條、第9條條文及第6條附表",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200762",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200763",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "法務部公告：預告「法務部主管政府捐助財團法人監督辦法」第12條及第5條附件1、第6條附件2修正草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200763",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200764",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "經濟部令：修正「再生能源憑證實施辦法」部分條文",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200764",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200765",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "經濟部令：修正「再生能源發電設備設置管理辦法」部分條文",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200765",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200766",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "客家委員會令：修正「客家委員會臺灣客語語音資料庫應用程式介面管理要點」，自即日生效",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200766",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200767",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-11-30",
+   "dept": "全國法規資料庫",
+   "title": "經濟部公告：預告「中華民國一百十六年度再生能源電能躉購費率及其計算公式」草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200767",
    "dl": null
   },
   {
@@ -7576,6 +8037,36 @@
    "dl": null
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199864",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-23",
+   "dept": "全國法規資料庫",
+   "title": "修正高級中等教育法條文",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199864",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199863",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-23",
+   "dept": "全國法規資料庫",
+   "title": "修正大學法條文",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199863",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199861",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-23",
+   "dept": "全國法規資料庫",
+   "title": "增訂、刪除並修正能源管理法條文",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199861",
+   "dl": null
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200262",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -7636,6 +8127,16 @@
    "dl": null
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199858",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-22",
+   "dept": "全國法規資料庫",
+   "title": "「臺中市政府勞工局對民間團體及個人補（捐）助經費處理原則」自即日停止適用，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199858",
+   "dl": null
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200261",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -7683,6 +8184,36 @@
    "dept": "全國法規資料庫",
    "title": "修正「臺中市臺中都會區大眾捷運系統土地開發權益分配審議委員會設置要點」第六點、第八點，並自即日生效，請查照轉知。",
    "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199891",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199859",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-21",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府消防局115年9月21日新北消民字第1151887600號函:修正「新北市義勇消防總隊人員內部及勤務管理要點」，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199859",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199848",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-21",
+   "dept": "全國法規資料庫",
+   "title": "修正「臺中市就業服務處員工職場霸凌防治申訴及調查處理要點」，並自115年9月13日生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199848",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199839",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-21",
+   "dept": "全國法規資料庫",
+   "title": "修正「國有非公用財產產籍管理作業程序」第十三點附件 九，並自即日生效",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199839",
    "dl": null
   },
   {
@@ -7736,6 +8267,36 @@
    "dl": null
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199841",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-18",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市殯葬服務業評鑑及獎勵辦法」部分條文。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199841",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199840",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-18",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市殯葬設施查核評鑑及獎勵辦法」第二條、第七條、第九條。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199840",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199809",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-18",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府消防局消防勤務細部實施要點」第九點附件三、第十二點附件四。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199809",
+   "dl": null
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199964",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -7766,6 +8327,76 @@
    "dl": null
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199838",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "公務人員保障暨培訓委員會令：修正「公務人員保障暨培訓委員會處務規程」",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199838",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199837",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "公務人員保障暨培訓委員會令：修正「公務人員保障暨培訓委員會編制表」",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199837",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199836",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市食品安全管理自治條例」部分條文。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199836",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199808",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府交通局115年9月17日新北交營字第1151863060號函:修正「新北市政府交通局租用民間拖吊車及保管場地管理規定」第5點、第16點，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199808",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199791",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "「嘉義市政府內部控制推動及督導小組設置要點」自即日停止適用。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199791",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199790",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "「嘉義市政府內部控制稽核小組設置要點」自即日停止適用。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199790",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199788",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-17",
+   "dept": "全國法規資料庫",
+   "title": "訂定「嘉義市政府內部控制監督作業要點」，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199788",
+   "dl": null
+  },
+  {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31733",
    "k": "fda",
    "sn": "食藥署公告",
@@ -7773,6 +8404,86 @@
    "dept": "衛生福利部・食品藥物管理署",
    "title": "公告「ICH M12：藥物交互作用研究指引(Drug Interaction Studies)」及「ICH M12：藥物交互作用研究指引問答集(Drug Interaction Studies Q&As)」。",
    "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31733",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199862",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-16",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年9月16日新北府教國字第1151760404號令:修正「新北市所屬國民小學教職員員額編制基準」第2點，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199862",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199770",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-16",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年9月16日新北府法規字第11517811421號令:修正「新北市各區戶政事務所組織規程」名稱為「新北市各戶政事務所組織規程」，並修正全文。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199770",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199769",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-16",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年9月16日新北府法規字第1151781142號令:修正「新北市政府民政局組織規程」部分條文。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199769",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199768",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-16",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年9月16日新北府法規字第1151713446號令:修正「新北市空氣污染防制基金收支保管及運用辦法」第1條、第4條、第7條。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199768",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199792",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-15",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府殯葬管理所組織規程」，名稱並修正為「桃園市政府殯葬管理處組織規程」。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199792",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199789",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-15",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府民政局組織規程」第三條、第八條、第十四條。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199789",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199787",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-15",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市各區公所組織規程」第四條、第十七條。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199787",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199786",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-15",
+   "dept": "全國法規資料庫",
+   "title": "修正「臺中市政府教育局軍訓教官人事評審會設置要點」，並自即日起生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199786",
    "dl": null
   },
   {
@@ -7793,6 +8504,46 @@
    "dept": "全國法規資料庫",
    "title": "修正「臺北市國民小學教職員員額編制基準」",
    "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199946",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199860",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-14",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年9月14日新北府勞組字第1151736255號令:廢止「新北市政府失業勞工子女生活扶助補助要點」，並自115年10月1日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199860",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199810",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-14",
+   "dept": "全國法規資料庫",
+   "title": "修訂「臺中市新社區獎學金設置及實施要點」，並自即日起生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199810",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199793",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-14",
+   "dept": "全國法規資料庫",
+   "title": "修正「雲林縣政府編制表」，並自中華民國一百十五年十月一日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199793",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199771",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-13",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市弱勢兒童及少年生活扶助與托育及醫療費用補助辦法」，名稱並修正為「桃園市弱勢兒童及少年生活扶助與醫療費用補助辦法」。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199771",
    "dl": null
   },
   {
@@ -7843,6 +8594,16 @@
    "dept": "全國法規資料庫",
    "title": "修正「臺北市天然氣輸儲設備洩漏處理標準作業流程」",
    "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199960",
+   "dl": null
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199767",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-09-09",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府工務局115年9月9日新北工施字第11517998831號令:訂定「新北市政府工務局辦理土石方資源處理場設置管理要點」，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199767",
    "dl": null
   },
   {
