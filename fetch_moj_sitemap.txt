@@ -140,7 +140,8 @@ def read_item(u, tries=3):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=30)      # 每次最多讀幾則網站地圖裡「新的」訊息
-    ap.add_argument("--probe", type=int, default=40)      # 每次最多往後探幾個新編號（網站地圖更新比較慢，用來補最新的）
+    ap.add_argument("--probe", type=int, default=60)
+    ap.add_argument("--gap", type=int, default=20)        # 連續讀不到幾個編號才當作已經到最新（編號中間可能有空缺）      # 每次最多往後探幾個新編號（網站地圖更新比較慢，用來補最新的）
     ap.add_argument("--delay", type=float, default=5.0)
     ap.add_argument("--debug", action="store_true")
     a = ap.parse_args()
@@ -188,7 +189,7 @@ def main():
     if not aborted and a.probe > 0:
         top = max([msgid(u) for u in have] + [x["msgid"] for x in items] + [0])
         miss, n, errs = 0, top, 0
-        while probed < a.probe and miss < 8 and top:
+        while probed < a.probe and miss < a.gap and top:
             n += 1; probed += 1
             u = f"{BASE}/News/NewsDetail.aspx?msgid={n}"
             if not allowed(u, rules): break
@@ -201,7 +202,8 @@ def main():
                 miss = 0; items.append(it)
             else:
                 miss += 1
-        print(f"往後探 {probed} 個新編號（從 {top + 1} 開始），讀到 {sum(1 for x in items if x['msgid'] > top)} 則")
+        newer = sorted(x["msgid"] for x in items if x["msgid"] > top)
+        print(f"往後探 {probed} 個新編號（從 {top + 1} 開始，連續 {a.gap} 個讀不到才停），讀到 {len(newer)} 則：{newer[:20]}")
 
     os.makedirs("out", exist_ok=True)
     json.dump({"fetched_at": datetime.now().isoformat(timespec="seconds"),
