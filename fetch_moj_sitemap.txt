@@ -113,7 +113,7 @@ def msgid(u):
     m = re.search(r"msgid=(\d+)", u, re.I) or re.search(r"(\d+)\s*$", u)
     return int(m[1]) if m else 0
 
-STATS = {"ok": 0, "sys": 0, "err": 0}
+STATS = {"ok": 0, "sys": 0, "err": 0, "old": 0}
 DATE_RE = r"(?:公\(發\)布日期|發文日期)[：: \n]*(\d{2,4}[-./]\d{1,2}[-./]\d{1,2})"
 
 def read_item(u, tries=3):
@@ -126,6 +126,9 @@ def read_item(u, tries=3):
         return None, "err"
     body = "\n".join(p.t)
     title = re.sub(r"\s*[-－]\s*全國法規資料庫.*$", "", p.title or "").strip()
+    if "超過一年" in body[:400]:                      # 「資料已超過一年，只顯示最近一年」＝過期的舊訊息，不是被限制
+        STATS["old"] += 1
+        return None, "old"
     if "系統訊息" in title or "系統訊息" in body[:30] or not title:
         print(f"[略過] {u}\n       頁面內容：{' '.join(body.split())[:160]}")
         STATS["sys"] += 1
@@ -150,13 +153,13 @@ def main():
     by_mod = sorted(pairs, key=lambda u: pairs[u], reverse=True)         # 最近有更新的
     have = known_urls()
     todo, seen = [], set()
-    for u in [x for pair in zip(by_id, by_mod) for x in pair]:          # 兩種排序交錯取
+    for u in by_id:                                                    # 只依編號由新到舊（地圖裡有「最近有更新」但其實已過期的舊訊息，不能拿來排序）
         if u not in have and u not in seen:
             seen.add(u); todo.append(u)
     todo = todo[:a.limit]
     print(f"網站地圖共 {len(by_id)} 則訊息，已蒐集 {len(have)} 則，本次讀取新的 {len(todo)} 則")
 
-    items, bad, streak, estreak = [], [], 0, 0
+    items, bad, olds, streak, estreak = [], [], [], 0, 0
     aborted = False
     for u in todo:
         if not allowed(u, rules): continue
@@ -169,7 +172,9 @@ def main():
                 aborted = True; break
             continue
         estreak = 0
-        if st == "ok":
+        if st == "old":
+            olds.append(u)
+        elif st == "ok":
             streak = 0; items.append(it)
         elif st == "sys":
             streak += 1
@@ -200,9 +205,9 @@ def main():
 
     os.makedirs("out", exist_ok=True)
     json.dump({"fetched_at": datetime.now().isoformat(timespec="seconds"),
-               "source": "全國法規資料庫（法務部）最新訊息", "total": len(items), "food_related": items, "bad": bad},
+               "source": "全國法規資料庫（法務部）最新訊息", "total": len(items), "food_related": items, "bad": bad + olds},
               open("out/moj_news_food.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"讀取 {len(items)} 則 → out/moj_news_food.json（成功 {STATS['ok']}、系統訊息 {STATS['sys']}、連線失敗 {STATS['err']}）")
+    print(f"讀取 {len(items)} 則 → out/moj_news_food.json（成功 {STATS['ok']}、過期 {STATS['old']}、系統訊息 {STATS['sys']}、連線失敗 {STATS['err']}）")
     if STATS["err"] and not STATS["ok"]:
         print("全部都連線失敗，疑似被網站暫時限制，請等幾個小時、不要手動連續執行。")
     for i in sorted(items, key=lambda x: x["msgid"], reverse=True)[:10]: print(" -", i["msgid"], i["date"], i["title"][:36])
