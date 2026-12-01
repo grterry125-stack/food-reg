@@ -135,7 +135,8 @@ def read_item(u, tries=3):
         return None, "sys"
     STATS["ok"] += 1
     d = re.search(DATE_RE, body) or re.search(r"(\d{2,4}[-./]\d{1,2}[-./]\d{1,2})", body)
-    return {"title": title, "url": u, "msgid": msgid(u), "date": d.group(1) if d else "", "body": body[:3000]}, "ok"
+    cm = re.search(r"(?:類別|異動類別|訊息類別)[：: ]*(法律|法規命令|行政規則|地方法規|法規草案)", body) or re.search(r"(法律|法規命令|行政規則|地方法規|法規草案)", body[:600])
+    return {"title": title, "url": u, "msgid": msgid(u), "date": d.group(1) if d else "", "cat": cm.group(1) if cm else "", "body": body[:3000]}, "ok"
 
 def main():
     ap = argparse.ArgumentParser()

@@ -31,9 +31,9 @@ items = {i["uid"]: i for i in old.get("items", []) if i.get("uid") and i.get("k"
 bad = set(old.get("moj_bad", []))
 gazette_done = set(old.get("gazette_done", [])) if old.get("schema") == 2 else set()
 
-def put(k, sn, id_, date, dept, title, url, dl=None):
+def put(k, sn, id_, date, dept, title, url, dl=None, mc=""):
     uid = f"{k}:{id_}"
-    items[uid] = {"uid": uid, "k": k, "sn": sn, "date": date, "dept": dept, "title": title, "url": url, "dl": dl}
+    items[uid] = {"uid": uid, "k": k, "sn": sn, "date": date, "dept": dept, "title": title, "url": url, "dl": dl, "mc": mc}
 
 for i in load("out/mohw_items.json").get("all_new", []):
     if i.get("source_feed") not in FEEDS:
@@ -50,8 +50,9 @@ for i in gz.get("items", []):
     # 所以把公報裡同類型（法規、行政規則、法規草案預告）的項目，也列在全國法規資料庫之下，並標明「依公報補入」。
     ty = i.get("type") or ""
     if ty in MOJ_TYPES or (ty == "公告及送達" and "預告" in i["title"] and "草案" in i["title"]):
+        mc = "行政規則" if ty == "行政規則" else ("法規命令" if ty == "法規" else "法規草案")
         put("moj", "全國法規資料庫最新訊息（中央機關，依公報補入）", "gz-" + str(i["id"]), i["date"], i["dept"],
-            i["title"], i["url"], i.get("deadline"))
+            i["title"], i["url"], i.get("deadline"), mc)
 
 for i in load("out/moalaw_items.json").get("items", []):
     put("moalaw", "農業部主管法規", i["id"], i["date"], "農業部", i["title"], i["url"], i.get("dl"))
@@ -62,7 +63,7 @@ for i in load("out/lawsites_items.json").get("items", []):
 for i in load("moj_manual.json").get("items", []):      # 在自己電腦上執行後上傳的全國法規資料庫資料
     if (i.get("title") or "").strip() in JUNK:
         continue
-    put("moj", "全國法規資料庫最新訊息", i["url"], norm_date(i.get("date")), "全國法規資料庫", i["title"], i["url"])
+    put("moj", "全國法規資料庫最新訊息", i["url"], norm_date(i.get("date")), "全國法規資料庫", i["title"], i["url"], None, i.get("cat", ""))
 
 for i in load("out/dep_items.json").get("items", []):
     put("tcm", "中醫藥司公告訊息", i["id"], i["date"], "衛生福利部・中醫藥司", i["title"], i["url"])
@@ -79,9 +80,9 @@ for i in moj.get("food_related", []):
     if (i.get("title") or "").strip() in JUNK:
         continue
     put("moj", "全國法規資料庫最新訊息", i["url"], norm_date(i.get("date")) or norm_date(i.get("lastmod")),
-        "全國法規資料庫", i["title"], i["url"])
+        "全國法規資料庫", i["title"], i["url"], None, i.get("cat", ""))
 
 rows = sorted(items.values(), key=lambda x: (x.get("date") or ""), reverse=True)[:8000]
 tw = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
-json.dump({"updated": tw, "schema": 2, "schema": 2, "moj_bad": sorted(bad)[-3000:], "moj_cooldown_until": moj_cool, "gazette_done": sorted(gazette_done)[-400:], "items": rows}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump({"updated": tw, "schema": 2, "moj_bad": sorted(bad)[-3000:], "moj_cooldown_until": moj_cool, "gazette_done": sorted(gazette_done)[-400:], "items": rows}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"共 {len(rows)} 則，更新時間 {tw}")
