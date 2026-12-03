@@ -17,7 +17,7 @@ import socket
 import argparse, html, json, os, re, time, urllib.request
 from datetime import datetime
 from html.parser import HTMLParser
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
 
 _orig_getaddrinfo = socket.getaddrinfo
 socket.getaddrinfo = lambda host, port, family=0, *a, **k: _orig_getaddrinfo(host, port, socket.AF_INET, *a, **k)   # 只用 IPv4，避免 IPv6 造成的誤導錯誤
@@ -105,9 +105,27 @@ def known_urls():
     """讀專案裡已有的 data.json，找出全國法規資料庫已蒐集過的網址，下次就不用重抓。"""
     try:
         d = json.load(open("data.json", encoding="utf-8"))
-        return {x["url"] for x in d.get("items", []) if x.get("k") == "moj"} | set(d.get("moj_bad", []))
+        return {x.get("nd") or x["url"] for x in d.get("items", []) if x.get("k") == "moj" and x.get("lk")} | set(d.get("moj_bad", []))
     except Exception:
         return set()
+
+SKIP_HOST = ("facebook", "twitter", "line.me", "plurk", "google", "moda.gov.tw", "accessibility", "w3.org", "adobe.com", "microsoft.com")
+
+def find_links(page, base):
+    """找出內文頁裡指向「原始公告／法規頁面」的連結（排除網站自己的導覽列、頁尾與社群連結）。"""
+    out = []
+    for m in re.finditer(r'<a\b[^>]*?href\s*=\s*["\']([^"\']+)["\']', page, re.I):
+        href = html.unescape(m.group(1)).strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:")):
+            continue
+        full = urljoin(base, href); host = urlparse(full).netloc.lower()
+        if (host == urlparse(base).netloc.lower() or host in ("law.moj.gov.tw", "www.moj.gov.tw", "moj.gov.tw")) \
+                and "LawAll" not in full and "LawSingle" not in full:
+            continue                                   # 網站自己的導覽列、頁尾連結不要（國家法律頁 LawAll 除外）
+        if any(b in host for b in SKIP_HOST) or full in out:
+            continue
+        out.append(full)
+    return out
 
 def msgid(u):
     m = re.search(r"msgid=(\d+)", u, re.I) or re.search(r"(\d+)\s*$", u)
@@ -119,7 +137,8 @@ DATE_RE = r"(?:公\(發\)布日期|發文日期)[：: \n]*(\d{2,4}[-./]\d{1,2}[-
 def read_item(u, tries=3):
     """讀一則訊息頁。回傳 (項目, 狀態)；狀態：ok／sys（系統訊息或查無資料）／err（連線失敗）"""
     try:
-        p = Text(); p.feed(get(u, tries=tries))
+        raw = get(u, tries=tries)
+        p = Text(); p.feed(raw)
     except Exception as e:
         print(f"[連線失敗] {u}\n       原因：{e}")
         STATS["err"] += 1
@@ -136,11 +155,13 @@ def read_item(u, tries=3):
     STATS["ok"] += 1
     d = re.search(DATE_RE, body) or re.search(r"(\d{2,4}[-./]\d{1,2}[-./]\d{1,2})", body)
     cm = re.search(r"(?:類別|異動類別|訊息類別)[：: ]*(法律|法規命令|行政規則|地方法規|法規草案)", body) or re.search(r"(法律|法規命令|行政規則|地方法規|法規草案)", body[:600])
-    return {"title": title, "url": u, "msgid": msgid(u), "date": d.group(1) if d else "", "cat": cm.group(1) if cm else "", "body": body[:3000]}, "ok"
+    links = find_links(raw, u)
+    return {"title": title, "url": u, "msgid": msgid(u), "date": d.group(1) if d else "", "cat": cm.group(1) if cm else "",
+            "link": links[0] if links else "", "links": links[:6], "body": body[:3000]}, "ok"
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int, default=30)      # 每次最多讀幾則網站地圖裡「新的」訊息
+    ap.add_argument("--limit", type=int, default=80)      # 每次最多讀幾則網站地圖裡「新的」訊息
     ap.add_argument("--probe", type=int, default=60)
     ap.add_argument("--gap", type=int, default=20)        # 連續讀不到幾個編號才當作已經到最新（編號中間可能有空缺）      # 每次最多往後探幾個新編號（網站地圖更新比較慢，用來補最新的）
     ap.add_argument("--delay", type=float, default=5.0)
@@ -178,6 +199,8 @@ def main():
             olds.append(u)
         elif st == "ok":
             streak = 0; items.append(it)
+            if len(items) <= 3:                       # 前 3 則把找到的連結印出來，方便確認抓得對不對
+                print(f"  [連結檢查] {it['title'][:30]} → 官方連結：{it['link'] or '（沒找到）'}；頁面上所有候選：{it['links']}")
         elif st == "sys":
             streak += 1
             if streak >= 3:

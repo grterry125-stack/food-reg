@@ -31,9 +31,9 @@ items = {i["uid"]: i for i in old.get("items", []) if i.get("uid") and i.get("k"
 bad = set(old.get("moj_bad", []))
 gazette_done = set(old.get("gazette_done", [])) if old.get("schema") == 2 else set()
 
-def put(k, sn, id_, date, dept, title, url, dl=None, mc=""):
+def put(k, sn, id_, date, dept, title, url, dl=None, mc="", url2=None, nd=None, lk=0):
     uid = f"{k}:{id_}"
-    items[uid] = {"uid": uid, "k": k, "sn": sn, "date": date, "dept": dept, "title": title, "url": url, "dl": dl, "mc": mc}
+    items[uid] = {"uid": uid, "k": k, "sn": sn, "date": date, "dept": dept, "title": title, "url": url, "dl": dl, "mc": mc, "url2": url2, "nd": nd, "lk": lk}
 
 for i in load("out/mohw_items.json").get("all_new", []):
     if i.get("source_feed") not in FEEDS:
@@ -80,7 +80,8 @@ for i in moj.get("food_related", []):
     if (i.get("title") or "").strip() in JUNK:
         continue
     put("moj", "全國法規資料庫最新訊息", i["url"], norm_date(i.get("date")) or norm_date(i.get("lastmod")),
-        "全國法規資料庫", i["title"], i["url"], None, i.get("cat", ""))
+        "全國法規資料庫", i.get("title"), (i.get("link") or i["url"]), None, i.get("cat", ""),
+        (i["url"] if i.get("link") else None), i["url"], 1)
 
 rows = sorted(items.values(), key=lambda x: (x.get("date") or ""), reverse=True)[:8000]
 tw = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
