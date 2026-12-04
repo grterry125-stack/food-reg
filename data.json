@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 18:28",
+ "updated": "2026-12-04 21:36",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -11658,7 +11658,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200202",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "mof:gazette-168996",
@@ -11792,7 +11792,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200185",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "mof:gazette-168973",
@@ -11890,7 +11890,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200186",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200184",
@@ -11904,7 +11904,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200184",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200166",
@@ -11918,7 +11918,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200166",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200165",
@@ -11932,7 +11932,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200165",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200356",
@@ -12016,7 +12016,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200167",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200147",
@@ -12030,7 +12030,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200147",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=5072&id=31778",
@@ -12139,7 +12139,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200146",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moenv:lawsite-moenv-44215",
@@ -12177,7 +12177,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200201",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200122",
@@ -12191,7 +12191,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200122",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "mof:gazette-168871",
@@ -12219,7 +12219,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200135",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200134",
@@ -12233,7 +12233,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200134",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200107",
@@ -12247,7 +12247,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200107",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "tcm:88174",
@@ -12275,7 +12275,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200200",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200106",
@@ -12289,7 +12289,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200106",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200090",
@@ -12303,7 +12303,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200090",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "mof:gazette-168799",
@@ -12383,7 +12383,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200066",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31744",
@@ -12439,7 +12439,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200187",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200133",
@@ -12453,7 +12453,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200133",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200128",
@@ -12467,7 +12467,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200128",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200081",
@@ -12481,7 +12481,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200081",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200062",
@@ -12495,7 +12495,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200062",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200061",
@@ -12509,7 +12509,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200061",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31742",
@@ -12593,7 +12593,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200127",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200126",
@@ -12607,7 +12607,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200126",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200048",
@@ -12621,7 +12621,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200048",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=5072&id=31739",
@@ -12691,7 +12691,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200091",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200080",
@@ -12705,7 +12705,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200080",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200063",
@@ -12719,7 +12719,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200063",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200047",
@@ -12733,7 +12733,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200047",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31737",
@@ -12789,7 +12789,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200125",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200124",
@@ -12803,7 +12803,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200124",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200120",
@@ -12817,7 +12817,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200120",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200049",
@@ -12831,7 +12831,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200049",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200033",
@@ -12845,7 +12845,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200033",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200014",
@@ -12859,7 +12859,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200014",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200013",
@@ -12873,7 +12873,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200013",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "mof:gazette-168642",
@@ -12929,7 +12929,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200149",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200148",
@@ -12943,7 +12943,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200148",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200016",
@@ -12957,7 +12957,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200016",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199989",
@@ -12971,7 +12971,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199989",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "mof:gazette-168624",
@@ -13027,7 +13027,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200123",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200121",
@@ -13041,7 +13041,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200121",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200065",
@@ -13055,7 +13055,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200065",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200064",
@@ -13069,7 +13069,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200064",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200034",
@@ -13083,7 +13083,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200034",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199988",
@@ -13097,7 +13097,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199988",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199961",
@@ -13111,7 +13111,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199961",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199928",
@@ -13237,7 +13237,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200082",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199959",
@@ -13251,7 +13251,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199959",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199919",
@@ -13337,7 +13337,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200119",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199965",
@@ -13351,7 +13351,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199965",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199929",
@@ -13390,7 +13390,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200089",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199957",
@@ -13404,7 +13404,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199957",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199954",
@@ -13418,7 +13418,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199954",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199953",
@@ -13432,7 +13432,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199953",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199952",
@@ -13446,7 +13446,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199952",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199951",
@@ -13460,7 +13460,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199951",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199950",
@@ -13474,7 +13474,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199950",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199907",
@@ -13642,7 +13642,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199966",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199963",
@@ -13656,7 +13656,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199963",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199956",
@@ -13670,7 +13670,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199956",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199870",
@@ -13740,7 +13740,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199958",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199949",
@@ -13754,7 +13754,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199949",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199948",
@@ -13768,7 +13768,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199948",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199891",
@@ -13838,7 +13838,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200129",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200130",
@@ -13852,7 +13852,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200130",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200118",
@@ -13866,7 +13866,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200118",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199894",
@@ -13950,7 +13950,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199964",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199955",
@@ -13964,7 +13964,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199955",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199893",
@@ -14241,7 +14241,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199947",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199946",
@@ -14255,7 +14255,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199946",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199860",
@@ -14403,7 +14403,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200131",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200083",
@@ -14417,7 +14417,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200083",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199960",
@@ -14431,7 +14431,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199960",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199733",
@@ -14543,7 +14543,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199962",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199766",
@@ -21845,7 +21845,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200199",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198044",
@@ -22838,7 +22838,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200132",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=197932",
@@ -23517,7 +23517,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200015",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198729",
