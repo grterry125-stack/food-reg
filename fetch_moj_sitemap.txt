@@ -101,11 +101,33 @@ class Text(HTMLParser):
         if s._in: s.title += d
         elif not s.skip: s.t.append(d)
 
+def known_boiler():
+    """以前判定過的「每一頁都有」的共用連結（導覽列、頁尾），不能當成公告的原文連結。"""
+    try:
+        return set(json.load(open("data.json", encoding="utf-8")).get("moj_boiler", []))
+    except Exception:
+        return set()
+
+ALWAYS_SKIP = {"https://www.ey.gov.tw/Page/4F152FEBB9602003"}
+
+def pick_links(items, boiler):
+    """每一頁都出現的連結＝共用連結，排除後，剩下的第一個才是這一則的原文連結。"""
+    from collections import Counter
+    cnt = Counter(l for it in items for l in set(it["links"]))
+    n = len(items)
+    thr = max(2, int(n * 0.3)) if n >= 3 else 10 ** 9
+    found = {l for l, c in cnt.items() if c >= thr}
+    skip = boiler | found | ALWAYS_SKIP
+    for it in items:
+        good = [l for l in it["links"] if l not in skip]
+        it["link"] = good[0] if good else ""
+    return found
+
 def known_urls():
     """讀專案裡已有的 data.json，找出全國法規資料庫已蒐集過的網址，下次就不用重抓。"""
     try:
         d = json.load(open("data.json", encoding="utf-8"))
-        return {x.get("nd") or x["url"] for x in d.get("items", []) if x.get("k") == "moj" and x.get("lk")} | set(d.get("moj_bad", []))
+        return {x.get("nd") or x["url"] for x in d.get("items", []) if x.get("k") == "moj" and x.get("lk") == 2} | set(d.get("moj_bad", []))
     except Exception:
         return set()
 
@@ -157,7 +179,7 @@ def read_item(u, tries=3):
     cm = re.search(r"(?:類別|異動類別|訊息類別)[：: ]*(法律|法規命令|行政規則|地方法規|法規草案)", body) or re.search(r"(法律|法規命令|行政規則|地方法規|法規草案)", body[:600])
     links = find_links(raw, u)
     return {"title": title, "url": u, "msgid": msgid(u), "date": d.group(1) if d else "", "cat": cm.group(1) if cm else "",
-            "link": links[0] if links else "", "links": links[:6], "body": body[:3000]}, "ok"
+            "link": links[0] if links else "", "links": links[:12], "body": body[:3000]}, "ok"
 
 def main():
     ap = argparse.ArgumentParser()
@@ -199,8 +221,7 @@ def main():
             olds.append(u)
         elif st == "ok":
             streak = 0; items.append(it)
-            if len(items) <= 3:                       # 前 3 則把找到的連結印出來，方便確認抓得對不對
-                print(f"  [連結檢查] {it['title'][:30]} → 官方連結：{it['link'] or '（沒找到）'}；頁面上所有候選：{it['links']}")
+            pass
         elif st == "sys":
             streak += 1
             if streak >= 3:
@@ -229,10 +250,14 @@ def main():
         newer = sorted(x["msgid"] for x in items if x["msgid"] > top)
         print(f"往後探 {probed} 個新編號（從 {top + 1} 開始，連續 {a.gap} 個讀不到才停），讀到 {len(newer)} 則：{newer[:20]}")
 
+    boiler_now = pick_links(items, known_boiler())
     os.makedirs("out", exist_ok=True)
     json.dump({"fetched_at": datetime.now().isoformat(timespec="seconds"),
-               "source": "全國法規資料庫（法務部）最新訊息", "total": len(items), "food_related": items, "bad": bad + olds},
+               "source": "全國法規資料庫（法務部）最新訊息", "total": len(items), "food_related": items, "bad": bad + olds, "boiler": sorted(boiler_now)},
               open("out/moj_news_food.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for it in items[:3]:                          # 前 3 則把找到的連結印出來，方便確認抓得對不對
+        print(f"  [連結檢查] {it['title'][:30]} → 官方連結：{it['link'] or '（沒找到）'}；頁面上所有候選：{it['links']}")
+    print(f"共同連結（已排除）：{sorted(boiler_now)}")
     print(f"讀取 {len(items)} 則 → out/moj_news_food.json（成功 {STATS['ok']}、過期 {STATS['old']}、系統訊息 {STATS['sys']}、連線失敗 {STATS['err']}）")
     if STATS["err"] and not STATS["ok"]:
         print("全部都連線失敗，疑似被網站暫時限制，請等幾個小時、不要手動連續執行。")

@@ -28,6 +28,13 @@ def norm_date(s):
 old = load(OUT)
 JUNK = ("系統訊息", "")
 items = {i["uid"]: i for i in old.get("items", []) if i.get("uid") and i.get("k") and (i.get("title") or "").strip() not in JUNK and i.get("k") != "mohw"}
+# 先前誤把「行政院」共用連結當成原文連結的項目：立刻改回全國法規資料庫自己的內文頁，之後再由程式重讀補上正確連結
+WRONG = ("https://www.ey.gov.tw/Page/4F152FEBB9602003",)
+for it in items.values():
+    if it.get("k") == "moj" and it.get("url") in WRONG:
+        it["url"] = it.get("nd") or it.get("url2") or it["url"]
+        it["url2"] = None
+        it["lk"] = 0
 bad = set(old.get("moj_bad", []))
 gazette_done = set(old.get("gazette_done", [])) if old.get("schema") == 2 else set()
 
@@ -70,6 +77,7 @@ for i in load("out/dep_items.json").get("items", []):
 
 moj = load("out/moj_news_food.json")
 bad |= set(moj.get("bad", []))
+boiler = set(old.get("moj_boiler", [])) | set(moj.get("boiler", []))
 if moj.get("cooldown_keep"):
     moj_cool = moj["cooldown_keep"]
 elif moj.get("blocked"):
@@ -81,9 +89,9 @@ for i in moj.get("food_related", []):
         continue
     put("moj", "全國法規資料庫最新訊息", i["url"], norm_date(i.get("date")) or norm_date(i.get("lastmod")),
         "全國法規資料庫", i.get("title"), (i.get("link") or i["url"]), None, i.get("cat", ""),
-        (i["url"] if i.get("link") else None), i["url"], 1)
+        (i["url"] if i.get("link") else None), i["url"], 2)
 
 rows = sorted(items.values(), key=lambda x: (x.get("date") or ""), reverse=True)[:8000]
 tw = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
-json.dump({"updated": tw, "schema": 2, "moj_bad": sorted(bad)[-3000:], "moj_cooldown_until": moj_cool, "gazette_done": sorted(gazette_done)[-400:], "items": rows}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump({"updated": tw, "schema": 2, "moj_boiler": sorted(boiler)[-300:], "moj_bad": sorted(bad)[-3000:], "moj_cooldown_until": moj_cool, "gazette_done": sorted(gazette_done)[-400:], "items": rows}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"共 {len(rows)} 則，更新時間 {tw}")
