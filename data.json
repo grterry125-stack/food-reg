@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 07:07",
+ "updated": "2026-12-04 10:32",
  "schema": 2,
  "moj_bad": [],
  "moj_cooldown_until": "",
@@ -19,6 +19,34 @@
   "2026-12-03"
  ],
  "items": [
+  {
+   "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31802",
+   "k": "fda",
+   "sn": "食藥署公告",
+   "date": "2026-12-04",
+   "dept": "衛生福利部・食品藥物管理署",
+   "title": "修正「食品微生物之檢驗方法－金黃色葡萄球菌之檢驗」，並自即日生效。",
+   "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31802",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200857",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年12月4日新北府主公預字第1152401949號函:修正「新北市總預算案未能依限審議完成時執行補充規定」名稱為「新北市總預算案未能依限審議完成時預算執行之補充規定」，並修正全文，自即日生效。",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
+   "dl": null,
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200857",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200857",
+   "lk": 1
+  },
   {
    "uid": "tcm:88674",
    "k": "tcm",
@@ -16055,9 +16083,12 @@
    "date": "2026-08-05",
    "dept": "全國法規資料庫",
    "title": "修正電信管理法條文",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199187",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": "法律"
+   "mc": "法律",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199187",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199187",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199186",
@@ -16066,9 +16097,12 @@
    "date": "2026-08-05",
    "dept": "全國法規資料庫",
    "title": "修正會計師法條文",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199186",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199186",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199186",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199185",
@@ -16077,9 +16111,12 @@
    "date": "2026-08-05",
    "dept": "全國法規資料庫",
    "title": "修正土石採取法條文",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199185",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199185",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199185",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199183",
@@ -16088,9 +16125,12 @@
    "date": "2026-08-05",
    "dept": "全國法規資料庫",
    "title": "修正「桃園市市庫集中支付作業程序」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199183",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199183",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199183",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199165",
@@ -16099,9 +16139,12 @@
    "date": "2026-08-05",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年8月5日新北府法規字第1151444903號令:修正「新北市高級中等以下學校特殊教育方案實施辦法」名稱為「新北市高級中等以下學校及幼兒園特殊教育方案實施辦法」，並修正全文。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199165",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199165",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199165",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199164",
@@ -16110,9 +16153,12 @@
    "date": "2026-08-05",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年8月5日新北府法規字第1151269034號令:修正「新北市市民活動中心收費標準」第3條附表。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199164",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199164",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199164",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199522",
@@ -16205,9 +16251,12 @@
    "date": "2026-08-03",
    "dept": "全國法規資料庫",
    "title": "修正「臺南市建築工程施工中勘驗作業辦法」第五條",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199147",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199147",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199147",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199118",
@@ -16216,9 +16265,12 @@
    "date": "2026-08-03",
    "dept": "全國法規資料庫",
    "title": "新北市政府城鄉發展局115年8月3日新北城秘字第1151503828號函:修正「新北市政府城鄉發展局底價審議小組設置及作業要點」第4點，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199118",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199118",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199118",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200252",
@@ -16283,9 +16335,12 @@
    "date": "2026-07-31",
    "dept": "全國法規資料庫",
    "title": "「桃園市政府都市發展局職場霸凌防治申訴及處理要點」停止適用。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199167",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199167",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199167",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199166",
@@ -16294,9 +16349,12 @@
    "date": "2026-07-31",
    "dept": "全國法規資料庫",
    "title": "訂定「桃園市政府都市發展局職場霸凌防治措施及申訴處理規範」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199166",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199166",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199166",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199103",
@@ -16305,9 +16363,12 @@
    "date": "2026-07-31",
    "dept": "全國法規資料庫",
    "title": "修正「桃園市營建剩餘土石方管理自治條例」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199103",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199103",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199103",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199327",
@@ -16372,9 +16433,12 @@
    "date": "2026-07-30",
    "dept": "全國法規資料庫",
    "title": "修正「臺南市政府衛生局組織規程」第三條、第四條、「臺南市政府衛生局編制表」；「臺南市政府衛生局編制表」並自115年8月1日生效",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199151",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199151",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199151",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199146",
@@ -16383,9 +16447,12 @@
    "date": "2026-07-30",
    "dept": "全國法規資料庫",
    "title": "修正「臺中市政府農業局工程品質督導小組作業要點」第六點附表二，自即日起生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199146",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199146",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199146",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199102",
@@ -16394,9 +16461,12 @@
    "date": "2026-07-30",
    "dept": "全國法規資料庫",
    "title": "訂定「強迫勞動貨品限制輸入作業要點」，並自即日生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199102",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199102",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199102",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199100",
@@ -16405,9 +16475,12 @@
    "date": "2026-07-30",
    "dept": "全國法規資料庫",
    "title": "修正「臺中市政府主計處檔案開放應用要點」第三點、第十三點及附表，並自即日起生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199100",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199100",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199100",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199083",
@@ -16416,9 +16489,12 @@
    "date": "2026-07-30",
    "dept": "全國法規資料庫",
    "title": "修正「桃園市道路修復管理費及道路修復費收費標準 」第二條及第三條附表。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199083",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199083",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199083",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199133",
@@ -16427,9 +16503,12 @@
    "date": "2026-07-29",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市無人載具申請道路測試審查委員會作業要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199133",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199133",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199133",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199101",
@@ -16438,9 +16517,12 @@
    "date": "2026-07-29",
    "dept": "全國法規資料庫",
    "title": "修正「臺中市政府辦理弱勢家庭兒童及少年緊急生活扶助核發作業要點」，並自即日生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199101",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199101",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199101",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199099",
@@ -16449,9 +16531,12 @@
    "date": "2026-07-29",
    "dept": "全國法規資料庫",
    "title": "「臺中市政府地方稅務局鼓勵民眾參與創新作業要點」自即日起停止適用，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199099",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199099",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199099",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199086",
@@ -16460,9 +16545,12 @@
    "date": "2026-07-29",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月29日新北府法規字第1151383715號令:修正「新北市政府秘書處組織規程」部分條文。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199086",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199086",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199086",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199065",
@@ -16471,9 +16559,12 @@
    "date": "2026-07-29",
    "dept": "全國法規資料庫",
    "title": "修正「嘉義市社會救助金專戶設置管理及運用要點」第5點、第12點，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199065",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199065",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199065",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199149",
@@ -16482,9 +16573,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "修正「桃園市政府客家事務局所屬館舍志工管理要點」第九點。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199149",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199149",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199149",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199148",
@@ -16493,9 +16587,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "預告訂定「指定桃園市太睿泰極社區之外圍退縮空間及頂樓戶外空間為全面禁止吸菸場所」草案。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199148",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199148",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199148",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199131",
@@ -16504,9 +16601,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市中山地政事務所個人資料保護管理要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199131",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199131",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199131",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199119",
@@ -16515,9 +16615,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "修正「臺中市政府勞工局辦理身心障礙者職務再設計服務及補助作業規範」第四點、第五點、第八點、第十點、第十二點規定，並自即日起生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199119",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199119",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199119",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199071",
@@ -16526,9 +16629,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "司法院令：修正「各級法院法官辦理案件年度司法事務分配辦法」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199071",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199071",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199071",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199069",
@@ -16537,9 +16643,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "修正「臺南市政府家庭暴力暨性侵害防治中心組織規程」部分條文、「臺南市政府家庭暴力暨性侵害防治中心編制表」；「臺南市政府家庭暴力暨性侵害防治中心編制表」，並自115年7月30日生效",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199069",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199069",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199069",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199068",
@@ -16548,9 +16657,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月28日新北府法購字第1151473010號函:修正「新北市各區調解委員會調解委員遴選作業要點」第4點，並自116年1月1日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199068",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199068",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199068",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199067",
@@ -16559,9 +16671,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "修正「臺南市急難救助辦法」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199067",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199067",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199067",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199066",
@@ -16570,9 +16685,12 @@
    "date": "2026-07-28",
    "dept": "全國法規資料庫",
    "title": "修正「嘉義市政府實物銀行作業要點」部分規定，並自116年1月1日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199066",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199066",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199066",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200250",
@@ -16637,9 +16755,12 @@
    "date": "2026-07-27",
    "dept": "全國法規資料庫",
    "title": "修正4「高雄市衛生檢驗申請及收費辦法」第4條附表，自發布日施行",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199134",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199134",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199134",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199127",
@@ -16648,9 +16769,12 @@
    "date": "2026-07-27",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市立高級中等以下學校及幼兒園特殊教育教師每週基本教學節數及減授課節數標準」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199127",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199127",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199127",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199048",
@@ -16659,9 +16783,12 @@
    "date": "2026-07-27",
    "dept": "全國法規資料庫",
    "title": "訂定「一百十五年工業及服務業普查實施計畫」，並自即日生效",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199048",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199048",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199048",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199047",
@@ -16670,9 +16797,12 @@
    "date": "2026-07-27",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月27日新北府工養字第1154669825號函:修正「新北市政府道路養護管理執行計畫考評要點」第2點附表一、附表六，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199047",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199047",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199047",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200247",
@@ -16695,9 +16825,12 @@
    "date": "2026-07-24",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市公立國民中學進修部實施要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199130",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199130",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199130",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199129",
@@ -16706,9 +16839,12 @@
    "date": "2026-07-24",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市國民小學教師授課節數補充規定」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199129",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199129",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199129",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199128",
@@ -16717,9 +16853,12 @@
    "date": "2026-07-24",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市交通義勇警察大隊編組協勤實施規定」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199128",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199128",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199128",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199072",
@@ -16728,9 +16867,12 @@
    "date": "2026-07-24",
    "dept": "全國法規資料庫",
    "title": "監察院令：修正「審計法施行細則」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199072",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199072",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199072",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199037",
@@ -16739,9 +16881,12 @@
    "date": "2026-07-24",
    "dept": "全國法規資料庫",
    "title": "修正「臺中市文化資產處補助私有文化資產經費要點」部分規定，並自即日生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199037",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199037",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199037",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200249",
@@ -16778,9 +16923,12 @@
    "date": "2026-07-23",
    "dept": "全國法規資料庫",
    "title": "修正「雲林縣政府青年創業補助金管理委員會設置要點」第二點，並自中華民國一百十五年七月二十三日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199036",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199036",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199036",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199025",
@@ -16789,9 +16937,12 @@
    "date": "2026-07-23",
    "dept": "全國法規資料庫",
    "title": "修正「中央政府各機關學校出席費及稿費支給要點」第五點，並自中華民國一百十六年一月一日生效",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199025",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199025",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199025",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199024",
@@ -16800,9 +16951,12 @@
    "date": "2026-07-23",
    "dept": "全國法規資料庫",
    "title": "修正「澎湖縣市地重劃委員會設置要點」第十三點，並自即日起生效",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199024",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199024",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199024",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199022",
@@ -16811,9 +16965,12 @@
    "date": "2026-07-23",
    "dept": "全國法規資料庫",
    "title": "訂定「臺中市大眾捷運系統設備及土木建築設施重置原則」，並自即日生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199022",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199022",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199022",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199008",
@@ -16822,9 +16979,12 @@
    "date": "2026-07-23",
    "dept": "全國法規資料庫",
    "title": "修正「雲林縣政府青年創業補助金管理委員會設置要點」第二點，並自中華民國一百十五年七月二十三日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199008",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199008",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199008",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199007",
@@ -16833,9 +16993,12 @@
    "date": "2026-07-23",
    "dept": "全國法規資料庫",
    "title": "訂定「臺中市政府教育局校園性別事件調查專業人員培訓及人才庫建置要點」，並自即日起生效，請查照。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199007",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199007",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199007",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199117",
@@ -16844,9 +17007,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "新北市政府環境保護局115年7月22日新北環衛字第1151363991號函:修正「新北市政府環境保護局災害防救緊急應變小組設置要點」，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199117",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199117",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199117",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199084",
@@ -16855,9 +17021,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "預告修正「臺南市社會救助金專戶設置管理及運用辦法」第十條",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199084",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199084",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199084",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199046",
@@ -16866,9 +17035,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "修正「嘉義市政府所屬公立幼兒園契約進用人員一般健康檢查補助原則」，並自115年8月1日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199046",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199046",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199046",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198998",
@@ -16877,9 +17049,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月22日新北府法規字第1151317610號令:制定「新北市營業衛生管理自治條例」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198998",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198998",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198998",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198985",
@@ -16888,9 +17063,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "制定虛擬資產服務法",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198985",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198985",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198985",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198984",
@@ -16899,9 +17077,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "修正中華民國刑法施行法條文",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198984",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198984",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198984",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198983",
@@ -16910,9 +17091,12 @@
    "date": "2026-07-22",
    "dept": "全國法規資料庫",
    "title": "修正中華民國刑法條文",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198983",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198983",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198983",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198979",
@@ -16971,9 +17155,12 @@
    "date": "2026-07-21",
    "dept": "全國法規資料庫",
    "title": "修正「雲林縣政府及所屬機關工程人員留任獎金發給作業規定」部分規定，並自中華民國一百十五年一月一日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199020",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199020",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199020",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198980",
@@ -17018,9 +17205,12 @@
    "date": "2026-07-20",
    "dept": "全國法規資料庫",
    "title": "停止適用「臺北市政府興辦公共住宅基地設置服務設施原則」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199123",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199123",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199123",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199087",
@@ -17029,9 +17219,12 @@
    "date": "2026-07-20",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月20日新北府教中字第1151365961號令:修正「新北市國民中學教師每週授課節數補充原則」第2點附表一，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199087",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199087",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199087",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198981",
@@ -17076,9 +17269,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "訂定「臺北市政府警察局捷運警察隊與轄區警察分局權責劃分及聯繫要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199126",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199126",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199126",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199125",
@@ -17087,9 +17283,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "停止適用「臺北市政府警察局捷運警察隊與轄區警察分局權責劃分及聯繫要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199125",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199125",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199125",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199124",
@@ -17098,9 +17297,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "訂定「臺北市政府警察局捷運警察隊與轄區警察分局權責劃分及聯繫要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199124",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199124",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199124",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199120",
@@ -17109,9 +17311,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市立浩然敬老院組織規程」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199120",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199120",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199120",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199104",
@@ -17120,9 +17325,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "訂定「桃園市政府補助出國參與婦女國際事務作業要點」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199104",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199104",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199104",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199085",
@@ -17131,9 +17339,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月17日新北府交管字第1151366240號令:修正「新北市政府推動綠能環保人本公共運輸市區公車購車補貼要點」第8點，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199085",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199085",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199085",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198987",
@@ -17142,9 +17353,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "司法院令：修正「家事非訟事件暫時處分類型及方法辦法」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198987",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198987",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198987",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198986",
@@ -17153,9 +17367,12 @@
    "date": "2026-07-17",
    "dept": "全國法規資料庫",
    "title": "司法院令：修正「法庭席位布置規則」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198986",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198986",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198986",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198952",
@@ -17208,9 +17425,12 @@
    "date": "2026-07-16",
    "dept": "全國法規資料庫",
    "title": "修正「嘉義市環境污染防治基金收支保管及運用辦法」部分條文。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199002",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199002",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199002",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198955",
@@ -17299,9 +17519,12 @@
    "date": "2026-07-15",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市攤販長期精進計畫」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199121",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199121",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199121",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199001",
@@ -17310,9 +17533,12 @@
    "date": "2026-07-15",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月15日新北府青創字第1151367141號公告:預告訂定「新北市青創基地場地使用收費標準」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199001",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199001",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199001",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199000",
@@ -17321,9 +17547,12 @@
    "date": "2026-07-15",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月15日新北府原教字第1151335798號令:修正「新北市政府獎勵參加全國原住民族運動會績優選手及指導教練要點」第4點，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199000",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199000",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199000",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198999",
@@ -17332,9 +17561,12 @@
    "date": "2026-07-15",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年7月15日新北府城設字第11513140411號令:訂定「新北市新店B單元及Y7捷運系統用地都市設計審議原則」，並自即日生效。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198999",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198999",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198999",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198902",
@@ -17434,9 +17666,12 @@
    "date": "2026-07-13",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市義勇警察大隊編組訓練演習服勤實施規定」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199122",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199122",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199122",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198850",
@@ -17591,9 +17826,12 @@
    "date": "2026-07-08",
    "dept": "全國法規資料庫",
    "title": "修正「雲林縣市區道路管理規則」第三十一條、第五十二條",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199184",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199184",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199184",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199004",
@@ -17602,9 +17840,12 @@
    "date": "2026-07-08",
    "dept": "全國法規資料庫",
    "title": "修正「桃園市政府家庭暴力暨性侵害防治中心組織規程」。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199004",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199004",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199004",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198954",
@@ -17773,9 +18014,12 @@
    "date": "2026-07-07",
    "dept": "全國法規資料庫",
    "title": "修正3「高雄市社會住宅出租辦法」部分條文，自發布日施行。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199006",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199006",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199006",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198982",
@@ -17905,9 +18149,12 @@
    "date": "2026-07-03",
    "dept": "全國法規資料庫",
    "title": "修正1「高雄市弱勢族群投保微型保險自治條例」第4條，自公布日施行。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199010",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199010",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199010",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199009",
@@ -17916,9 +18163,12 @@
    "date": "2026-07-03",
    "dept": "全國法規資料庫",
    "title": "修正2「高雄市老人福利機構評鑑及獎勵辦法」，自發布日施行。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199009",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199009",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199009",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198868",
@@ -18216,9 +18466,12 @@
    "date": "2026-06-29",
    "dept": "全國法規資料庫",
    "title": "訂定「高雄市仁武產業園區下水道管理辦法」，自發布日施行。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199021",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199021",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199021",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198724",
@@ -18296,9 +18549,12 @@
    "date": "2026-06-26",
    "dept": "全國法規資料庫",
    "title": "新北市政府115年6月26日新北府農景字第1152516109號公告:預告修正「新北市樹木保護自治條例」第3條。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199070",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199070",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199070",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198866",
@@ -18395,9 +18651,12 @@
    "date": "2026-06-25",
    "dept": "全國法規資料庫",
    "title": "訂定「高雄市指定事業及一定規模以上公私場所溫室氣體排放量盤查申報及揭露辦法」，自116年1月1日施行。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199023",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199023",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199023",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198827",
@@ -22174,9 +22433,12 @@
    "date": "2026-02-24",
    "dept": "全國法規資料庫",
    "title": "修正「嘉義市政府組織自治條例」部分條文暨編制表，自中華民國一百十五年二月一日施行。",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199005",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199005",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199005",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200015",
@@ -22210,9 +22472,12 @@
    "date": "2026-01-27",
    "dept": "全國法規資料庫",
    "title": "修正「臺北市政府原住民族事務委員會補助原住民文化及社會教育活動要點」",
-   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199132",
+   "url": "https://www.ey.gov.tw/Page/4F152FEBB9602003",
    "dl": null,
-   "mc": ""
+   "mc": "",
+   "url2": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199132",
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199132",
+   "lk": 1
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198081",
