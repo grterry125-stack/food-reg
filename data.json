@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 15:38",
+ "updated": "2026-12-04 18:28",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -20,7 +20,8 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "items": [
   {
@@ -64,6 +65,776 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10082",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-04",
+   "dept": "農業部",
+   "title": "公告116年度大西洋海域之年度漁獲總配額及各鮪延繩釣漁船之單船配額。",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10082",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169911",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "行政院",
+   "title": "行政院對VU THI NGOC QUYNH因就業服務法事件訴願案訴願決定書節本公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169911&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169935",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "海洋委員會",
+   "title": "海洋委員會令：修正「海洋委員會海巡署偵防分署編制表」",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169935&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169935",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "海洋委員會",
+   "title": "海洋委員會令：修正「海洋委員會海巡署偵防分署編制表」",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169935&log=detailLog",
+   "dl": null,
+   "mc": "法規命令",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169921",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "金融監督管理委員會",
+   "title": "金融監督管理委員會令：司法、軍法、稅務、監察、審計及其他依法律規定具有調查權之機關，有查詢銀行客戶存款、放款、匯款、保管箱等有關資料之需要者，得依據各該法律規定，正式備文逕洽相關銀行查詢",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169921&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169921",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "金融監督管理委員會",
+   "title": "金融監督管理委員會令：司法、軍法、稅務、監察、審計及其他依法律規定具有調查權之機關，有查詢銀行客戶存款、放款、匯款、保管箱等有關資料之需要者，得依據各該法律規定，正式備文逕洽相關銀行查詢",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169921&log=detailLog",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169913",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部標準檢驗局",
+   "title": "經濟部標準檢驗局公告：預告「應施檢驗護目鏡類商品之相關檢驗規定」修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169913&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169913",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "經濟部標準檢驗局",
+   "title": "經濟部標準檢驗局公告：預告「應施檢驗護目鏡類商品之相關檢驗規定」修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169913&log=detailLog",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169909",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "金融監督管理委員會",
+   "title": "金融監督管理委員會公告：預告「公開發行公司年報應行記載事項準則」部分條文、「公司募集發行有價證券公開說明書應行記載事項準則」第32條、第39條修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169909&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169909",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "金融監督管理委員會",
+   "title": "金融監督管理委員會公告：預告「公開發行公司年報應行記載事項準則」部分條文、「公司募集發行有價證券公開說明書應行記載事項準則」第32條、第39條修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169909&log=detailLog",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169915",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部產業發展署",
+   "title": "經濟部產業發展署公告：公告本署116年度「協助傳統產業技術開發計畫」補助資格條件及補助科目",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169915&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169926",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部",
+   "title": "經濟部對雲程實業有限公司設立登記後6個月尚未開始營業通知公司限期申復公文書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169926&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169927",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部",
+   "title": "經濟部對天德機械工業有限公司等80家開始營業後自行停止營業6個月以上通知公司限期申復公文書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169927&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169934",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部",
+   "title": "經濟部對得治機械工業有限公司等61家開始營業後自行停止營業6個月以上命令解散公文書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169934&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169933",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部",
+   "title": "經濟部對永安國際選品有限公司等2家廢止公司登記公文書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169933&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169932",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "經濟部",
+   "title": "經濟部對均隆營造股份有限公司等31家廢止公司登記公文書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169932&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169923",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "運動部",
+   "title": "運動部令：修正「運動防護員資格檢定辦法」部分條文及第9條附件2",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169923&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169923",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "運動部",
+   "title": "運動部令：修正「運動防護員資格檢定辦法」部分條文及第9條附件2",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169923&log=detailLog",
+   "dl": null,
+   "mc": "法規命令",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169916",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "教育部",
+   "title": "教育部令：修正「各級學校資深優良教師獎勵要點」部分規定，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169916&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169916",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "教育部",
+   "title": "教育部令：修正「各級學校資深優良教師獎勵要點」部分規定，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169916&log=detailLog",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169931",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "國家人權博物館",
+   "title": "國家人權博物館令：修正「國家人權博物館人權教育推廣活動補助作業要點」第7點規定，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169931&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169931",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "國家人權博物館",
+   "title": "國家人權博物館令：修正「國家人權博物館人權教育推廣活動補助作業要點」第7點規定，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169931&log=detailLog",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169922",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "教育部",
+   "title": "教育部公告：委託社團法人台灣評鑑協會辦理「116年度大專校院學輔經費及性別平等教育業務辦理情形書面審查工作計畫」，委託期間自116年1月1日至116年12月31日",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169922&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169937",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "交通部航港局",
+   "title": "交通部航港局對賴智衡等4案商港服務費限期繳納通知書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169937&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169928",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "交通部高速公路局中區養護工程分局",
+   "title": "交通部高速公路局中區養護工程分局對名冊所列6位高速公路電子收費通行費及作業處理費補繳通知單公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169928&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169919",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "交通部公路局臺北區監理所",
+   "title": "交通部公路局臺北區監理所對張○義等119件舉發違反道路交通管理事件通知單及臨檢通知單公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169919&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169925",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "交通部公路局臺中區監理所",
+   "title": "交通部公路局臺中區監理所對牛鳳英等6人違規換照通知書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169925&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169938",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "交通部公路局高雄區監理所",
+   "title": "交通部公路局高雄區監理所對馬○会等37件辦理車輛異動登記催告通知書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169938&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169924",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "交通部公路局臺中區監理所",
+   "title": "交通部公路局臺中區監理所公告：註銷吳汝盈等308人汽（機）車駕駛執照",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169924&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169920",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "農業部",
+   "title": "農業部公告：預告「農業部執行花蓮馬太鞍溪堰塞湖災後復原重建辦法」第7條及第3條附表修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169920&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169920",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "農業部",
+   "title": "農業部公告：預告「農業部執行花蓮馬太鞍溪堰塞湖災後復原重建辦法」第7條及第3條附表修正草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169920&log=detailLog",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169914",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "農業部",
+   "title": "農業部公告：公告116年度大西洋海域之年度漁獲總配額及各鮪延繩釣漁船之單船配額",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169914&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169912",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "農業部動植物防疫檢疫署",
+   "title": "農業部動植物防疫檢疫署對樂物航空貨運承攬有限公司違反動物傳染病防治條例本署桃園分署115年11月27日防檢桃動字第1151984904號罰鍰裁處書公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169912&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169908",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：修正「食品微生物之檢驗方法－金黃色葡萄球菌之檢驗」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169908&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169908",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：修正「食品微生物之檢驗方法－金黃色葡萄球菌之檢驗」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169908&log=detailLog",
+   "dl": null,
+   "mc": "法規命令",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169917",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：預告「托育相關人員與居家托育服務中心工作人員及與居家托育人員共同居住之人違法事件調查處理辦法」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169917&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169917",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：預告「托育相關人員與居家托育服務中心工作人員及與居家托育人員共同居住之人違法事件調查處理辦法」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169917&log=detailLog",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169930",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：預告「托育機構評鑑辦法」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169930&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:gz-gazette-169930",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息（中央機關，依公報補入）",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：預告「托育機構評鑑辦法」草案",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169930&log=detailLog",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169929",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "衛生福利部",
+   "title": "衛生福利部公告：預告「一百十六年全民健康保險保險對象住院應自行負擔費用之最高金額」",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169929&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169918",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "勞動部",
+   "title": "勞動部對附表所列之應受送達人因就業服務法事件處分函公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169918&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169936",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "勞動部勞工保險局",
+   "title": "勞動部勞工保險局對被保險人鍾○期等204案保險費暨滯納金限期繳納函公示送達",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169936&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "gazette:gazette-169910",
+   "k": "gazette",
+   "sn": "行政院公報資訊網",
+   "date": "2026-12-04",
+   "dept": "行政院第4031次會議院長提示暨院會",
+   "title": "行政院第4031次會議院長提示暨院會決定決議事項",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169910&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200860",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "衛生福利部公告：修正「食品微生物之檢驗方法－金黃色葡萄球菌之檢驗」，自即日生效",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200860",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200860",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200861",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "金融監督管理委員會公告：預告「公開發行公司年報應行記載事項準則」部分條文、「公司募集發行有價證券公開說明書應行記載事項準則」第32條、第39條修正草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200861",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200861",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200862",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "金融監督管理委員會公告：預告「公開發行公司年報應行記載事項準則」部分條文、「公司募集發行有價證券公開說明書應行記載事項準則」第32條、第39條修正草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200862",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200862",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200864",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "教育部令：修正「各級學校資深優良教師獎勵要點」部分規定，自即日生效",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200864",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200864",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200865",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "衛生福利部公告：預告「托育相關人員與居家托育服務中心工作人員及與居家托育人員共同居住之人違法事件調查處理辦法」草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200865",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200865",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200866",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "農業部公告：預告「農業部執行花蓮馬太鞍溪堰塞湖災後復原重建辦法」第7條及第3條附表修正草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200866",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200866",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200867",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "金融監督管理委員會令：司法、軍法、稅務、監察、審計及其他依法律規定具有調查權之機關，有查詢銀行客戶存款、放款、匯款、保管箱等有關資料之需要者，得依據各該法律規定，正式備文逕洽相關銀行查詢",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200867",
+   "dl": null,
+   "mc": "法律",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200867",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200868",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "運動部令：修正「運動防護員資格檢定辦法」部分條文及第9條附件2",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200868",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200868",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200869",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "衛生福利部公告：預告「一百十六年全民健康保險保險對象住院應自行負擔費用之最高金額」",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200869",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200869",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200870",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "衛生福利部公告：預告「托育機構評鑑辦法」草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200870",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200870",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200871",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "國家人權博物館令：修正「國家人權博物館人權教育推廣活動補助作業要點」第7點規定，自即日生效",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200871",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200871",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200872",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-04",
+   "dept": "全國法規資料庫",
+   "title": "海洋委員會令：修正「海洋委員會海巡署偵防分署編制表」",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200872",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200872",
+   "lk": 2
   },
   {
    "uid": "tcm:88674",
@@ -946,6 +1717,20 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200863",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-03",
+   "dept": "全國法規資料庫",
+   "title": "經濟部標準檢驗局公告：預告「應施檢驗護目鏡類商品之相關檢驗規定」修正草案",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200863",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200863",
+   "lk": 2
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10075",
@@ -10121,7 +10906,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200370",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200350",
@@ -10135,7 +10920,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200350",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200349",
@@ -10149,7 +10934,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200349",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moalaw:gazette-169151",
@@ -10272,7 +11057,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200371",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200323",
@@ -10286,7 +11071,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200323",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moalaw:gazette-169117",
@@ -10364,7 +11149,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200366",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200324",
@@ -10378,7 +11163,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200324",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moalaw:gazette-169084",
@@ -10445,7 +11230,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200369",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200365",
@@ -10459,7 +11244,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200365",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200364",
@@ -10473,7 +11258,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200364",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200278",
@@ -10487,7 +11272,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200278",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200277",
@@ -10501,7 +11286,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200277",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200276",
@@ -10515,7 +11300,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200276",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200274",
@@ -10529,7 +11314,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200274",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200272",
@@ -10543,7 +11328,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200272",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moalaw:gazette-169083",
@@ -10615,7 +11400,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200363",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200362",
@@ -10629,7 +11414,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200362",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200322",
@@ -10643,7 +11428,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200322",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200321",
@@ -10657,7 +11442,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200321",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200273",
@@ -10671,7 +11456,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200273",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200230",
@@ -10685,7 +11470,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200230",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200229",
@@ -10699,7 +11484,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200229",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200227",
@@ -10713,7 +11498,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200227",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moalaw:gazette-169026",
@@ -10775,7 +11560,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200368",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200361",
@@ -10789,7 +11574,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200361",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200360",
@@ -10803,7 +11588,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200360",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200359",
@@ -10817,7 +11602,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200359",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200358",
@@ -10831,7 +11616,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200358",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200357",
@@ -10845,7 +11630,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200357",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200203",
@@ -10859,7 +11644,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200203",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200202",
@@ -10965,7 +11750,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200226",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200218",
@@ -10979,7 +11764,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200218",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200204",
@@ -10993,7 +11778,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200204",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200185",
@@ -11077,7 +11862,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200281",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200280",
@@ -11091,7 +11876,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200280",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200186",
@@ -11161,7 +11946,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200356",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200355",
@@ -11175,7 +11960,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200355",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200279",
@@ -11189,7 +11974,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200279",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200275",
@@ -11203,7 +11988,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200275",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200271",
@@ -11217,7 +12002,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200271",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200167",
@@ -11326,7 +12111,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200354",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200270",
@@ -11340,7 +12125,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200270",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200146",
@@ -11378,7 +12163,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200353",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200201",
@@ -11556,7 +12341,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200352",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200217",
@@ -11570,7 +12355,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200217",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200216",
@@ -11584,7 +12369,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200216",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200066",
@@ -11640,7 +12425,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200269",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200187",
@@ -11794,7 +12579,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200268",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200127",
@@ -11892,7 +12677,7 @@
    "mc": "行政規則",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200351",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200091",
@@ -12130,7 +12915,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200228",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200149",
@@ -12228,7 +13013,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200267",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200123",
@@ -12438,7 +13223,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200264",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200082",
@@ -12843,7 +13628,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200262",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199966",
@@ -12941,7 +13726,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200261",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199958",
@@ -14188,7 +14973,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200260",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200259",
@@ -14202,7 +14987,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200259",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200258",
@@ -14216,7 +15001,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200258",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200257",
@@ -14230,7 +15015,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200257",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199755",
@@ -15210,7 +15995,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200256",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200255",
@@ -15224,7 +16009,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200255",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199527",
@@ -15812,7 +16597,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200254",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199374",
@@ -16330,7 +17115,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200252",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199316",
@@ -16750,7 +17535,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200250",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199232",
@@ -16862,7 +17647,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200247",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199130",
@@ -16946,7 +17731,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200249",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200248",
@@ -16960,7 +17745,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200248",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199036",
@@ -17254,7 +18039,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200246",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199123",
@@ -17604,7 +18389,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200245",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199121",
@@ -17772,7 +18557,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200244",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199122",
@@ -17926,7 +18711,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200240",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198871",
@@ -18178,7 +18963,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200243",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200242",
@@ -18192,7 +18977,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200242",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199006",
@@ -19131,7 +19916,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200241",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198852",
@@ -19269,7 +20054,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200239",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198622",
@@ -19558,7 +20343,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200238",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198644",
@@ -22513,7 +23298,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200266",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200265",
@@ -22527,7 +23312,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200265",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=197977",
@@ -22585,7 +23370,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200253",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=197655",
@@ -22643,7 +23428,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200263",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=197764",
@@ -22679,7 +23464,7 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200251",
-   "lk": 0
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=197896",
