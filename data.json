@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 21:38",
+ "updated": "2026-12-08 00:16",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -457,7 +457,7 @@
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195532",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195586"
  ],
- "moj_cooldown_until": "",
+ "moj_cooldown_until": "2026-12-08T04:16:34",
  "gazette_done": [
   "2026-11-17",
   "2026-11-18",
@@ -975,6 +975,20 @@
    "title": "環境部公告：修正「網際網路購物包裝限制使用對象及實施方式」公告事項第8項、第9項規定，自即日生效",
    "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=169952&log=detailLog",
    "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moenv:gazette-169953",
+   "k": "moenv",
+   "sn": "環境部主管法規",
+   "date": "2026-12-07",
+   "dept": "環境部",
+   "title": "環境部公告：預告「廢鉛蓄電池回收貯存清除處理方法及設施標準」修正草案",
+   "url": "https://join.gov.tw/policies/gazette/metaId/169953",
+   "dl": "2026-12-21",
    "mc": "",
    "url2": null,
    "nd": null,
