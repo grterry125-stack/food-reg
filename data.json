@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 06:06",
+ "updated": "2026-12-08 09:21",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -1849,6 +1849,20 @@
    "lk": 2
   },
   {
+   "uid": "moalaw:gazette-169920",
+   "k": "moalaw",
+   "sn": "農業部主管法規",
+   "date": "2026-12-04",
+   "dept": "農業部",
+   "title": "農業部公告：預告「農業部執行花蓮馬太鞍溪堰塞湖災後復原重建辦法」第7條及第3條附表修正草案",
+   "url": "https://join.gov.tw/policies/gazette/metaId/169920",
+   "dl": "2026-12-18",
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "tcm:88674",
    "k": "tcm",
    "sn": "中醫藥司公告訊息",
@@ -2757,6 +2771,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200877",
    "lk": 2
+  },
+  {
+   "uid": "moalaw:gazette-169903",
+   "k": "moalaw",
+   "sn": "農業部主管法規",
+   "date": "2026-12-03",
+   "dept": "農業部",
+   "title": "農業部公告：預告「農藥標準規格準則」第3條附表2、附表3之1、附表4、附表5修正草案",
+   "url": "https://join.gov.tw/policies/gazette/metaId/169903",
+   "dl": "2027-02-01",
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10075",
