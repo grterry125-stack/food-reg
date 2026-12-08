@@ -108,6 +108,8 @@ def known_boiler():
     except Exception:
         return set()
 
+EXTRACT_LINKS = False   # 實測：全國法規資料庫的內文頁裡沒有官網清單用的原始來源連結，所以先關閉，避免誤抓內文裡其他網址當成「官方原文」
+
 ALWAYS_SKIP = {"https://www.ey.gov.tw/Page/4F152FEBB9602003"}
 
 def pick_links(items, boiler):
@@ -131,7 +133,8 @@ def known_urls():
     except Exception:
         return set()
 
-SKIP_HOST = ("facebook", "twitter", "line.me", "plurk", "google", "moda.gov.tw", "accessibility", "w3.org", "adobe.com", "microsoft.com")
+SKIP_HOST = ("facebook", "twitter", "line.me", "plurk", "google", "moda.gov.tw", "accessibility", "w3.org", "adobe.com", "microsoft.com",
+             "gstatic", "jquery", "bootstrapcdn", "cdnjs", "jsdelivr", "schema.org", "purl.org", "youtube", "instagram")
 
 def find_links(page, base):
     """找出內文頁裡指向「原始公告／法規頁面」的連結（排除網站自己的導覽列、頁尾與社群連結）。"""
@@ -144,6 +147,16 @@ def find_links(page, base):
         if (host == urlparse(base).netloc.lower() or host in ("law.moj.gov.tw", "www.moj.gov.tw", "moj.gov.tw")) \
                 and "LawAll" not in full and "LawSingle" not in full:
             continue                                   # 網站自己的導覽列、頁尾連結不要（國家法律頁 LawAll 除外）
+        if any(b in host for b in SKIP_HOST) or full in out:
+            continue
+        out.append(full)
+    # 連結也可能藏在 onclick、window.open、script 或一般文字裡，所以再掃一次頁面裡所有完整網址
+    for m in re.finditer(r"https?://[^\s\"'<>\\)]+", page):
+        full = html.unescape(m.group(0)).rstrip(".,;")
+        host = urlparse(full).netloc.lower()
+        if (host == urlparse(base).netloc.lower() or host in ("law.moj.gov.tw", "www.moj.gov.tw", "moj.gov.tw")) \
+                and "LawAll" not in full and "LawSingle" not in full:
+            continue
         if any(b in host for b in SKIP_HOST) or full in out:
             continue
         out.append(full)
@@ -177,7 +190,7 @@ def read_item(u, tries=3):
     STATS["ok"] += 1
     d = re.search(DATE_RE, body) or re.search(r"(\d{2,4}[-./]\d{1,2}[-./]\d{1,2})", body)
     cm = re.search(r"(?:類別|異動類別|訊息類別)[：: ]*(法律|法規命令|行政規則|地方法規|法規草案)", body) or re.search(r"(法律|法規命令|行政規則|地方法規|法規草案)", body[:600])
-    links = find_links(raw, u)
+    links = find_links(raw, u) if EXTRACT_LINKS else []
     return {"title": title, "url": u, "msgid": msgid(u), "date": d.group(1) if d else "", "cat": cm.group(1) if cm else "",
             "link": links[0] if links else "", "links": links[:12], "body": body[:3000]}, "ok"
 
