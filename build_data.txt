@@ -72,6 +72,9 @@ for i in load("moj_manual.json").get("items", []):      # 在自己電腦上執�
         continue
     put("moj", "全國法規資料庫最新訊息", i["url"], norm_date(i.get("date")), "全國法規資料庫", i["title"], i["url"], None, i.get("cat", ""))
 
+for i in load("out/mojrss_items.json").get("items", []):      # 法務部官方 RSS：全國法規最新消息（官網清單本身）
+    put("mojrss", "全國法規資料庫最新訊息（法務部官方 RSS）", i["id"], i["date"], "全國法規資料庫", i["title"], i["url"])
+
 for i in load("out/dep_items.json").get("items", []):
     put("tcm", "中醫藥司公告訊息", i["id"], i["date"], "衛生福利部・中醫藥司", i["title"], i["url"])
 
