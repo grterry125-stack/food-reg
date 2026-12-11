@@ -134,7 +134,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 <p class="sub">用來檢查「官網有的，我們是不是都有」。請自己打開官網的最新訊息清單，把頁面文字全選、複製，貼在下面，按「比對」，網站會逐一告訴你每一則有沒有被我們收錄。比對只在你的瀏覽器裡進行，不會連到官網。</p>
 <div class="f" style="max-width:none">
 <textarea id="ck" rows="8" placeholder="貼上官網最新訊息的文字（可以整頁貼，一行一則或整段都可以）" style="width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit"></textarea>
-<label style="font-weight:400;display:flex;gap:6px;align-items:center"><input type="checkbox" id="ckm" checked> 只比對「全國法規資料庫」來源（含依公報補入）；取消勾選則比對全部來源</label>
+<label style="font-weight:400;display:flex;gap:8px;align-items:center;flex-wrap:wrap">比對範圍：<select id="ckm" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit"><option value="rss">只比對 官方 RSS（全國法規資料庫最新訊息）</option><option value="moj">全國法規資料庫的三個來源（RSS、內文頁、依公報補入）</option><option value="all">全部來源</option></select></label>
 <div class="row"><button class="btn" id="ckb">比對</button><button class="btn sec" id="ckc">清除</button></div>
 <div id="cko" role="status"></div>
 </div>
@@ -252,13 +252,13 @@ $("ckc").onclick=function(){$("ck").value="";$("cko").innerHTML=""};
 $("ckb").onclick=function(){
 var lines=$("ck").value.split(/\r?\n/).map(function(l){return l.trim()}).filter(function(l){var n=nrm(l);return n.length>=8&&!/^[\d\-\/.\s]+$/.test(l)});
 if(!lines.length){$("cko").innerHTML='<div class="note">請先貼上官網清單的文字。</div>';return}
-var only=$("ckm").checked,pool=LIVE.filter(function(d){return!only||d.k==="moj"||d.k==="mojrss"}).map(function(d){return{d:d,n:nrm(d.title)}});
+var sc=$("ckm").value,pool=LIVE.filter(function(d){return sc==="all"||(sc==="moj"?(d.k==="moj"||d.k==="mojrss"):d.k==="mojrss")}).map(function(d){return{d:d,n:nrm(d.title)}});
 var ok=0,rows="";
 lines.forEach(function(l){var key=nrm(l);
 var hit=pool.filter(function(p){return p.n.indexOf(key)>=0||(p.n.length>=12&&key.indexOf(p.n)>=0)||(key.length>=16&&p.n.indexOf(key.slice(0,16))>=0)});
 if(hit.length)ok++;
 rows+='<tr><td>'+esc(l.length>70?l.slice(0,70)+"…":l)+'</td><td>'+(hit.length?'<span class="tag final">找到 '+hit.length+'</span>':'<span class="tag abol">沒找到</span>')+'</td><td>'+(hit.length?esc(hit.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):"")+'</td></tr>'});
-$("cko").innerHTML='<div class="'+(ok===lines.length?'ok':'note')+'">官網清單共 '+lines.length+' 則：找到 '+ok+' 則、沒找到 '+(lines.length-ok)+' 則。'+(only?"（只比對全國法規資料庫來源）":"（比對全部來源）")+'</div><div class="tw" style="margin-top:10px"><table><thead><tr><th>官網項目</th><th>結果</th><th>我們這邊（來源、日期）</th></tr></thead><tbody>'+rows+'</tbody></table></div>'};
+$("cko").innerHTML='<div class="'+(ok===lines.length?'ok':'note')+'">官網清單共 '+lines.length+' 則：找到 '+ok+' 則、沒找到 '+(lines.length-ok)+' 則。'+(sc==="rss"?"（只比對官方 RSS）":sc==="moj"?"（比對全國法規資料庫三個來源）":"（比對全部來源）")+(sc==="rss"?" 注意：RSS 只保留最近十多天（目前最早到 "+(pool.map(function(p){return p.d.date}).filter(Boolean).sort()[0]||"無資料")+"），更早的項目不會被比對到。":"")+'</div><div class="tw" style="margin-top:10px"><table><thead><tr><th>官網項目</th><th>結果</th><th>我們這邊（來源、日期）</th></tr></thead><tbody>'+rows+'</tbody></table></div>'};
 window.addEventListener("hashchange",route);route();lrender();
 </script>
 </body>
