@@ -249,15 +249,17 @@ catch(e){$("lm").innerHTML='<div class="note">無法解析。請確認貼上的�
 fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){UPD=j.updated||"";LIVE=(j.items||[]).map(mk);lrender()}).catch(function(){lrender()});
 function nrm(s){return String(s||"").replace(/[\s\u3000、，,。．.：:；;「」『』“”"'（）()\[\]【】<>《》\-－—_\/]/g,"").toLowerCase()}
 $("ckc").onclick=function(){$("ck").value="";$("cko").innerHTML=""};
+function ckKeys(l){var k=[nrm(l)],m=l.match(/「([^」]*)(」|$)/);if(m&&nrm(m[1]).length>=8)k.push(nrm(m[1]));return k}
+function ckFind(pool,keys){return pool.filter(function(p){return keys.some(function(key){return p.n.indexOf(key)>=0||(p.n.length>=12&&key.indexOf(p.n)>=0)||(key.length>=16&&p.n.indexOf(key.slice(0,16))>=0)})})}
 $("ckb").onclick=function(){
 var lines=$("ck").value.split(/\r?\n/).map(function(l){return l.trim()}).filter(function(l){var n=nrm(l);return n.length>=8&&!/^[\d\-\/.\s]+$/.test(l)});
 if(!lines.length){$("cko").innerHTML='<div class="note">請先貼上官網清單的文字。</div>';return}
-var sc=$("ckm").value,pool=LIVE.filter(function(d){return sc==="all"||(sc==="moj"?(d.k==="moj"||d.k==="mojrss"):d.k==="mojrss")}).map(function(d){return{d:d,n:nrm(d.title)}});
+var sc=$("ckm").value,all=LIVE.map(function(d){return{d:d,n:nrm(d.title)}}),
+pool=all.filter(function(p){return sc==="all"||(sc==="moj"?(p.d.k==="moj"||p.d.k==="mojrss"):p.d.k==="mojrss")});
 var ok=0,rows="";
-lines.forEach(function(l){var key=nrm(l);
-var hit=pool.filter(function(p){return p.n.indexOf(key)>=0||(p.n.length>=12&&key.indexOf(p.n)>=0)||(key.length>=16&&p.n.indexOf(key.slice(0,16))>=0)});
-if(hit.length)ok++;
-rows+='<tr><td>'+esc(l.length>70?l.slice(0,70)+"…":l)+'</td><td>'+(hit.length?'<span class="tag final">找到 '+hit.length+'</span>':'<span class="tag abol">沒找到</span>')+'</td><td>'+(hit.length?esc(hit.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):"")+'</td></tr>'});
+lines.forEach(function(l){var keys=ckKeys(l),hit=ckFind(pool,keys),other=[];
+if(hit.length)ok++;else if(sc!=="all")other=ckFind(all,keys);
+rows+='<tr><td>'+esc(l.length>70?l.slice(0,70)+"…":l)+'</td><td>'+(hit.length?'<span class="tag final">找到 '+hit.length+'</span>':'<span class="tag abol">沒找到</span>')+'</td><td>'+(hit.length?esc(hit.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):(other.length?"<b>其他來源有：</b>"+esc(other.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):"所有來源都沒有"))+'</td></tr>'});
 $("cko").innerHTML='<div class="'+(ok===lines.length?'ok':'note')+'">官網清單共 '+lines.length+' 則：找到 '+ok+' 則、沒找到 '+(lines.length-ok)+' 則。'+(sc==="rss"?"（只比對官方 RSS）":sc==="moj"?"（比對全國法規資料庫三個來源）":"（比對全部來源）")+(sc==="rss"?" 注意：RSS 只保留最近十多天（目前最早到 "+(pool.map(function(p){return p.d.date}).filter(Boolean).sort()[0]||"無資料")+"），更早的項目不會被比對到。":"")+'</div><div class="tw" style="margin-top:10px"><table><thead><tr><th>官網項目</th><th>結果</th><th>我們這邊（來源、日期）</th></tr></thead><tbody>'+rows+'</tbody></table></div>'};
 window.addEventListener("hashchange",route);route();lrender();
 </script>
