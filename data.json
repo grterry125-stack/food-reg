@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 15:52",
+ "updated": "2026-12-12 18:34",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3007,7 +3007,7 @@
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195532",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195586"
  ],
- "moj_cooldown_until": "",
+ "moj_cooldown_until": "2026-12-12T22:34:28",
  "gazette_done": [
   "2026-11-17",
   "2026-11-18",
