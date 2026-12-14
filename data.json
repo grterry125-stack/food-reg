@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 09:59",
+ "updated": "2026-12-14 13:08",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3031,6 +3031,20 @@
  ],
  "items": [
   {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10092",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-14",
+   "dept": "農業部",
+   "title": "修正「農業部農田水利署臺東管理處農田水利事業區域」(如附件)，並自即日生效。",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10092",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "mojrss:294955",
    "k": "mojrss",
    "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
@@ -3829,6 +3843,34 @@
    "lk": 0
   },
   {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10091",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-11",
+   "dept": "農業部",
+   "title": "公告116年度「富邦產物茶葉農作物保險(政府災助連結型)」為農業保險商品。",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10091",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moenv:gazette-170063",
+   "k": "moenv",
+   "sn": "環境部主管法規",
+   "date": "2026-12-11",
+   "dept": "環境部",
+   "title": "環境部公告：修正「限制含聚氯乙烯之平板包材、公告應回收容器及非平板類免洗餐具不得製造、輸入及販賣」公告事項第1項規定，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170063&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200929",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -4443,6 +4485,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200963",
    "lk": 2
+  },
+  {
+   "uid": "mojrss:295053",
+   "k": "mojrss",
+   "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
+   "date": "2026-12-10",
+   "dept": "全國法規資料庫",
+   "title": "修正「臺南市市立高級中等以下學校及幼兒園教師諮商輔導支持體系設立辦法」第四條",
+   "url": "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=295053",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31805",
