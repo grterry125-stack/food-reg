@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 06:27",
+ "updated": "2026-12-14 09:59",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -4414,6 +4414,34 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200946",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200964",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-10",
+   "dept": "全國法規資料庫",
+   "title": "修正「雲林縣弱勢兒童及少年托育費用補助要點」第三點，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200964",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200964",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200963",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-10",
+   "dept": "全國法規資料庫",
+   "title": "修正「臺南市市立高級中等以下學校及幼兒園教師諮商輔導支持體系設立辦法」第四條",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200963",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200963",
    "lk": 2
   },
   {
@@ -19274,6 +19302,20 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200349",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200962",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-10-30",
+   "dept": "全國法規資料庫",
+   "title": "修正「雲林縣政府公共工程金雲獎頒發作業要點」，並自即日起生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200962",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200962",
    "lk": 2
   },
   {
