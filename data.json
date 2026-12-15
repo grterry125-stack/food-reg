@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:47",
+ "updated": "2026-12-16 00:45",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -45154,6 +45154,20 @@
    "dept": "衛生福利部・中醫藥司",
    "title": "第2次公告徵求辦理本部114-115年度「建立中醫社區健康照護網絡計畫」（北區）",
    "url": "https://dep.mohw.gov.tw/DOCMAP/cp-890-81070-108.html",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tcm:80758",
+   "k": "tcm",
+   "sn": "中醫藥司公告訊息",
+   "date": "2024-12-06",
+   "dept": "衛生福利部・中醫藥司",
+   "title": "114年度「中藥廠品管檢驗人員教育訓練」採購案招標公告",
+   "url": "https://dep.mohw.gov.tw/DOCMAP/cp-890-80758-108.html",
    "dl": null,
    "mc": "",
    "url2": null,
