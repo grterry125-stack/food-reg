@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 19:01",
+ "updated": "2026-12-15 21:47",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3866,6 +3866,34 @@
    "dept": "全國法規資料庫",
    "title": "文化部令：修正「文化部海外書展補助作業要點」部分規定，自即日生效",
    "url": "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=295244",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "mof:gazette-170133",
+   "k": "mof",
+   "sn": "財政部主管法規",
+   "date": "2026-12-15",
+   "dept": "財政部",
+   "title": "交通部、內政部、財政部令：修正「道路交通違規罰鍰收入分配及運用辦法」第4條條文，自116年1月1日施行",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170133&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moenv:gazette-170123",
+   "k": "moenv",
+   "sn": "環境部主管法規",
+   "date": "2026-12-15",
+   "dept": "環境部",
+   "title": "環境部公告：修正「購物用塑膠袋限制使用對象、實施方式及實施日期」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170123&log=detailLog",
    "dl": null,
    "mc": "",
    "url2": null,
