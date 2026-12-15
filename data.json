@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 10:00",
+ "updated": "2026-12-15 12:46",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3007,7 +3007,7 @@
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195532",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195586"
  ],
- "moj_cooldown_until": "",
+ "moj_cooldown_until": "2026-12-15T16:46:51",
  "gazette_done": [
   "2026-11-17",
   "2026-11-18",
@@ -3842,6 +3842,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200981",
    "lk": 2
+  },
+  {
+   "uid": "moenv:gazette-170090",
+   "k": "moenv",
+   "sn": "環境部主管法規",
+   "date": "2026-12-14",
+   "dept": "環境部",
+   "title": "環境部令：修正「應回收廢棄物回收清除處理補貼申請審核管理辦法」第2條條文及第13條附表",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170090&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "mojrss:295130",
