@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 06:26",
+ "updated": "2026-12-15 10:00",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -4752,6 +4752,34 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200982",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-11",
+   "dept": "全國法規資料庫",
+   "title": "修正「嘉義市政府工程人員留任獎金支給作業規定」第二點，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200982",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200982",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200983",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-11",
+   "dept": "全國法規資料庫",
+   "title": "修正「經濟部及所屬機關（構）檔案管理考評作業要點」，並自中華民國一百十六年一月一日生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200983",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200983",
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200929",
