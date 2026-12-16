@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 12:01",
+ "updated": "2026-12-16 15:12",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3061,6 +3061,20 @@
    "lk": 2
   },
   {
+   "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=5072&id=31808",
+   "k": "fda",
+   "sn": "食藥署公告",
+   "date": "2026-12-16",
+   "dept": "衛生福利部・食品藥物管理署",
+   "title": "預告修正「中華民國輸入規定F01、F02貨品分類表」草案。",
+   "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=5072&id=31808",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10096",
    "k": "moa",
    "sn": "農業部公告",
@@ -4150,6 +4164,34 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201027",
+   "lk": 2
+  },
+  {
+   "uid": "mojrss:295425",
+   "k": "mojrss",
+   "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
+   "date": "2026-12-15",
+   "dept": "全國法規資料庫",
+   "title": "訂定「臺中市國民中學及國民小學進修部學生學習評量要點」，自即日生效，請查照。",
+   "url": "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=295425",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201032",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-15",
+   "dept": "全國法規資料庫",
+   "title": "訂定「臺中市國民中學及國民小學進修部學生學習評量要點」，自即日生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201032",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201032",
    "lk": 2
   },
   {
@@ -6012,6 +6054,20 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200983",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201031",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-11",
+   "dept": "全國法規資料庫",
+   "title": "訂定「桃園市新屋區衛生所職場霸凌防治措施及申訴調查處理要點」。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201031",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201031",
    "lk": 2
   },
   {
@@ -9529,6 +9585,20 @@
    "lk": 2
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201030",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-08",
+   "dept": "全國法規資料庫",
+   "title": "訂定「桃園市中壢區衛生所職場霸凌防治措施及申訴調查處理要點」。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201030",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201030",
+   "lk": 2
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200879",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -12354,6 +12424,20 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200997",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201029",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-03",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府地政局115年12月3日新北地籍字第1152378817號令:修正「新北市政府地政局所屬各地政事務所受理人民申請土地登記案件處理期限表」，並自115年12月21日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201029",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201029",
    "lk": 2
   },
   {
