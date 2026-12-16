@@ -33,6 +33,8 @@ jobs:
         continue-on-error: true
       - name: 全國法規資料庫最新訊息
         run: python fetch_moj_sitemap.txt
+        env:
+          FORCE_MOJ: ${{ github.event_name == 'workflow_dispatch' }}
         continue-on-error: true
       - name: 合併資料
         run: python build_data.txt
