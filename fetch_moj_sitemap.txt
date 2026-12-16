@@ -15,7 +15,7 @@
 """
 import socket
 import argparse, html, json, os, re, time, urllib.request
-from datetime import datetime
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urlparse, urljoin
 
@@ -291,7 +291,11 @@ def write_flag(**flag):
 
 if __name__ == "__main__":
     until = cooldown_until()
-    if until and datetime.utcnow().isoformat(timespec="seconds") < until:
+    if os.environ.get("FORCE_MOJ") == "true":        # 手動按 Run workflow 時，略過冷卻，直接試一次
+        print("手動執行：略過冷卻，直接嘗試一次。")
+        until = ""
+    now_utc = datetime.now(timezone.utc).replace(tzinfo=None).isoformat(timespec="seconds")
+    if until and now_utc < until:
         print(f"全國法規資料庫目前冷卻中（到 {until} UTC 前不再嘗試），避免一直敲門。")
         write_flag(cooldown_keep=until)
     else:
