@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-17 23:58",
+ "updated": "2026-12-18 03:02",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
   "https://www.judicial.gov.tw/jfont/wordsearch.asp"
  ],
  "moj_bad": [
-  "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162692",
-  "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162693",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162694",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162695",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162696",
@@ -2993,6 +2991,8 @@
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170181",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170182",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170183",
+  "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170184",
+  "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170185",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170186",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170187",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170188",
