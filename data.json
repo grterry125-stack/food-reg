@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:14",
+ "updated": "2026-12-17 11:59",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -5117,6 +5117,34 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201045",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201047",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-15",
+   "dept": "全國法規資料庫",
+   "title": "「中華民國一百十四年度總決算附屬單位決算編製要點」自即日停止適用。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201047",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201047",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201046",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-15",
+   "dept": "全國法規資料庫",
+   "title": "訂定「中華民國一百十五年度總決算附屬單位決算編製要點」，並自即日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201046",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201046",
    "lk": 2
   },
   {
