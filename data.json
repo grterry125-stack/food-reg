@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 05:57",
+ "updated": "2026-12-17 09:14",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -5103,6 +5103,20 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201033",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201045",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-15",
+   "dept": "全國法規資料庫",
+   "title": "訂定「嘉義縣公立國民中小學學生宿舍管理作業要點」",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201045",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201045",
    "lk": 2
   },
   {
