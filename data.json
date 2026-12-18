@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 11:52",
+ "updated": "2026-12-18 15:02",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3034,6 +3034,34 @@
   "2026-12-17"
  ],
  "items": [
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10102",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-18",
+   "dept": "農業部",
+   "title": "公告委託國立屏東科技大學為百慕達草品種性狀檢定及追蹤檢定之檢定機構，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10102",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10101",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-18",
+   "dept": "農業部",
+   "title": "預告訂定「本部審查一百十六年度老年農民福利津貼暫行條例第四條第三項第一款所定農業所得以外之個人綜合所得稅各類所得總額新臺幣五十萬元以上，以財政部財政資訊中心提供一百十四年度農業所得以外之個人綜合所得稅各類所得總額為基準」",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10101",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
   {
    "uid": "gazette:gazette-170196",
    "k": "gazette",
