@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 14:51",
+ "updated": "2026-12-22 16:06",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -4213,6 +4213,20 @@
    "lk": 2
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201110",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-21",
+   "dept": "全國法規資料庫",
+   "title": "修正「臺中市社區大學收退費基準」第四點，自即日起生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201110",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201110",
+   "lk": 2
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10102",
    "k": "moa",
    "sn": "農業部公告",
@@ -6481,6 +6495,34 @@
    "lk": 2
   },
   {
+   "uid": "tpe:FL002558-115.12.17-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-17",
+   "dept": "臺北市政府",
+   "title": "修正「中低收入老人生活津貼發給辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL002558",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL066325-115.12.17-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-17",
+   "dept": "臺北市政府",
+   "title": "修正「身心障礙者生活補助費發給辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL066325",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "mojrss:295401",
    "k": "mojrss",
    "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
@@ -7470,6 +7512,48 @@
    "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10098",
    "dl": null,
    "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL075335-115.12.16-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-16",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市市有不動產參與都市更新申請分配更新後房地注意事項」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL075335",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL106610-115.12.16-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-16",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市封閉式吸菸區認養作業要點」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL106610",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL107437-115.12.16-訂定",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-16",
+   "dept": "臺北市政府",
+   "title": "訂定「臺北市立各級學校兼任行政職務教師兼職處理辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL107437",
+   "dl": null,
+   "mc": "地方法規",
    "url2": null,
    "nd": null,
    "lk": 0
@@ -9603,6 +9687,20 @@
    "lk": 2
   },
   {
+   "uid": "tpe:FL038034-115.12.14-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-14",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市性侵害被害人補助辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL038034",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "mojrss:295130",
    "k": "mojrss",
    "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
@@ -10539,6 +10637,34 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201031",
    "lk": 2
+  },
+  {
+   "uid": "tpe:FL050623-115.12.11-停止適用",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-11",
+   "dept": "臺北市政府",
+   "title": "停止適用「臺北市國民中小學特殊教育班實施要點」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL050623",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL051477-115.12.11-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-11",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府處理工業區內平面設計類似集合住宅原則」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL051477",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200929",
@@ -14083,6 +14209,76 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7517",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-08",
+   "dept": "新北市政府",
+   "title": "新北市政府115年12月8日新北府教特字第1152433234號函:訂定「新北市政府特殊教育地方輔導團設置及運作要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7517",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL017146-115.12.08-停止適用",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-08",
+   "dept": "臺北市政府",
+   "title": "停止適用「臺北市政府暨所屬各機關保送語言訓練測驗中心進修實施要點」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL017146",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL017150-115.12.08-停止適用",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-08",
+   "dept": "臺北市政府",
+   "title": "停止適用「臺北市政府所屬各機關學校技工、工友、駕駛訓練執行作業規定」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL017150",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL085399-115.12.08-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-08",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府衛生局生物安全會作業要點」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL085399",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL107088-115.12.08-停止適用",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-08",
+   "dept": "臺北市政府",
+   "title": "停止適用「台北市政府「市長與同仁有約」實施計畫」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL107088",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200879",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -14739,6 +14935,48 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201003",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7518",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-07",
+   "dept": "新北市政府",
+   "title": "新北市政府115年12月7日新北府民自字第1152387850號函:訂定「新北市里民活動場所租金補助要點」，並自116年1月1日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7518",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7519",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-07",
+   "dept": "新北市政府",
+   "title": "新北市政府115年12月7日新北府民自字第1152387850號函:訂定「新北市里民活動場所租金補助作業規範」，並自116年1月1日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7519",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL078666-115.12.07-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-07",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市工程專家諮詢服務團運作要點」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL078666",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31802",
@@ -15817,6 +16055,34 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200996",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7515",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-04",
+   "dept": "新北市政府",
+   "title": "新北市政府115年12月4日新北府主公預字第1152401949號函:修正「新北市總預算案未能依限審議完成時執行補充規定」名稱為「新北市總預算案未能依限審議完成時預算執行之補充規定」，並修正全文，自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7515",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL034795-115.12.04-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-04",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府衛生局因應業務需要遴用專案人員補助要點」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL034795",
+   "dl": null,
+   "mc": "行政規則",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "tcm:88674",
@@ -16925,6 +17191,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7520",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-03",
+   "dept": "新北市政府",
+   "title": "新北市政府地政局115年12月3日新北地籍字第1152378817號令:修正「新北市政府地政局所屬各地政事務所受理人民申請土地登記案件處理期限表」，並自115年12月21日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7520",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10075",
    "k": "moa",
    "sn": "農業部公告",
@@ -17809,6 +18089,48 @@
    "url": "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=294343",
    "dl": null,
    "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7511",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-02",
+   "dept": "新北市政府",
+   "title": "新北市政府115年12月2日新北府交裁字第1155064536號函:修正「新北市政府車輛行車事故鑑定會設置要點」第4點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7511",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL015149-115.12.02-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-02",
+   "dept": "臺北市政府",
+   "title": "修正「性別平等工作法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL015149",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL023221-115.12.02-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-02",
+   "dept": "臺北市政府",
+   "title": "修正「就業保險法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL023221",
+   "dl": null,
+   "mc": "地方法規",
    "url2": null,
    "nd": null,
    "lk": 0
@@ -19055,6 +19377,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7510",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-12-01",
+   "dept": "新北市政府",
+   "title": "新北市政府消防局115年12月1日新北消民字第1152382768號函:修正「新北市政府消防局消防救難志工因公傷亡慰問金核發要點」第2點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7510",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200756",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -19705,6 +20041,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7509",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-30",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月30日新北府工施字第1152329877號函:訂定「新北市營建剩餘土石方管理基金補助及管考作業要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7509",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10068",
    "k": "moa",
    "sn": "農業部公告",
@@ -20154,6 +20504,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200992",
    "lk": 2
+  },
+  {
+   "uid": "tpe:FL017006-115.11.27-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-27",
+   "dept": "臺北市政府",
+   "title": "修正「公務人員留職停薪辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL017006",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "tcm:88610",
@@ -21145,6 +21509,48 @@
    "lk": 0
   },
   {
+   "uid": "ntpc:7505",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-25",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月25日新北府法規字第1152218205號令:修正「新北市高級中等以下學校多元資優教育方案實施辦法」。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7505",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7506",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-25",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月25日新北府法規字第1152234733號令:訂定「新北市營建剩餘土石方管理基金收支保管及運用辦法」。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7506",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7507",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-25",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月25日新北府法規字第1152236593號令:修正「新北市政府動物保護防疫處組織規程」部分條文。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7507",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10058",
    "k": "moa",
    "sn": "農業部公告",
@@ -21567,6 +21973,34 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200998",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7514",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-24",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月24日新北府財稅字第1152097301號公告:預告修正「新北市地方稅分期繳納辦法」第9條。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7514",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL093442-115.11.24-廢止",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-24",
+   "dept": "臺北市政府",
+   "title": "廢止「臺北市外送平台業者管理自治條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL093442",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10056",
@@ -22173,6 +22607,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200696",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7504",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-23",
+   "dept": "新北市政府",
+   "title": "新北市政府交通事件裁決處115年11月23日新北裁管字第1155050475號函:修正「新北市政府交通事件裁決處沒入車輛拍賣及委託廠商銷毀作業要點」第2點、第5點、第9點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7504",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10044",
@@ -22827,6 +23275,76 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7512",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-20",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月20日新北府民戶字第1152224854號令:修正「新北市政府發放生育獎勵金補助要點」，並自116年1月1日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7512",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL001424-115.11.20-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-20",
+   "dept": "臺北市政府",
+   "title": "修正「中華民國刑法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL001424",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL014277-115.11.20-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-20",
+   "dept": "臺北市政府",
+   "title": "修正「農業發展條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL014277",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL014497-115.11.20-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-20",
+   "dept": "臺北市政府",
+   "title": "修正「山坡地保育利用條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL014497",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL014513-115.11.20-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-20",
+   "dept": "臺北市政府",
+   "title": "修正「水土保持法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL014513",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10041",
    "k": "moa",
    "sn": "農業部公告",
@@ -23411,6 +23929,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7513",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-19",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月19日新北府環規字第1152292809號公告:預告修正「新北市政府環境影響評估審查委員會組織規程」第3條、第9條。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7513",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10032",
    "k": "moa",
    "sn": "農業部公告",
@@ -23905,6 +24437,48 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201108",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7503",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-18",
+   "dept": "新北市政府",
+   "title": "新北市政府消防局115年11月18日新北消秘字第1152282036號函:修正「新北市政府消防局影音檔案分享平台使用管理要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7503",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7508",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-18",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月18日新北府交管字第1152289347號令:修正「新北市政府市區公車服務路線營運虧損補貼計畫執行管理要點」第3點及第5點附件一，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7508",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7499",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-18",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月18日新北府法規字第1152159668號令:修正「新北市政府綠美化環境景觀處組織規程」。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7499",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31793",
@@ -24541,6 +25115,48 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7502",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-17",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月17日新北府主公預字第1152279502號函:修正「新北市政府天然災害救災經費處理作業要點」第3點、第7點、第15點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7502",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL003715-115.11.17-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-17",
+   "dept": "臺北市政府",
+   "title": "修正「民間參與公共建設甄審會組織及評審辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL003715",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL012469-115.11.17-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-17",
+   "dept": "臺北市政府",
+   "title": "修正「計程車客運服務業申請核准經營辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL012469",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169499",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -24839,6 +25455,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200988",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7516",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-16",
+   "dept": "新北市政府",
+   "title": "新北市石門區公所115年11月16日新北石民字第1153863879號令:廢止「新北市石門區區民生活扶助補助要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7516",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moalaw:gazette-169484",
@@ -25263,6 +25893,20 @@
    "lk": 2
   },
   {
+   "uid": "tpe:FL004049-115.11.13-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-13",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市高氯離子混凝土建築物善後處理自治條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL004049",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169457",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -25657,6 +26301,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7497",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-11",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月11日新北府法規字第1152122941號令:修正「新北市立高級中等學校教師每週教學節數標準」第15條及第3條附表一。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7497",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169377",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -25763,6 +26421,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200488",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7498",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-10",
+   "dept": "新北市政府",
+   "title": "新北市政府殯葬管理處115年11月10日新北殯儀字第1155123306號函:修正「新北市政府殯葬管理處聯合奠祭捐款作業要點」第9點，並自115年11月1日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7498",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moenv:gazette-169333",
@@ -25947,6 +26619,62 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7500",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-06",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月6日新北府教中字第1152197927號令:修正「新北市高級中等以上學校原住民學生獎學金發給要點」第2點、第5點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7500",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7501",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-06",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月6日新北府勞育字第1152135572號公告:預告修正「新北市各勞工中心場地使用收費標準」第2條附表。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7501",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL012445-115.11.06-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-06",
+   "dept": "臺北市政府",
+   "title": "修正「汽車運輸業管理規則」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL012445",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL012455-115.11.06-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-06",
+   "dept": "臺北市政府",
+   "title": "修正「道路交通安全規則」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL012455",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moenv:gazette-169275",
    "k": "moenv",
    "sn": "環境部主管法規",
@@ -26059,6 +26787,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7496",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-05",
+   "dept": "新北市政府",
+   "title": "新北市政府建築工程處115年11月5日新北築法字第1152235262號函:修正「新北市政府違章建築拆除大隊國家賠償事件處理委員會設置要點」名稱為「新北市政府建築工程處國家賠償事件處理委員會設置要點」，並修正全文，自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7496",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169261",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -26157,6 +26899,34 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7494",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-04",
+   "dept": "新北市政府",
+   "title": "新北市政府消防局115年11月4日新北消人字第1152148758號函:停止適用「新北市政府消防局女性隊員勤務指派原則」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7494",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7490",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-04",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月4日新北府法規字第1152103338號令:修正「新北市河川高灘地綠美化園區場地使用收費標準」第3條。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7490",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169239",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -26253,6 +27023,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200388",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7489",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-03",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月3日新北府研資字第1152436693號函:訂定「新北市政府人工智慧應用內控管理要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7489",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200465",
@@ -26395,6 +27179,34 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7488",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-11-02",
+   "dept": "新北市政府",
+   "title": "新北市政府115年11月2日新北府秘文字第1152099334號函:修正「新北市政府所屬各機關學校發文代字編訂原則」第8點附件二，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7488",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL015150-115.11.02-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-11-02",
+   "dept": "臺北市政府",
+   "title": "修正「性別平等工作法施行細則」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL015150",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "mof:gazette-169173",
    "k": "mof",
    "sn": "財政部主管法規",
@@ -26505,6 +27317,48 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200962",
    "lk": 2
+  },
+  {
+   "uid": "tpe:FL019335-115.10.30-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-30",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市里民活動場所租金補助辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL019335",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL004456-115.10.30-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-30",
+   "dept": "臺北市政府",
+   "title": "修正「違反道路交通管理事件統一裁罰基準及處理細則」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL004456",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL012455-115.10.30-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-30",
+   "dept": "臺北市政府",
+   "title": "修正「道路交通安全規則」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL012455?date=20261030",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moalaw:gazette-169151",
@@ -26644,6 +27498,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7495",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-29",
+   "dept": "新北市政府",
+   "title": "新北市政府環境保護局115年10月29日新北環秘字第1152115556號函:訂定「新北市政府環境保護局勞工退休準備金監督委員會設置要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7495",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169117",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -26734,6 +27602,34 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200324",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7493",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-28",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月28日新北府城設字第11521335361號令:修正「新北市都市設計及土地使用開發許可審議作業要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7493",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL093199-115.10.28-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-28",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市檢舉非法經營一般觀光旅館業旅館業民宿獎勵辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL093199",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moalaw:gazette-169084",
@@ -26899,6 +27795,48 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200272",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7492",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-27",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月27日新北府教衛環字第1152077120號令:修正「新北市公立高級中等以下學校校園場地開放使用要點」名稱為「新北市立高級中等以下學校校園場地開放使用要點」，並修正部分規定及第3點附件一、附件二，自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7492",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL024800-115.10.27-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-27",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市原住民婦女扶助自治條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL024800",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL025415-115.10.27-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-27",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市消費場所強制投保公共意外責任保險實施辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL025415",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moalaw:gazette-169083",
@@ -27071,6 +28009,34 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7491",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-22",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月22日新北府教國字第1152068706號令:修正「新北市國民小學教師每週授課節數補充規定」第4點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7491",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL024512-115.10.22-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-22",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府財政局組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL024512",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moalaw:gazette-169026",
    "k": "moalaw",
    "sn": "農業部主管法規",
@@ -27229,6 +28195,90 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200202",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7483",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-21",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月21日新北府法規字第1152011549號令:修正「新北市政府工務局組織規程」第8條、第14條。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7483",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "ntpc:7484",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-21",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月21日新北府法規字第11520115491號令:修正「新北市政府違章建築拆除大隊組織規程」名稱為「新北市政府建築工程處組織規程」，並修正全文。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7484",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL004208-115.10.21-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-21",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市拆除合法建築物賸餘部分就地整建自治條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL004208",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL006159-115.10.21-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-21",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市娛樂稅徵收自治條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL006159",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL001700-115.10.21-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-21",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市各區公所組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL001700",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL001708-115.10.21-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-21",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府工務局公園路燈工程管理處組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL001708",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "mof:gazette-168996",
@@ -27603,6 +28653,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7486",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-16",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月16日新北府農防字第1152332221號公告:預告訂定「新北市公立寵物生命園區使用收費標準」。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7486",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=5072&id=31778",
    "k": "fda",
    "sn": "食藥署公告",
@@ -27771,6 +28835,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7482",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-14",
+   "dept": "新北市政府",
+   "title": "新北市政府教育局115年10月14日新北教特字第1152017186號令:廢止「新北市政府教育局學生申訴評議委員會設置要點」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7482",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "mof:gazette-168871",
    "k": "mof",
    "sn": "財政部主管法規",
@@ -27883,6 +28961,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7481",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-12",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月12日新北府城設字第11520221161號令:訂定「新北市中和區華新街（興南路與忠孝街間南北向路段）兩側建築基地都市設計審議原則」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7481",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "mof:gazette-168799",
    "k": "mof",
    "sn": "財政部主管法規",
@@ -27961,6 +29053,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200066",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7485",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-08",
+   "dept": "新北市政府",
+   "title": "新北市政府115年10月8日新北府民殯字第1155121625號公告:預告修正「新北市公立殯儀館設施及服務收費標準」第3條附表。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7485",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31744",
@@ -28089,6 +29195,20 @@
    "lk": 2
   },
   {
+   "uid": "tpe:FL040117-115.10.07-廢止",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-07",
+   "dept": "臺北市政府",
+   "title": "廢止「臺北市土地界標申購辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL040117",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31742",
    "k": "fda",
    "sn": "食藥署公告",
@@ -28210,6 +29330,34 @@
    "url": "https://oaout.moenv.gov.tw/law/NewsContent.aspx?id=44209",
    "dl": null,
    "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL024508-115.10.06-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-06",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府社會局組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL024508",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL013384-115.10.06-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-06",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市立陽明教養院組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL013384",
+   "dl": null,
+   "mc": "地方法規",
    "url2": null,
    "nd": null,
    "lk": 0
@@ -28465,6 +29613,34 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200013",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7478",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-10-02",
+   "dept": "新北市政府",
+   "title": "新北市政府工務局115年10月2日新北工施字第1151952509號函:訂定「新北市政府工務局補助各區公所經費及管考作業規範」，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7478",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL107150-115.10.02-訂定",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-10-02",
+   "dept": "臺北市政府",
+   "title": "訂定「臺北市基隆河流域污水下水道系統加嚴放流水標準」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL107150",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "mof:gazette-168642",
@@ -28803,6 +29979,20 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7474",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-09-30",
+   "dept": "新北市政府",
+   "title": "新北市政府115年9月30日新北府法規字第1151835902號令:訂定「新北市國民小學及國民中學學生獎懲辦法」。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7474",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200264",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -28857,6 +30047,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199919",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7479",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-09-29",
+   "dept": "新北市政府",
+   "title": "新北市政府115年9月29日新北府水河計字第1151889735號公告:預告修正「新北市透水保水設施審查及查驗收費標準」第2條。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7479",
+   "dl": null,
+   "mc": "法規草案",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "mof:gazette-168585",
@@ -29211,6 +30415,48 @@
    "lk": 2
   },
   {
+   "uid": "ntpc:7473",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-09-23",
+   "dept": "新北市政府",
+   "title": "新北市政府115年9月23日新北府法規字第1151781143號令:修正「新北市政府地政局組織規程」第4條、第5條。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7473",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL013534-115.09.23-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-09-23",
+   "dept": "臺北市政府",
+   "title": "修正「醫療法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL013534",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL070803-115.09.23-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-09-23",
+   "dept": "臺北市政府",
+   "title": "修正「高級中等教育法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL070803",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200262",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -29307,6 +30553,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199858",
    "lk": 2
+  },
+  {
+   "uid": "ntpc:7476",
+   "k": "ntpc",
+   "sn": "新北市政府電子法規查詢系統（官方 RSS）",
+   "date": "2026-09-22",
+   "dept": "新北市政府",
+   "title": "新北市政府115年9月22日新北府教國字第1151879059號令:修正「新北市立國民中學及國民小學校長遴選委員會設置及作業要點」第15點、第18點，並自即日生效。",
+   "url": "https://web.law.ntpc.gov.tw/news.aspx?msgid=7476",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200261",
@@ -31522,6 +32782,20 @@
    "lk": 2
   },
   {
+   "uid": "tpe:FL019181-115.08.20-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-08-20",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市議會組織自治條例」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL019181",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199475",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -31604,6 +32878,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199372",
    "lk": 2
+  },
+  {
+   "uid": "tpe:FL004999-115.08.19-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-08-19",
+   "dept": "臺北市政府",
+   "title": "修正「總統副總統選舉罷免法（新 84.08.09 制定）」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL004999",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200256",
@@ -31982,6 +33270,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199332",
    "lk": 2
+  },
+  {
+   "uid": "tpe:FL001351-115.08.17-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-08-17",
+   "dept": "臺北市政府",
+   "title": "修正「民法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL001351",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199331",
@@ -35134,6 +36436,20 @@
    "lk": 2
   },
   {
+   "uid": "tpe:FL024508-115.07.01-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-07-01",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府社會局組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL024508",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=199458",
    "k": "moj",
    "sn": "全國法規資料庫最新訊息",
@@ -37064,6 +38380,20 @@
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198257",
    "lk": 2
+  },
+  {
+   "uid": "tpe:FL024470-115.06.05-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-06-05",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市政府兵役局組織規程」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL024470",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198647",
