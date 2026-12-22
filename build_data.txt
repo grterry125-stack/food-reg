@@ -75,6 +75,14 @@ for i in load("moj_manual.json").get("items", []):      # 在自己電腦上執�
 for i in load("out/mojrss_items.json").get("items", []):      # 法務部官方 RSS：全國法規最新消息（官網清單本身）
     put("mojrss", "全國法規資料庫最新訊息（法務部官方 RSS）", i["id"], i["date"], "全國法規資料庫", i["title"], i["url"])
 
+for i in load("moj_added.json").get("items", []):          # 人工補漏：官網清單有、但 RSS 與內文頁都沒收到的項目
+    if (i.get("title") or "").strip():
+        put("mojadd", "全國法規資料庫最新訊息（人工補漏，依官網清單）", i.get("uid") or i["title"], norm_date(i.get("date")),
+            "全國法規資料庫", i["title"], i.get("url") or "https://law.moj.gov.tw/News/NewsList.aspx?type=all", None, i.get("mc", ""))
+
+for i in load("out/localgov_items.json").get("items", []):    # 新北市、臺北市等地方政府自己的法規系統
+    put(i["k"], i["sn"], i["id"], i["date"], i["dept"], i["title"], i["url"], None, i.get("mc", ""))
+
 for i in load("out/dep_items.json").get("items", []):
     put("tcm", "中醫藥司公告訊息", i["id"], i["date"], "衛生福利部・中醫藥司", i["title"], i["url"])
 

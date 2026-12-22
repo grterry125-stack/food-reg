@@ -79,6 +79,7 @@ del{background:var(--hit);color:var(--hi)}ins{background:var(--lot);color:var(--
 .flow li::before{content:counter(s) ". ";font-weight:700;color:var(--brand)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 .chip input{margin-right:4px}
+#ck:empty:before{content:attr(data-ph);color:var(--mute)}
 .chip[disabled]{opacity:.4;cursor:default}
 select.ps{padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit}
 mark{background:var(--midt);color:inherit;border-radius:3px;padding:0 2px}
@@ -133,9 +134,10 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 <h1>核對官網清單</h1>
 <p class="sub">用來檢查「官網有的，我們是不是都有」。請自己打開官網的最新訊息清單，把頁面文字全選、複製，貼在下面，按「比對」，網站會逐一告訴你每一則有沒有被我們收錄。比對只在你的瀏覽器裡進行，不會連到官網。</p>
 <div class="f" style="max-width:none">
-<textarea id="ck" rows="8" placeholder="貼上官網最新訊息的文字（可以整頁貼，一行一則或整段都可以）" style="width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit"></textarea>
-<label style="font-weight:400;display:flex;gap:8px;align-items:center;flex-wrap:wrap">比對範圍：<select id="ckm" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit"><option value="rss">只比對 官方 RSS（全國法規資料庫最新訊息）</option><option value="moj">全國法規資料庫的三個來源（RSS、內文頁、依公報補入）</option><option value="all">全部來源</option></select></label>
-<div class="row"><button class="btn" id="ckb">比對</button><button class="btn sec" id="ckc">清除</button></div>
+<div id="ck" contenteditable="true" role="textbox" aria-label="貼上官網清單" data-ph="在官網清單頁按 Ctrl+A 全選、Ctrl+C 複製，再點這裡按 Ctrl+V 貼上（用這種方式貼上，會一併帶入每一則的官網連結）" style="min-height:140px;max-height:320px;overflow:auto;white-space:pre-wrap;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf)"></div>
+<label style="font-weight:400;display:flex;gap:8px;align-items:center;flex-wrap:wrap">比對範圍：<select id="ckm" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit"><option value="rss">只比對 官方 RSS（全國法規資料庫最新訊息）</option><option value="moj">全國法規資料庫與地方政府來源（RSS、內文頁、依公報補入、新北市、臺北市）</option><option value="all">全部來源</option></select></label>
+<div class="row"><button class="btn" id="ckb">比對</button><button class="btn sec" id="ckadd" disabled hidden>把沒找到的加入補漏清單</button><button class="btn sec" id="ckdl" hidden>下載補漏檔</button><button class="btn sec" id="ckc">清除</button></div>
+<p class="sub" id="ckhint" style="font-size:14px;margin:0" hidden>沒找到的項目可以加入「補漏清單」，下載 moj_added.json 後上傳到 GitHub，網站就會永久列出，來源標示為「人工補漏」。</p>
 <div id="cko" role="status"></div>
 </div>
 </section>
@@ -171,6 +173,8 @@ var SRC=[
 {k:"moalaw",n:"農業部主管法規共用系統",u:"https://law.moa.gov.tw/index.aspx",c:"農業部法規訂定、修正、廢止與草案預告",m:"網頁最新訊息表"},
 {k:"mof",n:"財政部主管法規共用系統",u:"https://law-out.mof.gov.tw/index.aspx",c:"財政部（含關務署）法規訊息與草案預告",m:"網頁最新訊息表"},
 {k:"moenv",n:"環境部主管法規共用系統",u:"https://oaout.moenv.gov.tw/law/",c:"環境部法規、行政函釋與草案預告",m:"網頁最新訊息表"},
+{k:"ntpc",n:"新北市政府電子法規查詢系統（官方 RSS）",u:"https://web.law.ntpc.gov.tw/",c:"新北市自治法規、行政規則的最新動態（官網清單上的新北市項目來源）",m:"新北市官方 RSS（https://web.law.ntpc.gov.tw/rss.aspx）"},
+{k:"tpe",n:"臺北市法規查詢系統（最新訊息）",u:"https://laws.gov.taipei/Law/News",c:"臺北市自治條例、自治規則、行政規則的最新異動（官網清單上的臺北市項目來源）",m:"臺北市法務局公開網頁「最新訊息」表格，每次讀取一頁"},
 {k:"mojrss",n:"全國法規資料庫最新訊息（法務部官方 RSS）",u:"https://www.moj.gov.tw/2204/2795/2798/RSS",c:"官網「最新訊息」清單本身：法律、法規命令、行政規則、地方法規、法規草案，連結與官網清單相同",m:"法務部官方 RSS（約每小時更新，只保留最近十多天，每次累積）。使用條件：非商業用途免費、須標明出處、不得更改連結"},
 {k:"moj",n:"全國法規資料庫（法務部）最新訊息",u:"https://law.moj.gov.tw/Index.aspx",c:"各機關法規訂定、修正、廢止訊息。地方政府項目讀自它的內文頁；中央機關項目在官網清單上直接連到公報，這裡依公報的法規、行政規則、法規草案預告補入，來源名稱會標明「依公報補入」",m:"網站地圖＋最新訊息內文頁（NewsDetail.aspx）。因網站規範無法讀取完整清單，此來源可能不齊全，完整清單請至官網「最新訊息」頁"}];
 var KWL=["CAS", "CNS", "七葉膽", "二溴乙烷", "人造奶油", "大腸菌群", "小米", "中藥材", "公平交易委員會", "分析方法", "化粧品", "尤加利葉", "巴氏殺菌", "方便麵", "木薯", "水產品", "牛肉", "牛乳", "加工助劑", "包裝商品", "可食性內臟", "奶油", "奶粉", "奶精", "巧克力", "母乳", "玉米", "生乳", "生鮮肉品", "再生水", "冰類", "污染物", "米", "米粉", "肉類", "色素", "免洗筷", "卵磷脂", "芒果", "乳品", "乳粉", "乳脂", "乳業", "乳製品", "抽樣", "林產品", "果蔬汁", "油脂", "肥料", "芝麻", "花生", "阿勃勒", "保久乳", "保麗龍", "品名標示", "屎腸球菌", "毒性化學物質", "毒性物質", "氟唑菌醯胺", "珍珠栗粉", "美容", "重金屬", "重組肉", "食用", "食用牛羊脂", "食用氫化油", "食用植物油", "食用豬油", "食用藻類", "食用鹽", "食字第", "食安", "食品", "食鹽", "原產地標示", "家禽", "海苔", "特定豆類", "特定物質", "畜牧場", "畜禽產品", "畜禽類", "純淨水", "紙杯", "紙盒", "紙碗", "紙餐盒", "脂肪抹醬", "酒類", "動物", "動植物体", "屠宰", "屠體內臟", "掛麵", "瓶裝水", "產銷履歷", "蛋", "規定代號", "貨品分類表", "貨品分類號列表", "速食麵", "魚油", "魚產品", "單氯丙二醇", "棕梠油", "植物油", "氯黴素", "發酵乳", "菇蕈", "菇類", "量測不確定度", "飲用水", "飲品", "飲料", "塑膠袋", "微生物", "新城病", "禽類", "葵花籽油", "蜂蜜", "農防字第", "農產品", "農糧", "農藥", "零售業", "飼料", "實驗室", "漁產品", "漁貨", "碳水化合物", "廣告規範", "標示", "歐盟", "熟肉製品", "熱處理奶", "穀物", "穀類", "蔬果植物類", "蔬菜汁", "衛生標準", "衛生講習", "豬瘟", "醋", "濃縮橙汁", "糖漿", "糖類", "輸入規定", "輻射", "餐具", "餐飲", "餐館", "餐廳", "營養師", "營養標示", "營養諮詢", "糞腸球菌", "鮮乳", "點心", "檸檬酸三乙酯", "醬油", "雙酚A", "藥物殘留", "關注化學物質", "礦泉水", "藻類製品", "麵食", "麵粉", "麵條"];
@@ -248,19 +252,46 @@ if(!out.length)throw 0;LIVE=out.concat(LIVE);$("lm").innerHTML='<div class="ok">
 catch(e){$("lm").innerHTML='<div class="note">無法解析。請確認貼上的是完整的 RSS XML（以 &lt;rss 開頭）。</div>'}};
 fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){UPD=j.updated||"";LIVE=(j.items||[]).map(mk);lrender()}).catch(function(){lrender()});
 function nrm(s){return String(s||"").replace(/[\s\u3000、，,。．.：:；;「」『』“”"'（）()\[\]【】<>《》\-－—_\/]/g,"").toLowerCase()}
-$("ckc").onclick=function(){$("ck").value="";$("cko").innerHTML=""};
+var RICH=[],LASTMISS=[],ADD=[],SERVERADD=[],LISTURL="https://law.moj.gov.tw/News/NewsList.aspx?type=all";
+try{ADD=JSON.parse(localStorage.getItem("moj_add")||"[]")}catch(e){}
+function saveAdd(){try{localStorage.setItem("moj_add",JSON.stringify(ADD))}catch(e){}}
+function isoD(s){var m=String(s||"").match(/(\d{2,4})[-\/.](\d{1,2})[-\/.](\d{1,2})/);if(!m)return"";var y=+m[1];if(y<1911)y+=1911;return y+"-"+("0"+m[2]).slice(-2)+"-"+("0"+m[3]).slice(-2)}
+function parseRich(html){var out=[];try{var doc=new DOMParser().parseFromString(html,"text/html");
+doc.querySelectorAll("tr").forEach(function(tr){var a=tr.querySelector("a[href]");if(!a)return;var t=a.textContent.replace(/\s+/g," ").trim();if(nrm(t).length<6)return;
+var cells=Array.prototype.map.call(tr.children,function(c){return c.textContent.replace(/\s+/g," ").trim()});
+var cat=(cells.join(" ").match(/法律|法規命令|行政規則|地方法規|法規草案/)||[""])[0];
+out.push({title:t,url:a.href,date:isoD(cells[0]||cells.join(" ")),mc:cat})});
+if(!out.length)doc.querySelectorAll("a[href]").forEach(function(a){var t=a.textContent.replace(/\s+/g," ").trim();if(nrm(t).length>=10)out.push({title:t,url:a.href,date:"",mc:""})})}catch(e){}
+return out}
+$("ck").addEventListener("paste",function(e){var cd=e.clipboardData;if(!cd)return;var html=cd.getData("text/html"),txt=cd.getData("text/plain");
+e.preventDefault();$("ck").innerText=txt;RICH=html?parseRich(html):[];
+$("cko").innerHTML=RICH.length?'<div class="ok">已讀到 '+RICH.length+' 則官網項目（含連結）。按「比對」。</div>':'<div class="note">這次貼上只有文字、沒有連結。仍可比對，但加入補漏清單時會沒有官網連結。</div>'});
+$("ck").addEventListener("input",function(){if(!$("ck").innerText.trim())RICH=[]});
+$("ckc").onclick=function(){$("ck").innerText="";RICH=[];LASTMISS=[];$("ckadd").disabled=true;$("cko").innerHTML=""};
 function ckKeys(l){var k=[nrm(l)],m=l.match(/「([^」]*)(」|$)/);if(m&&nrm(m[1]).length>=8)k.push(nrm(m[1]));return k}
 function ckFind(pool,keys){return pool.filter(function(p){return keys.some(function(key){return p.n.indexOf(key)>=0||(p.n.length>=12&&key.indexOf(p.n)>=0)||(key.length>=16&&p.n.indexOf(key.slice(0,16))>=0)})})}
 $("ckb").onclick=function(){
-var lines=$("ck").value.split(/\r?\n/).map(function(l){return l.trim()}).filter(function(l){var n=nrm(l);return n.length>=8&&!/^[\d\-\/.\s]+$/.test(l)});
-if(!lines.length){$("cko").innerHTML='<div class="note">請先貼上官網清單的文字。</div>';return}
+var txt=$("ck").innerText,items;
+if(RICH.length&&RICH.some(function(r){return nrm(txt).indexOf(nrm(r.title).slice(0,10))>=0}))items=RICH;
+else items=txt.split(/\r?\n/).map(function(l){return l.trim()}).filter(function(l){var n=nrm(l);return n.length>=8&&!/^[\d\-\/.\s]+$/.test(l)}).map(function(l){return{title:l,url:"",date:isoD(l),mc:(l.match(/法律|法規命令|行政規則|地方法規|法規草案/)||[""])[0]}});
+if(!items.length){$("cko").innerHTML='<div class="note">請先貼上官網清單。</div>';return}
 var sc=$("ckm").value,all=LIVE.map(function(d){return{d:d,n:nrm(d.title)}}),
-pool=all.filter(function(p){return sc==="all"||(sc==="moj"?(p.d.k==="moj"||p.d.k==="mojrss"):p.d.k==="mojrss")});
-var ok=0,rows="";
-lines.forEach(function(l){var keys=ckKeys(l),hit=ckFind(pool,keys),other=[];
-if(hit.length)ok++;else if(sc!=="all")other=ckFind(all,keys);
-rows+='<tr><td>'+esc(l.length>70?l.slice(0,70)+"…":l)+'</td><td>'+(hit.length?'<span class="tag final">找到 '+hit.length+'</span>':'<span class="tag abol">沒找到</span>')+'</td><td>'+(hit.length?esc(hit.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):(other.length?"<b>其他來源有：</b>"+esc(other.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):"所有來源都沒有"))+'</td></tr>'});
-$("cko").innerHTML='<div class="'+(ok===lines.length?'ok':'note')+'">官網清單共 '+lines.length+' 則：找到 '+ok+' 則、沒找到 '+(lines.length-ok)+' 則。'+(sc==="rss"?"（只比對官方 RSS）":sc==="moj"?"（比對全國法規資料庫三個來源）":"（比對全部來源）")+(sc==="rss"?" 注意：RSS 只保留最近十多天（目前最早到 "+(pool.map(function(p){return p.d.date}).filter(Boolean).sort()[0]||"無資料")+"），更早的項目不會被比對到。":"")+'</div><div class="tw" style="margin-top:10px"><table><thead><tr><th>官網項目</th><th>結果</th><th>我們這邊（來源、日期）</th></tr></thead><tbody>'+rows+'</tbody></table></div>'};
+pool=all.filter(function(p){return sc==="all"||(sc==="moj"?(p.d.k==="moj"||p.d.k==="mojrss"||p.d.k==="mojadd"||p.d.k==="ntpc"||p.d.k==="tpe"):p.d.k==="mojrss")});
+var ok=0,rows="";LASTMISS=[];
+items.forEach(function(it){var keys=ckKeys(it.title),hit=ckFind(pool,keys),other=[];
+if(hit.length)ok++;else{LASTMISS.push(it);if(sc!=="all")other=ckFind(all,keys)}
+rows+='<tr><td>'+esc(it.title.length>70?it.title.slice(0,70)+"…":it.title)+(it.url?' <a href="'+esc(it.url)+'" target="_blank" rel="noopener">官網連結</a>':'')+'</td><td>'+(hit.length?'<span class="tag final">找到 '+hit.length+'</span>':'<span class="tag abol">沒找到</span>')+'</td><td>'+(hit.length?esc(hit.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):(other.length?"<b>其他來源有：</b>"+esc(other.slice(0,3).map(function(p){return p.d.sn+"（"+p.d.date+"）"}).join("；")):"所有來源都沒有"))+'</td></tr>'});
+$("ckadd").disabled=!LASTMISS.length;
+$("cko").innerHTML='<div class="'+(ok===items.length?'ok':'note')+'">官網清單共 '+items.length+' 則：找到 '+ok+' 則、沒找到 '+(items.length-ok)+' 則。'+(sc==="rss"?"（只比對官方 RSS）":sc==="moj"?"（比對全國法規資料庫與地方政府來源）":"（比對全部來源）")+(sc==="rss"?" 注意：RSS 只保留最近十多天（目前最早到 "+(pool.map(function(p){return p.d.date}).filter(Boolean).sort()[0]||"無資料")+"），更早的項目不會被比對到。":"")+'</div><div class="tw" style="margin-top:10px"><table><thead><tr><th>官網項目</th><th>結果</th><th>我們這邊（來源、日期）</th></tr></thead><tbody>'+rows+'</tbody></table></div>'};
+$("ckadd").onclick=function(){var n=0;LASTMISS.forEach(function(it){var uid="mojadd:"+nrm(it.title).slice(0,60)+"|"+(it.date||"");
+if(ADD.some(function(a){return a.uid===uid}))return;var rec={uid:uid,title:it.title,url:it.url||LISTURL,date:it.date||"",mc:it.mc||""};ADD.push(rec);n++;
+LIVE.unshift(mk({uid:uid,k:"mojadd",sn:"全國法規資料庫最新訊息（人工補漏，依官網清單）",date:rec.date,dept:"全國法規資料庫",title:rec.title,url:rec.url,mc:rec.mc}))});
+saveAdd();lrender();$("ckadd").disabled=true;$("ckhint").textContent="已加入 "+n+" 則到補漏清單（目前累計 "+ADD.length+" 則，已暫時顯示在清單裡）。請按「下載補漏檔」，把 moj_added.json 上傳到 GitHub 才會永久保留。"};
+$("ckdl").onclick=function(){var m={};SERVERADD.concat(ADD).forEach(function(a){m[a.uid]=a});var rows=Object.keys(m).map(function(k){return m[k]});
+if(!rows.length){$("ckhint").textContent="補漏清單目前是空的。";return}
+var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({updated:new Date().toISOString(),items:rows},null,1)],{type:"application/json"}));a.download="moj_added.json";document.body.appendChild(a);a.click();a.remove();
+$("ckhint").textContent="已下載 moj_added.json（共 "+rows.length+" 則，含網站上已有的）。請到 GitHub：Add file → Upload files 上傳它。"};
+fetch("moj_added.json?t="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.items)SERVERADD=j.items}).catch(function(){});
 window.addEventListener("hashchange",route);route();lrender();
 </script>
 </body>
