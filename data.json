@@ -1,5 +1,16 @@
 {
- "updated": "2026-12-23 07:12",
+ "src_ok": {
+  "moa": "2026-12-23 13:41",
+  "tpe": "2026-12-23 13:41",
+  "moenv": "2026-12-23 13:41",
+  "tcm": "2026-12-23 13:41",
+  "mojrss": "2026-12-23 13:41",
+  "ntpc": "2026-12-23 13:41",
+  "fda": "2026-12-23 13:41",
+  "moj": "2026-12-23 13:41",
+  "mof": "2026-12-23 13:41"
+ },
+ "updated": "2026-12-23 13:41",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3038,6 +3049,76 @@
  ],
  "items": [
   {
+   "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31816",
+   "k": "fda",
+   "sn": "食藥署公告",
+   "date": "2026-12-23",
+   "dept": "衛生福利部・食品藥物管理署",
+   "title": "修正「全民健康保險西醫醫療資源不足地區改善方案巡迴地點列屬藥事法第一百零二條所稱無藥事人員執業之偏遠地區列表」附表六、附表七，並自即日生效。",
+   "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31816",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31815",
+   "k": "fda",
+   "sn": "食藥署公告",
+   "date": "2026-12-23",
+   "dept": "衛生福利部・食品藥物管理署",
+   "title": "修正「藥事法第一百零二條所稱無藥事人員執業之偏遠地區與非屬上述偏遠地區列表」附表二、附表十一，並自即日生效。",
+   "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31815",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "fda:http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31811",
+   "k": "fda",
+   "sn": "食藥署公告",
+   "date": "2026-12-23",
+   "dept": "衛生福利部・食品藥物管理署",
+   "title": "修正「罕見疾病特殊營養食品品目及適應症」，並自即日生效。",
+   "url": "http://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31811",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10114",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-23",
+   "dept": "農業部",
+   "title": "公告花蓮縣鳳林鎮及萬榮鄉編號第2609號水源涵養保安林115年檢訂結果，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10114",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201131",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-23",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府115年12月23日新北府主公預字第11525274591號函:停止適用「新北市各機關編製一百十五年度概算應行注意事項」，並自116年1月1日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201131",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201131",
+   "lk": 2
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10108",
    "k": "moa",
    "sn": "農業部公告",
@@ -4113,6 +4194,76 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201125",
+   "lk": 2
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10113",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-22",
+   "dept": "農業部",
+   "title": "解除臺北市文山區編號第3016號風景保安林部分面積0.377769公頃，併公告該號保安林114年檢訂結果，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10113",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10112",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-22",
+   "dept": "農業部",
+   "title": "公告新北市石碇區編號第1051號土砂捍止保安林114年檢訂結果，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10112",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10111",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-22",
+   "dept": "農業部",
+   "title": "公告即日起受理115年度太平洋大目鮪組漁船申請分配200公噸（全魚重）中西太平洋大目鮪配額",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10111",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "mojrss:296311",
+   "k": "mojrss",
+   "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
+   "date": "2026-12-22",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府地方稅務局個人資料保護管理要點」第八點、第三十點。",
+   "url": "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=296311",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201130",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-22",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府地方稅務局個人資料保護管理要點」第八點、第三十點。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201130",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201130",
    "lk": 2
   },
   {
@@ -5320,6 +5471,20 @@
    "lk": 0
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201129",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-21",
+   "dept": "全國法規資料庫",
+   "title": "訂定「桃園市楊梅區衛生所職場霸凌防治措施及申訴調查處理要點」。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201129",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201129",
+   "lk": 2
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10102",
    "k": "moa",
    "sn": "農業部公告",
@@ -6437,6 +6602,20 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201112",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201126",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-18",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府查核農會辦理農業工作者參加農民及全民健康保險資格審查工作作業要點」，名稱並修正為「桃園市政府抽查農會辦理從事農業工作農民與實際從事農業工作者參加農民及全民健康保險資格審查工作作業要點」。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201126",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201126",
    "lk": 2
   },
   {
@@ -10822,6 +11001,20 @@
    "lk": 0
   },
   {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201127",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-14",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市立美術館聘任人員考核要點」第十一點、第十二點。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201127",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201127",
+   "lk": 2
+  },
+  {
    "uid": "mojrss:295130",
    "k": "mojrss",
    "sn": "全國法規資料庫最新訊息（法務部官方 RSS）",
@@ -11786,6 +11979,20 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201128",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-11",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府文化局暨所屬機關補助政府捐助財團法人補助款作業規範」第八點、第十八點。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201128",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201128",
+   "lk": 2
   },
   {
    "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=200929",
