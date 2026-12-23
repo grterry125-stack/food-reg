@@ -261,11 +261,12 @@ if(q){var act=["勘誤","預告","廢止","停止適用","訂定","修正"].filt
 var GC=null,GN=-1;
 function groups(){if(GC&&GN===LIVE.length)return GC;var of={},list=[],byU={},byK={};
 LIVE.forEach(function(d){var k=gkey(d.title),day=Date.parse(d.date)/864e5,g=null;
-function ok(c,needDate){return !c.ks[d.k]&&(!needDate||Math.abs(c.day-day)<=3)}
+var sk=d.k+(String(d.sn).indexOf("依公報補入")>=0?"+g":"");
+function ok(c,needDate){return !c.ks[sk]&&(!needDate||Math.abs(c.day-day)<=3)}
 if(d.url)g=(byU[d.url]||[]).filter(function(c){return ok(c)})[0];
 if(!g&&k)g=(byK[k]||[]).filter(function(c){return ok(c,true)})[0];
 if(!g){g={id:list.length+1,ks:{},items:[],day:day};list.push(g)}
-g.ks[d.k]=1;g.items.push(d);of[d.uid]=g.id;
+g.ks[sk]=1;g.items.push(d);of[d.uid]=g.id;
 if(d.url)(byU[d.url]=byU[d.url]||[]).push(g);if(k)(byK[k]=byK[k]||[]).push(g)});
 GN=LIVE.length;return GC={of:of,list:list}}
 var SHORT={fda:"食藥署",moa:"農業部",tcm:"中醫藥司",gazette:"行政院公報",moalaw:"農業部法規",mof:"財政部法規",moenv:"環境部法規",mojrss:"全國法規RSS",moj:"全國法規",ntpc:"新北市",tpe:"臺北市"};
