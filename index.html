@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>食品法規智慧通報平台</title>
+<title>RIMS法規智慧鑑別管理系統</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -96,11 +96,24 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 #sum{display:flex;gap:12px;margin:0 0 14px}#sum div{flex:1;border:1px solid var(--line);border-radius:8px;background:var(--surf);padding:10px 14px;font-size:13px;color:var(--mute)}#sum b{display:block;font-size:22px;color:var(--brand)}
 nav{display:flex;align-items:center}#tools{position:relative}#tools summary{cursor:pointer;padding:6px 14px;color:var(--mute);font-weight:500}#tools div{position:absolute;right:0;z-index:20;background:var(--surf);border:1px solid var(--line);border-radius:8px;padding:6px;display:flex;flex-direction:column;white-space:nowrap}
 #lnote{font-size:13px}
+/* 清爽食安風 */
+:root:not([data-theme="dark"]){--bg:#f1f8ee;--surf:#ffffff;--line:#d3e6cc;--brand:#2f7a45;--brandt:#e2f2dc;--ink:#1c2f26}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b18;--surf:#172723;--line:#2b403a;--brand:#5fc5ab;--brandt:#1e3a33;--ink:#e6f0ec}}
+header.top{background:#d6ecd0;border-bottom:1px solid #bcdcb3}header.top .logo{color:#1d5631;font-size:22px}.logo small{display:block;font-size:13px;font-weight:400;opacity:.8}
+header.top nav a,header.top #tools summary{color:#2f5c3c}header.top nav a.on{background:#fff;color:#1d5631}header.top #tools div a{color:var(--ink)}
+.bar,main{max-width:1240px}
+#sum button{flex:1;text-align:left;cursor:pointer;border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:10px;background:var(--surf);padding:10px 14px;font-size:13px;color:var(--mute)}
+#sum button[aria-pressed="true"]{background:var(--brandt);border-color:var(--brand)}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}
+.side{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:14px}.side .filters{grid-template-columns:1fr!important}.side .filters input{grid-column:auto}.side input[type=date]{width:100%}
+@media(max-width:720px){.layout{grid-template-columns:1fr}}
+.item.irow{border-left:6px solid var(--brand)}.item.irow.t預告{border-left-color:#d98a00}.item.irow.t廢止{border-left-color:#b3261e}.item.irow.t新增{border-left-color:#4f9d4a}.item.irow.t公告{border-left-color:#9aa89f}
+:root:not([data-theme="light"]) .logo{}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) header.top{background:#1e3a2a}:root:not([data-theme="light"]) header.top :is(.logo,nav a,#tools summary){color:#d6ecd0}:root:not([data-theme="light"]) header.top nav a.on{background:#172723}}
 </style>
 </head>
 <body>
 <header class="top"><div class="bar">
-<span class="logo">食品法規智慧通報平台</span>
+<span class="logo">RIMS法規智慧鑑別管理系統<small>食品法規公告自動蒐集與篩選</small></span>
 <nav aria-label="主選單"><a href="#live" data-v="live">最新法規公告</a><details id="tools"><summary>工具 ▾</summary><div><a href="#sources" data-v="sources">搜尋來源網站</a><a href="#check" data-v="check">核對官網清單</a><a href="#about" data-v="about">系統流程</a></div></details></nav>
 </div></header>
 <main>
@@ -109,12 +122,14 @@ nav{display:flex;align-items:center}#tools{position:relative}#tools summary{curs
 <h1>最新法規公告</h1>
 <p class="sub">彙整下列來源網站的最新公告，每則都連到官方原文，內容以官方公告為準。</p>
 <div id="sum"></div>
+<p class="sub" style="font-size:13px;margin:0 0 6px">點卡片可直接篩選（會清除搜尋、來源與日期條件），再點一次取消。</p>
 <p class="note" id="lnote"></p>
+<div class="layout"><aside class="side" aria-label="篩選">
 <div class="filters" style="grid-template-columns:2fr auto auto auto">
 <input id="lq" type="search" placeholder="搜尋標題或單位" aria-label="搜尋">
 <select id="ls" aria-label="來源網站"><option value="">全部來源</option></select>
-<label class="chip"><input type="checkbox" id="lf"> 只看食品相關</label>
-<label class="chip"><input type="checkbox" id="lr"> 只看法規類</label>
+<label class="chip" style="display:none"><input type="checkbox" id="lf"> 只看食品相關</label>
+<label class="chip" style="display:none"><input type="checkbox" id="lr"> 只看法規類</label>
 </div>
 <details id="kwbox" style="margin:0 0 14px"><summary style="cursor:pointer">關鍵字篩選（點開）<span id="kwon"></span></summary>
 <div class="row" style="align-items:center;margin:0 0 8px"><span>關鍵字：</span><button class="chip" id="kwall" aria-pressed="false">符合關鍵字清單</button><button class="chip" id="kwclr">清除選取</button><input id="kwin" type="text" placeholder="自訂關鍵字，按 Enter 新增" aria-label="自訂關鍵字" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit;min-width:220px"><span style="color:var(--mute);font-size:14px">選多個時，符合任一個就顯示</span></div>
@@ -125,12 +140,16 @@ nav{display:flex;align-items:center}#tools{position:relative}#tools summary{curs
 <div class="row" style="align-items:center;margin:0 0 14px" id="drow"><span>發布日期：</span>
 <button class="chip" data-r="0" aria-pressed="false">今天</button><button class="chip" data-r="7" aria-pressed="false">近 7 天</button><button class="chip" data-r="30" aria-pressed="false">近 30 天</button><button class="chip" data-r="all" aria-pressed="true">全部</button>
 <input type="date" id="d1" aria-label="起始日期"> <span>～</span> <input type="date" id="d2" aria-label="結束日期"></div>
+</aside><div>
 <div id="pgt" class="row" style="align-items:center;margin:0 0 10px"></div>
 <div class="list" id="llist"></div>
 <div id="pgb" class="row" style="align-items:center;margin:14px 0"></div>
+</div></div>
+<div hidden>
 <h3 style="margin-top:28px">匯入最新 RSS</h3>
 <p class="sub">網頁無法直接連到政府網站。請在瀏覽器開啟 <a href="https://www.fda.gov.tw/tc/rssAnnouncement.ashx" target="_blank" rel="noopener">食藥署公告 RSS</a>，全選複製頁面內容，貼到下方後按「解析」。</p>
 <div class="f" style="max-width:none"><textarea id="lx" rows="5" placeholder="貼上 RSS XML" style="width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit"></textarea><div class="row"><button class="btn" id="lb">解析</button><button class="btn sec" id="lr0">清除匯入的資料</button></div><div id="lm" role="status"></div></div>
+</div>
 </section>
 
 <section class="view" id="v-sources">
@@ -173,7 +192,7 @@ var tcls={"預告":"draft","新增":"final","修正":"","廢止":"abol"};
 var FK=["食品","食安","餐飲","添加物","農藥","動物用藥","過敏原","營養標示","飲用水","屠宰","乳品","中藥材","動植物","防疫"];
 var RK=/預告|廢止|訂定|辦法|標準|規定|草案|修正/;
 function lt(t){return /預告/.test(t)?"預告":/廢止/.test(t)?"廢止":/訂定/.test(t)?"新增":/修正/.test(t)?"修正":"公告"}
-function mk(x){var t=x.title||"";return{uid:x.uid,k:x.k,sn:x.sn,date:x.date||"",dept:x.dept||"",title:t,url:x.url,dl:x.dl,mc:x.mc||"",url2:x.url2||"",ty:lt(t),food:FK.some(function(k){return t.indexOf(k)>=0}),reg:RK.test(t)}}
+function mk(x){var t=x.title||"";return{uid:x.uid,k:x.k,sn:x.sn,date:x.date||"",dept:x.dept||"",title:t,url:x.url,dl:x.dl,mc:x.mc||"",url2:x.url2||"",ty:lt(t),food:KWL.some(function(k){return t.toLowerCase().indexOf(k.toLowerCase())>=0}),reg:RK.test(t)}}
 var SRC=[
 {k:"fda",n:"衛生福利部 食品藥物管理署 公告",u:"https://www.fda.gov.tw/tc/rssAnnouncement.ashx",c:"食品、藥品、醫材公告與法規預告",m:"官方 RSS"},
 {k:"tcm",n:"衛生福利部 中醫藥司 公告訊息",u:"https://dep.mohw.gov.tw/DOCMAP/lp-890-108.html",c:"中醫藥司公告（含得供食品原料使用之中藥材等）",m:"網頁公告清單"},
@@ -238,17 +257,23 @@ GN=LIVE.length;return GC={of:of,list:list}}
 var SHORT={fda:"食藥署",moa:"農業部",tcm:"中醫藥司",gazette:"行政院公報",moalaw:"農業部法規",mof:"財政部法規",moenv:"環境部法規",mojrss:"全國法規RSS",moj:"全國法規",ntpc:"新北市",tpe:"臺北市"};
 function short(x){return(SHORT[x.k]||x.sn)+(x.sn.indexOf("依公報補入")>=0?"（公報補入）":"")}
 function srcLinks(d){var g=groups();return g.list[g.of[d.uid]-1].items.map(function(x){return'<a href="'+esc(x.url)+'" target="_blank" rel="noopener" title="'+esc(x.sn)+'">'+esc(short(x))+'</a>'}).join("、")}
+var CARD="";
+function within(v,a,b){return !!v&&v>=a&&v<=b}
+function recent(d){return within(d.date,shift(7),twToday())}
+var CARDS={n:["近 7 天發布",recent],f:["近 7 天食品相關",function(d){return d.food&&recent(d)}],p:["預告・意見徵詢中",function(d){return within(d.dl,twToday(),"9999")}],s:["7 天內截止",function(d){return within(d.dl,twToday(),shift(-7))}]};
+$("sum").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;CARD=CARD===b.dataset.card?"":b.dataset.card;
+$("lq").value="";$("ls").value="";$("lf").checked=$("lr").checked=false;$("d1").value=$("d2").value="";PAGE=1;lrender()});
 function lrender(){var q=$("lq").value.trim(),f=$("lf").checked,r=$("lr").checked,s=$("ls").value,d1=$("d1").value,d2=$("d2").value,kt=kwTerms();
-var L=LIVE.filter(function(d){return(!s||d.k===s)&&(!kt.length||kt.some(function(t){return has(d.title,t)}))&&(!d1||(d.date&&d.date>=d1))&&(!d2||(d.date&&d.date<=d2))&&(!f||d.food)&&(!r||d.reg)&&(!q||(d.title+d.dept+d.sn).indexOf(q)>=0)});
+var L=LIVE.filter(function(d){return(!CARD||CARDS[CARD][1](d))&&(!s||d.k===s)&&(!kt.length||kt.some(function(t){return has(d.title,t)}))&&(!d1||(d.date&&d.date>=d1))&&(!d2||(d.date&&d.date<=d2))&&(!f||d.food)&&(!r||d.reg)&&(!q||(d.title+d.dept+d.sn).indexOf(q)>=0)});
 $("lnote").textContent="共 "+LIVE.length+" 則；符合目前條件 "+L.length+" 則。每個來源各自列出，同一則公告在不同來源出現時會分別顯示。"+(UPD?"最後自動更新："+UPD+"（時間以台灣為準）。":"")+(s==="moj"?" 其中「依公報補入」"+L.filter(function(d){return d.sn.indexOf("依公報補入")>=0}).length+" 則、從內文頁讀到 "+L.filter(function(d){return d.sn.indexOf("依公報補入")<0}).length+" 則。類別："+["法律","法規命令","行政規則","地方法規","法規草案",""].map(function(c){var n=L.filter(function(d){return d.mc===c}).length;return n?(c||"未分類")+" "+n:""}).filter(Boolean).join("、")+"。注意：全國法規資料庫的網站規範不允許讀取完整的最新訊息清單，這個來源可能缺漏，請以官網為準：https://law.moj.gov.tw/":"");
 var G=groups(),SEEN={},all=L.length;L=L.filter(function(d){var g=G.of[d.uid];if(SEEN[g])return false;SEEN[g]=1;return true});
 $("lnote").textContent=$("lnote").textContent.replace("每個來源各自列出，同一則公告在不同來源出現時會分別顯示。","相同公告合併成一行（顯示 "+L.length+" 行，合併前 "+all+" 則），按來源名稱可開啟各自的連結。");
-var sig=[q,f,r,s,d1,d2,kt.join("|"),PSIZE].join("~");if(sig!==LASTSIG){PAGE=1;LASTSIG=sig}
+var sig=[CARD,q,f,r,s,d1,d2,kt.join("|"),PSIZE].join("~");if(sig!==LASTSIG){PAGE=1;LASTSIG=sig}
 var pages=Math.max(1,Math.ceil(L.length/PSIZE));if(PAGE>pages)PAGE=pages;var from=(PAGE-1)*PSIZE;
 var h="";L.slice(from,from+PSIZE).forEach(function(d){var m=kwMatch(d.title),p=String(d.date||"").split("-");
-h+='<div class="item irow" style="cursor:default"><div class="dt">'+(p.length===3?p[0]+'<b>'+p[1]+'/'+p[2]+'</b>':'日期不明')+'</div><div><h3><a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+hl(d.title,m)+'</a></h3>'+(m.length?kwLine(m):'')+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+'<span>來源：'+srcLinks(d)+'</span><span>'+esc(d.dept)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+'</span>':'')+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div></div>'});
-var G2=groups().list,td=twToday(),nt=G2.filter(function(g){return g.items.some(function(x){return x.date===td})}),fd=nt.filter(function(g){return g.items.some(function(x){return x.food})});
-$("sum").innerHTML='<div>今天發布<b>'+nt.length+' 則</b></div><div>其中食品相關<b>'+fd.length+' 則</b></div><div>最後自動更新<b>'+esc(UPD||"—")+'</b></div>';
+h+='<div class="item irow t'+d.ty+'" style="cursor:default"><div class="dt">'+(p.length===3?p[0]+'<b>'+p[1]+'/'+p[2]+'</b>':'日期不明')+'</div><div><h3><a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+hl(d.title,m)+'</a></h3>'+(m.length?kwLine(m):'')+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+'<span>來源：'+srcLinks(d)+'</span><span>'+esc(d.dept)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+'</span>':'')+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div></div>'});
+var G2=groups().list;
+$("sum").innerHTML=Object.keys(CARDS).map(function(k){var n=G2.filter(function(g){return g.items.some(CARDS[k][1])}).length;return'<button data-card="'+k+'" aria-pressed="'+(CARD===k)+'">'+CARDS[k][0]+'<b>'+n+' 則</b></button>'}).join("");
 $("kwon").textContent=kt.length?"　已套用 "+kt.length+" 個關鍵字":"";
 kwRender();
 var pgh=L.length?pager(L.length,pages,from+1,Math.min(from+PSIZE,L.length)):"";$("pgt").innerHTML=pgh;$("pgb").innerHTML=pgh;
