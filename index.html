@@ -90,18 +90,25 @@ input[type=date]{padding:6px 10px;border:1px solid var(--line);border-radius:8px
 .item a{color:var(--brand);font-weight:500}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:20px;text-align:center}
 @media(prefers-reduced-motion:no-preference){.view.on{animation:f .25s}@keyframes f{from{opacity:.4}to{opacity:1}}}
+.item.irow{display:grid;grid-template-columns:100px 1fr;gap:14px}
+.item .dt{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}.item .dt b{display:block;font-size:20px;color:var(--brand)}
+.item.irow h3{font-size:18px;line-height:1.5;margin:0 0 6px}.item.irow h3 a{color:inherit;text-decoration:none}.item.irow h3 a:hover{text-decoration:underline}
+#sum{display:flex;gap:12px;margin:0 0 14px}#sum div{flex:1;border:1px solid var(--line);border-radius:8px;background:var(--surf);padding:10px 14px;font-size:13px;color:var(--mute)}#sum b{display:block;font-size:22px;color:var(--brand)}
+nav{display:flex;align-items:center}#tools{position:relative}#tools summary{cursor:pointer;padding:6px 14px;color:var(--mute);font-weight:500}#tools div{position:absolute;right:0;z-index:20;background:var(--surf);border:1px solid var(--line);border-radius:8px;padding:6px;display:flex;flex-direction:column;white-space:nowrap}
+#lnote{font-size:13px}
 </style>
 </head>
 <body>
 <header class="top"><div class="bar">
 <span class="logo">食品法規智慧通報平台</span>
-<nav aria-label="主選單"><a href="#live" data-v="live">最新法規公告</a><a href="#sources" data-v="sources">搜尋來源網站</a><a href="#check" data-v="check">核對官網清單</a><a href="#about" data-v="about">系統流程</a></nav>
+<nav aria-label="主選單"><a href="#live" data-v="live">最新法規公告</a><details id="tools"><summary>工具 ▾</summary><div><a href="#sources" data-v="sources">搜尋來源網站</a><a href="#check" data-v="check">核對官網清單</a><a href="#about" data-v="about">系統流程</a></div></details></nav>
 </div></header>
 <main>
 
 <section class="view" id="v-live">
 <h1>最新法規公告</h1>
 <p class="sub">彙整下列來源網站的最新公告，每則都連到官方原文，內容以官方公告為準。</p>
+<div id="sum"></div>
 <p class="note" id="lnote"></p>
 <div class="filters" style="grid-template-columns:2fr auto auto auto">
 <input id="lq" type="search" placeholder="搜尋標題或單位" aria-label="搜尋">
@@ -109,10 +116,12 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 <label class="chip"><input type="checkbox" id="lf"> 只看食品相關</label>
 <label class="chip"><input type="checkbox" id="lr"> 只看法規類</label>
 </div>
+<details id="kwbox" style="margin:0 0 14px"><summary style="cursor:pointer">關鍵字篩選（點開）<span id="kwon"></span></summary>
 <div class="row" style="align-items:center;margin:0 0 8px"><span>關鍵字：</span><button class="chip" id="kwall" aria-pressed="false">符合關鍵字清單</button><button class="chip" id="kwclr">清除選取</button><input id="kwin" type="text" placeholder="自訂關鍵字，按 Enter 新增" aria-label="自訂關鍵字" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:inherit;font:inherit;min-width:220px"><span style="color:var(--mute);font-size:14px">選多個時，符合任一個就顯示</span></div>
 <details id="kwd" style="margin:0 0 14px"><summary style="cursor:pointer">個別關鍵字（點開選擇）</summary>
 <label style="display:block;margin:8px 0;font-size:14px;color:var(--mute)"><input type="checkbox" id="kwzero"> 同時顯示目前沒有符合結果的關鍵字</label>
 <span id="kw" class="row" style="margin:0"></span></details>
+</details>
 <div class="row" style="align-items:center;margin:0 0 14px" id="drow"><span>發布日期：</span>
 <button class="chip" data-r="0" aria-pressed="false">今天</button><button class="chip" data-r="7" aria-pressed="false">近 7 天</button><button class="chip" data-r="30" aria-pressed="false">近 30 天</button><button class="chip" data-r="all" aria-pressed="true">全部</button>
 <input type="date" id="d1" aria-label="起始日期"> <span>～</span> <input type="date" id="d2" aria-label="結束日期"></div>
@@ -226,7 +235,9 @@ if(!g){g={id:list.length+1,ks:{},items:[],day:day};list.push(g)}
 g.ks[d.k]=1;g.items.push(d);of[d.uid]=g.id;
 if(d.url)(byU[d.url]=byU[d.url]||[]).push(g);if(k)(byK[k]=byK[k]||[]).push(g)});
 GN=LIVE.length;return GC={of:of,list:list}}
-function srcLinks(d){var g=groups();return g.list[g.of[d.uid]-1].items.map(function(x){return'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.sn)+'</a>'}).join("、")}
+var SHORT={fda:"食藥署",moa:"農業部",tcm:"中醫藥司",gazette:"行政院公報",moalaw:"農業部法規",mof:"財政部法規",moenv:"環境部法規",mojrss:"全國法規RSS",moj:"全國法規",ntpc:"新北市",tpe:"臺北市"};
+function short(x){return(SHORT[x.k]||x.sn)+(x.sn.indexOf("依公報補入")>=0?"（公報補入）":"")}
+function srcLinks(d){var g=groups();return g.list[g.of[d.uid]-1].items.map(function(x){return'<a href="'+esc(x.url)+'" target="_blank" rel="noopener" title="'+esc(x.sn)+'">'+esc(short(x))+'</a>'}).join("、")}
 function lrender(){var q=$("lq").value.trim(),f=$("lf").checked,r=$("lr").checked,s=$("ls").value,d1=$("d1").value,d2=$("d2").value,kt=kwTerms();
 var L=LIVE.filter(function(d){return(!s||d.k===s)&&(!kt.length||kt.some(function(t){return has(d.title,t)}))&&(!d1||(d.date&&d.date>=d1))&&(!d2||(d.date&&d.date<=d2))&&(!f||d.food)&&(!r||d.reg)&&(!q||(d.title+d.dept+d.sn).indexOf(q)>=0)});
 $("lnote").textContent="共 "+LIVE.length+" 則；符合目前條件 "+L.length+" 則。每個來源各自列出，同一則公告在不同來源出現時會分別顯示。"+(UPD?"最後自動更新："+UPD+"（時間以台灣為準）。":"")+(s==="moj"?" 其中「依公報補入」"+L.filter(function(d){return d.sn.indexOf("依公報補入")>=0}).length+" 則、從內文頁讀到 "+L.filter(function(d){return d.sn.indexOf("依公報補入")<0}).length+" 則。類別："+["法律","法規命令","行政規則","地方法規","法規草案",""].map(function(c){var n=L.filter(function(d){return d.mc===c}).length;return n?(c||"未分類")+" "+n:""}).filter(Boolean).join("、")+"。注意：全國法規資料庫的網站規範不允許讀取完整的最新訊息清單，這個來源可能缺漏，請以官網為準：https://law.moj.gov.tw/":"");
@@ -234,7 +245,11 @@ var G=groups(),SEEN={},all=L.length;L=L.filter(function(d){var g=G.of[d.uid];if(
 $("lnote").textContent=$("lnote").textContent.replace("每個來源各自列出，同一則公告在不同來源出現時會分別顯示。","相同公告合併成一行（顯示 "+L.length+" 行，合併前 "+all+" 則），按來源名稱可開啟各自的連結。");
 var sig=[q,f,r,s,d1,d2,kt.join("|"),PSIZE].join("~");if(sig!==LASTSIG){PAGE=1;LASTSIG=sig}
 var pages=Math.max(1,Math.ceil(L.length/PSIZE));if(PAGE>pages)PAGE=pages;var from=(PAGE-1)*PSIZE;
-var h="";L.slice(from,from+PSIZE).forEach(function(d){var m=kwMatch(d.title);h+='<div class="item" style="cursor:default"><h3>'+hl(d.title,m)+'</h3>'+kwLine(m)+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+'<span class="tag">來源：'+srcLinks(d)+'</span>'+(d.mc?'<span class="tag">類別：'+esc(d.mc)+'</span>':'')+'<span>'+esc(d.dept)+'</span><span>發布 '+esc(d.date)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+'</span>':'')+'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">官方原文</a>'+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div>'});
+var h="";L.slice(from,from+PSIZE).forEach(function(d){var m=kwMatch(d.title),p=String(d.date||"").split("-");
+h+='<div class="item irow" style="cursor:default"><div class="dt">'+(p.length===3?p[0]+'<b>'+p[1]+'/'+p[2]+'</b>':'日期不明')+'</div><div><h3><a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+hl(d.title,m)+'</a></h3>'+(m.length?kwLine(m):'')+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+'<span>來源：'+srcLinks(d)+'</span><span>'+esc(d.dept)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+'</span>':'')+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div></div>'});
+var G2=groups().list,td=twToday(),nt=G2.filter(function(g){return g.items.some(function(x){return x.date===td})}),fd=nt.filter(function(g){return g.items.some(function(x){return x.food})});
+$("sum").innerHTML='<div>今天發布<b>'+nt.length+' 則</b></div><div>其中食品相關<b>'+fd.length+' 則</b></div><div>最後自動更新<b>'+esc(UPD||"—")+'</b></div>';
+$("kwon").textContent=kt.length?"　已套用 "+kt.length+" 個關鍵字":"";
 kwRender();
 var pgh=L.length?pager(L.length,pages,from+1,Math.min(from+PSIZE,L.length)):"";$("pgt").innerHTML=pgh;$("pgb").innerHTML=pgh;
 $("llist").innerHTML=h||'<div class="empty">沒有符合的公告。試試清除篩選或換一個關鍵字。</div>';
@@ -309,5 +324,6 @@ $("ckhint").textContent="已下載 moj_added.json（共 "+rows.length+" 則，�
 fetch("moj_added.json?t="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.items)SERVERADD=j.items}).catch(function(){});
 window.addEventListener("hashchange",route);route();lrender();
 </script>
+<script>document.querySelectorAll("#tools a").forEach(function(a){a.addEventListener("click",function(){document.getElementById("tools").open=false})})</script>
 </body>
 </html>
