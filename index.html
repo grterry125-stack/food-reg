@@ -305,7 +305,9 @@ var U=uniq(LIVE.filter(function(d){return within(d.date,shift(29),t)})),day={},s
 U.forEach(function(d){day[d.date]=(day[d.date]||0)+1;grp(d).forEach(function(x){var n=SHORT[x.k]||x.sn;src[n]=(src[n]||0)+1})});
 function bars(o,keys){var m=Math.max.apply(null,keys.map(function(k){return o[k]}).concat(1));return'<div class="bars">'+keys.map(function(k){return'<span>'+esc(k)+'</span><span><i style="width:'+(o[k]/m*100)+'%"></i></span><span>'+o[k]+'</span>'}).join("")+'</div>'}
 $("trendb").innerHTML='<p>每天公告數</p>'+bars(day,Object.keys(day).sort())+'<p>各來源收錄數（同一公告可能有多個來源）</p>'+bars(src,Object.keys(src).sort(function(a,b){return src[b]-src[a]}))}
-function weekHtml(){var W=uniq(LIVE.filter(function(d){return d.food&&recent(d)}));return'<h2>RIMS 食品法規週報（'+shift(7)+' ～ '+twToday()+'）</h2><p>共 '+W.length+' 則。依關鍵字比對標題，正式適用請以主管機關公告為準。</p><ol>'+W.map(function(d){return'<li>'+esc(d.date)+'　'+esc(d.title)+'<br><small>'+esc(d.dept)+(d.dl?"｜意見截止 "+esc(d.dl):"")+'｜'+esc(d.url)+'</small></li>'}).join("")+'</ol>'}
+function weekLinks(d){var m={},u=[];grp(d).forEach(function(x){if(!m[x.url]){m[x.url]=[];u.push(x.url)}var n=short(x);if(m[x.url].indexOf(n)<0)m[x.url].push(n)});
+return u.map(function(l){return esc(m[l].join("、"))+'：<a href="'+esc(l)+'">'+esc(l)+'</a>'}).join("<br>")}
+function weekHtml(){var W=uniq(LIVE.filter(function(d){return d.food&&recent(d)}));return'<h2>RIMS 食品法規週報（'+shift(7)+' ～ '+twToday()+'）</h2><p>共 '+W.length+' 則。依關鍵字比對標題，正式適用請以主管機關公告為準。</p><ol>'+W.map(function(d){return'<li>'+esc(d.date)+'　'+esc(d.title)+'<br><small>'+esc(d.dept)+(d.dl?"｜意見截止 "+esc(d.dl):"")+'<br>'+weekLinks(d)+'</small></li>'}).join("")+'</ol>'}
 $("week").onclick=function(){$("print").innerHTML=weekHtml();window.print()};
 function health(k){var v=SRCOK[k];if(!v)return"⚪ 尚無紀錄";var hr=(Date.now()-Date.parse(v.replace(" ","T")+":00+08:00"))/36e5;return(hr<12?"🟢 ":hr<48?"🟡 ":"🔴 ")+esc(v)}
 function lrender(){var q=$("lq").value.trim(),f=$("lf").checked,r=$("lr").checked,s=$("ls").value,d1=$("d1").value,d2=$("d2").value,kt=kwTerms();
