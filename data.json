@@ -1,23 +1,22 @@
 {
  "src_ok": {
-  "moa": "2026-12-23 21:54",
-  "tpe": "2026-12-23 21:54",
-  "moenv": "2026-12-23 21:54",
-  "tcm": "2026-12-23 21:54",
-  "mojrss": "2026-12-23 21:54",
-  "ntpc": "2026-12-23 21:54",
-  "fda": "2026-12-23 21:54",
+  "moa": "2026-12-24 04:51",
+  "tpe": "2026-12-24 04:51",
+  "moenv": "2026-12-24 04:51",
+  "tcm": "2026-12-24 04:51",
+  "mojrss": "2026-12-24 04:51",
+  "ntpc": "2026-12-24 04:51",
+  "fda": "2026-12-24 04:51",
   "moj": "2026-12-23 21:54",
-  "mof": "2026-12-23 21:54"
+  "mof": "2026-12-24 04:51"
  },
- "updated": "2026-12-23 21:54",
+ "updated": "2026-12-24 04:51",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
   "https://www.judicial.gov.tw/jfont/wordsearch.asp"
  ],
  "moj_bad": [
-  "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162857",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162858",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162859",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=162860",
@@ -2994,6 +2993,7 @@
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170311",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170313",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170314",
+  "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170315",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170316",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170318",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=170319",
