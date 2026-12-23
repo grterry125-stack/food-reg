@@ -113,6 +113,7 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 .tools2{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.item.irow.read{opacity:.6}.tag.new{background:#c62828;color:#fff}
 .star{border:0;background:none;cursor:pointer;font-size:20px;line-height:1;padding:0;color:#c98a00}
 #totop{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:11}
+.daysep{display:flex;align-items:center;gap:10px;margin:10px 0 0;font-weight:700;color:var(--brand)}.daysep::after{content:"";flex:1;border-top:2px solid var(--brand);opacity:.35}
 </style>
 </head>
 <body>
@@ -293,7 +294,8 @@ var G=groups(),SEEN={},all=L.length;L=L.filter(function(d){var g=G.of[d.uid];if(
 $("lnote").textContent=$("lnote").textContent.replace("每個來源各自列出，同一則公告在不同來源出現時會分別顯示。","相同公告合併成一行（顯示 "+L.length+" 行，合併前 "+all+" 則），按來源名稱可開啟各自的連結。");
 LASTL=L;var sig=[ONLY,CARD,q,f,r,s,d1,d2,kt.join("|"),PSIZE].join("~");if(sig!==LASTSIG){PAGE=1;LASTSIG=sig}
 var pages=Math.max(1,Math.ceil(L.length/PSIZE));if(PAGE>pages)PAGE=pages;var from=(PAGE-1)*PSIZE;
-var h="";L.slice(from,from+PSIZE).forEach(function(d){var m=kwMatch(d.title),p=String(d.date||"").split("-");
+var h="",last=null;L.slice(from,from+PSIZE).forEach(function(d){
+if(d.date!==last){last=d.date;var wd=d.date?"日一二三四五六".charAt(new Date(d.date+"T00:00:00Z").getUTCDay()):"";h+='<div class="daysep">'+(d.date?esc(d.date)+"（"+wd+"）":"日期不明")+'</div>'}var m=kwMatch(d.title),p=String(d.date||"").split("-");
 h+='<div class="item irow t'+d.ty+(any(d,READ)?' read':'')+'" data-uid="'+esc(d.uid)+'" style="cursor:default"><div class="dt">'+(p.length===3?p[0]+'<b>'+p[1]+'/'+p[2]+'</b>':'日期不明')+'</div><div><h3><button class="star" aria-label="收藏">'+(any(d,STAR)?'★':'☆')+'</button> '+(isNew(d)?'<span class="tag new">新</span> ':'')+'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+hl(d.title,m)+'</a></h3>'+(m.length?kwLine(m):'')+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+'<span>來源：'+srcLinks(d)+'</span><span>'+esc(d.dept)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+left(d.dl)+'</span>':'')+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div></div>'});
 var G2=groups().list;
 $("sum").innerHTML=Object.keys(CARDS).map(function(k){var n=G2.filter(function(g){return g.items.some(CARDS[k][1])}).length;return'<button data-card="'+k+'" aria-pressed="'+(CARD===k)+'">'+CARDS[k][0]+'<b>'+n+' 則</b></button>'}).join("");
