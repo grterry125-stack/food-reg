@@ -131,8 +131,7 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 <h1>法規最新動態</h1>
 <p class="sub" id="intro">彙整各來源網站的最新公告，每則都連到官方原文，內容以官方公告為準。</p>
 <div id="sum"></div>
-<div id="focus" class="box"></div>
-<details id="trend" class="box"><summary>近 30 天趨勢</summary><div id="trendb"></div></details>
+<details class="box" open><summary>本週重點（食品相關）</summary><div id="focus"></div></details>
 <p class="sub" style="font-size:13px;margin:0 0 6px">點卡片可直接篩選（會清除搜尋、來源與日期條件），再點一次取消。</p>
 <p class="note" id="lnote"></p>
 <div class="layout"><aside class="side" aria-label="篩選">
@@ -168,6 +167,7 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 <h1>搜尋來源網站</h1>
 <p class="sub">系統目前自動蒐集下列網站的公告。每個來源都標明了網站名稱、網址與取得方式。</p>
 <div class="tw"><table><thead><tr><th>網站名稱</th><th>網址</th><th>內容</th><th>取得方式</th><th>目前筆數</th><th>最後讀到資料</th></tr></thead><tbody id="srcb"></tbody></table></div>
+<details id="trend" class="box" style="margin-top:16px"><summary>近 30 天趨勢</summary><div id="trendb"></div></details>
 </section>
 
 <section class="view" id="v-check">
@@ -299,7 +299,7 @@ function uniq(a){var S={};return a.filter(function(d){var g=groups().of[d.uid];i
 function extras(){var t=twToday(),soon=shift(-14);
 var F=uniq(LIVE.filter(function(d){return d.food&&(recent(d)||within(d.dl,t,soon))}));
 F.sort(function(a,b){var x=within(a.dl,t,"9999")?a.dl:"9999",y=within(b.dl,t,"9999")?b.dl:"9999";return x<y?-1:x>y?1:(a.date<b.date?1:-1)});
-$("focus").innerHTML='<strong>本週重點（食品相關）</strong>'+(F.length?'<ul>'+F.slice(0,5).map(function(d){return'<li>'+link(d)+' <small>'+esc(d.date)+left(d.dl)+'</small></li>'}).join("")+'</ul>':'<div>近 7 天沒有符合的公告。</div>');
+$("focus").innerHTML=(F.length?'<ul>'+F.slice(0,5).map(function(d){return'<li>'+link(d)+' <small>'+esc(d.date)+left(d.dl)+'</small></li>'}).join("")+'</ul>':'<div>近 7 天沒有符合的公告。</div>');
 var U=uniq(LIVE.filter(function(d){return within(d.date,shift(29),t)})),day={},src={};
 U.forEach(function(d){day[d.date]=(day[d.date]||0)+1;grp(d).forEach(function(x){var n=SHORT[x.k]||x.sn;src[n]=(src[n]||0)+1})});
 function bars(o,keys){var m=Math.max.apply(null,keys.map(function(k){return o[k]}).concat(1));return'<div class="bars">'+keys.map(function(k){return'<span>'+esc(k)+'</span><span><i style="width:'+(o[k]/m*100)+'%"></i></span><span>'+o[k]+'</span>'}).join("")+'</div>'}
