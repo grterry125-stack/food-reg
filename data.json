@@ -1,16 +1,16 @@
 {
  "src_ok": {
-  "moa": "2026-12-23 14:06",
-  "tpe": "2026-12-23 14:06",
-  "moenv": "2026-12-23 14:06",
-  "tcm": "2026-12-23 14:06",
-  "mojrss": "2026-12-23 14:06",
-  "ntpc": "2026-12-23 14:06",
-  "fda": "2026-12-23 14:06",
-  "moj": "2026-12-23 14:06",
-  "mof": "2026-12-23 14:06"
+  "moa": "2026-12-23 15:40",
+  "tpe": "2026-12-23 15:40",
+  "moenv": "2026-12-23 15:40",
+  "tcm": "2026-12-23 15:40",
+  "mojrss": "2026-12-23 15:40",
+  "ntpc": "2026-12-23 15:40",
+  "fda": "2026-12-23 15:40",
+  "moj": "2026-12-23 15:40",
+  "mof": "2026-12-23 15:40"
  },
- "updated": "2026-12-23 14:06",
+ "updated": "2026-12-23 15:40",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3189,6 +3189,34 @@
    "lk": 2
   },
   {
+   "uid": "tcm:88881",
+   "k": "tcm",
+   "sn": "中醫藥司公告訊息",
+   "date": "2026-12-23",
+   "dept": "衛生福利部・中醫藥司",
+   "title": "116年度「中西藥併用諮詢資料庫盤點及精進計畫」採購案招標公告",
+   "url": "https://dep.mohw.gov.tw/DOCMAP/cp-890-88881-108.html",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201134",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-23",
+   "dept": "全國法規資料庫",
+   "title": "新北市政府環境保護局115年12月23日新北環人字第1152535216號函:修正「新北市政府環境保護局職場霸凌防治申訴及調查處理要點」部分規定，並自116年1月1日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201134",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201134",
+   "lk": 2
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10108",
    "k": "moa",
    "sn": "農業部公告",
@@ -4334,6 +4362,34 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201130",
+   "lk": 2
+  },
+  {
+   "uid": "moenv:gazette-170292",
+   "k": "moenv",
+   "sn": "環境部主管法規",
+   "date": "2026-12-22",
+   "dept": "環境部",
+   "title": "環境部公告：修正「鉛蓄電池回收清除處理費費率」，自即日生效",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170292&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201133",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-22",
+   "dept": "全國法規資料庫",
+   "title": "修正「臺中市政府社會局輔導各區公所推展社區發展工作實施計畫」第五點及相關書表格式，並自中華民國116年1月1日生效。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201133",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201133",
    "lk": 2
   },
   {
