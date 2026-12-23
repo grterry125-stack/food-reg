@@ -114,6 +114,10 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 .star{border:0;background:none;cursor:pointer;font-size:20px;line-height:1;padding:0;color:#c98a00}
 #totop{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:11}
 .daysep{display:flex;align-items:center;gap:10px;margin:10px 0 0;font-weight:700;color:var(--brand)}.daysep::after{content:"";flex:1;border-top:2px solid var(--brand);opacity:.35}
+#intro{max-width:none;font-size:14px;margin:0 0 10px}@media(min-width:721px){#intro{white-space:nowrap}}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 12px}.box summary{cursor:pointer;font-weight:700}.box ul{margin:6px 0;padding-left:20px}
+.bars{display:grid;grid-template-columns:110px 1fr 50px;gap:4px 8px;font-size:13px}.bars i{display:block;height:12px;background:var(--brand);border-radius:3px;margin-top:5px}
+#print{display:none}@media print{body>*{display:none!important}body>#print{display:block!important;color:#000}}
 </style>
 </head>
 <body>
@@ -125,8 +129,10 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 
 <section class="view" id="v-live">
 <h1>法規最新動態</h1>
-<p class="sub">彙整下列來源網站的最新公告，每則都連到官方原文，內容以官方公告為準。</p>
+<p class="sub" id="intro">彙整各來源網站的最新公告，每則都連到官方原文，內容以官方公告為準。</p>
 <div id="sum"></div>
+<div id="focus" class="box"></div>
+<details id="trend" class="box"><summary>近 30 天趨勢</summary><div id="trendb"></div></details>
 <p class="sub" style="font-size:13px;margin:0 0 6px">點卡片可直接篩選（會清除搜尋、來源與日期條件），再點一次取消。</p>
 <p class="note" id="lnote"></p>
 <div class="layout"><aside class="side" aria-label="篩選">
@@ -146,7 +152,7 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 <button class="chip" data-r="0" aria-pressed="false">今天</button><button class="chip" data-r="7" aria-pressed="false">近 7 天</button><button class="chip" data-r="30" aria-pressed="false">近 30 天</button><button class="chip" data-r="all" aria-pressed="true">全部</button>
 <input type="date" id="d1" aria-label="起始日期"> <span>～</span> <input type="date" id="d2" aria-label="結束日期"></div>
 </aside><div>
-<div class="tools2"><button class="chip" id="clr">清除所有條件</button><button class="chip" id="onlystar" aria-pressed="false">★ 只看收藏</button><button class="chip" id="csv">匯出 Excel 檔（CSV）</button></div>
+<div class="tools2"><button class="chip" id="clr">清除所有條件</button><button class="chip" id="onlystar" aria-pressed="false">★ 只看收藏</button><button class="chip" id="week">列印本週食品週報</button><button class="chip" id="csv">匯出 Excel 檔（CSV）</button></div>
 <div id="pgt" class="row" style="align-items:center;margin:0 0 10px"></div>
 <div class="list" id="llist"></div>
 <div id="pgb" class="row" style="align-items:center;margin:14px 0"></div>
@@ -161,7 +167,7 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 <section class="view" id="v-sources">
 <h1>搜尋來源網站</h1>
 <p class="sub">系統目前自動蒐集下列網站的公告。每個來源都標明了網站名稱、網址與取得方式。</p>
-<div class="tw"><table><thead><tr><th>網站名稱</th><th>網址</th><th>內容</th><th>取得方式</th><th>目前筆數</th></tr></thead><tbody id="srcb"></tbody></table></div>
+<div class="tw"><table><thead><tr><th>網站名稱</th><th>網址</th><th>內容</th><th>取得方式</th><th>目前筆數</th><th>最後讀到資料</th></tr></thead><tbody id="srcb"></tbody></table></div>
 </section>
 
 <section class="view" id="v-check">
@@ -191,7 +197,8 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 </main>
 <button class="chip" id="totop">↑ 回到頂端</button>
 
-<footer>資料來自政府網站公開資訊 · 非法律意見 · 正式適用請以主管機關公告為準</footer>
+<footer><strong>RIMS法規智慧鑑別管理系統</strong><br>資料來自各政府機關網站公開資訊，來源清單見「工具 → 搜尋來源網站」。非法律意見，正式適用請以主管機關公告為準。</footer>
+<div id="print"></div>
 
 <script>var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -239,7 +246,7 @@ function hl(title,terms){var r=[];terms.forEach(function(t){if(!t)return;var lt=
 if(!r.length)return esc(title);r.sort(function(a,b){return a[0]-b[0]});var m=[r[0].slice()];
 for(var j=1;j<r.length;j++){var l=m[m.length-1];if(r[j][0]<=l[1])l[1]=Math.max(l[1],r[j][1]);else m.push(r[j].slice())}
 var o="",p=0;m.forEach(function(x){o+=esc(title.slice(p,x[0]))+"<mark>"+esc(title.slice(x[0],x[1]))+"</mark>";p=x[1]});return o+esc(title.slice(p))}
-var LIVE=[],UPD="",PAGE=1,PSIZE=50,LASTSIG="";
+var SRCOK={},LIVE=[],UPD="",PAGE=1,PSIZE=50,LASTSIG="";
 function pager(total,pages,a,b){var h='<span>共 '+total+' 則，第 '+a+'–'+b+' 則（第 '+PAGE+' / '+pages+' 頁）</span>';
 h+='<button class="chip" data-pg="'+(PAGE-1)+'"'+(PAGE<=1?' disabled':'')+'>上一頁</button>';
 var last=0;for(var i=1;i<=pages;i++){if(i===1||i===pages||Math.abs(i-PAGE)<=2){if(i-last>1)h+='<span>…</span>';h+='<button class="chip" data-pg="'+i+'" aria-pressed="'+(i===PAGE)+'">'+i+'</button>';last=i}}
@@ -287,6 +294,19 @@ $("totop").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 $("llist").addEventListener("click",function(e){var it=e.target.closest(".item");if(!it)return;var u=it.dataset.uid;
 if(e.target.closest(".star")){var g=grp({uid:u}),on=any({uid:u},STAR);g.forEach(function(x){if(on)delete STAR[x.uid];else STAR[x.uid]=1});save(localStorage,"rims_star",STAR);lrender()}
 else if(e.target.closest("a")){READ[u]=1;save(localStorage,"rims_read",READ);it.classList.add("read")}});
+function link(d){return'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+esc(d.title)+'</a>'}
+function uniq(a){var S={};return a.filter(function(d){var g=groups().of[d.uid];if(S[g])return false;S[g]=1;return true})}
+function extras(){var t=twToday(),soon=shift(-14);
+var F=uniq(LIVE.filter(function(d){return d.food&&(recent(d)||within(d.dl,t,soon))}));
+F.sort(function(a,b){var x=within(a.dl,t,"9999")?a.dl:"9999",y=within(b.dl,t,"9999")?b.dl:"9999";return x<y?-1:x>y?1:(a.date<b.date?1:-1)});
+$("focus").innerHTML='<strong>本週重點（食品相關）</strong>'+(F.length?'<ul>'+F.slice(0,5).map(function(d){return'<li>'+link(d)+' <small>'+esc(d.date)+left(d.dl)+'</small></li>'}).join("")+'</ul>':'<div>近 7 天沒有符合的公告。</div>');
+var U=uniq(LIVE.filter(function(d){return within(d.date,shift(29),t)})),day={},src={};
+U.forEach(function(d){day[d.date]=(day[d.date]||0)+1;grp(d).forEach(function(x){var n=SHORT[x.k]||x.sn;src[n]=(src[n]||0)+1})});
+function bars(o,keys){var m=Math.max.apply(null,keys.map(function(k){return o[k]}).concat(1));return'<div class="bars">'+keys.map(function(k){return'<span>'+esc(k)+'</span><span><i style="width:'+(o[k]/m*100)+'%"></i></span><span>'+o[k]+'</span>'}).join("")+'</div>'}
+$("trendb").innerHTML='<p>每天公告數</p>'+bars(day,Object.keys(day).sort())+'<p>各來源收錄數（同一公告可能有多個來源）</p>'+bars(src,Object.keys(src).sort(function(a,b){return src[b]-src[a]}))}
+function weekHtml(){var W=uniq(LIVE.filter(function(d){return d.food&&recent(d)}));return'<h2>RIMS 食品法規週報（'+shift(7)+' ～ '+twToday()+'）</h2><p>共 '+W.length+' 則。依關鍵字比對標題，正式適用請以主管機關公告為準。</p><ol>'+W.map(function(d){return'<li>'+esc(d.date)+'　'+esc(d.title)+'<br><small>'+esc(d.dept)+(d.dl?"｜意見截止 "+esc(d.dl):"")+'｜'+esc(d.url)+'</small></li>'}).join("")+'</ol>'}
+$("week").onclick=function(){$("print").innerHTML=weekHtml();window.print()};
+function health(k){var v=SRCOK[k];if(!v)return"⚪ 尚無紀錄";var hr=(Date.now()-Date.parse(v.replace(" ","T")+":00+08:00"))/36e5;return(hr<12?"🟢 ":hr<48?"🟡 ":"🔴 ")+esc(v)}
 function lrender(){var q=$("lq").value.trim(),f=$("lf").checked,r=$("lr").checked,s=$("ls").value,d1=$("d1").value,d2=$("d2").value,kt=kwTerms();
 var L=LIVE.filter(function(d){return(!ONLY||any(d,STAR))&&(!CARD||CARDS[CARD][1](d))&&(!s||d.k===s)&&(!kt.length||kt.some(function(t){return has(d.title,t)}))&&(!d1||(d.date&&d.date>=d1))&&(!d2||(d.date&&d.date<=d2))&&(!f||d.food)&&(!r||d.reg)&&(!q||(d.title+d.dept+d.sn).indexOf(q)>=0)});
 $("lnote").textContent="共 "+LIVE.length+" 則；符合目前條件 "+L.length+" 則。每個來源各自列出，同一則公告在不同來源出現時會分別顯示。"+(UPD?"最後自動更新："+UPD+"（時間以台灣為準）。":"")+(s==="moj"?" 其中「依公報補入」"+L.filter(function(d){return d.sn.indexOf("依公報補入")>=0}).length+" 則、從內文頁讀到 "+L.filter(function(d){return d.sn.indexOf("依公報補入")<0}).length+" 則。類別："+["法律","法規命令","行政規則","地方法規","法規草案",""].map(function(c){var n=L.filter(function(d){return d.mc===c}).length;return n?(c||"未分類")+" "+n:""}).filter(Boolean).join("、")+"。注意：全國法規資料庫的網站規範不允許讀取完整的最新訊息清單，這個來源可能缺漏，請以官網為準：https://law.moj.gov.tw/":"");
@@ -300,10 +320,12 @@ h+='<div class="item irow t'+d.ty+(any(d,READ)?' read':'')+'" data-uid="'+esc(d.
 var G2=groups().list;
 $("sum").innerHTML=Object.keys(CARDS).map(function(k){var n=G2.filter(function(g){return g.items.some(CARDS[k][1])}).length;return'<button data-card="'+k+'" aria-pressed="'+(CARD===k)+'">'+CARDS[k][0]+'<b>'+n+' 則</b></button>'}).join("");
 $("kwon").textContent=kt.length?"　已套用 "+kt.length+" 個關鍵字":"";
+$("lnote").textContent="共 "+L.length+" 則｜最後更新 "+(UPD||"—")+(s==="moj"?"｜此來源可能缺漏，請以全國法規資料庫官網為準":"");
+extras();
 kwRender();
 var pgh=L.length?pager(L.length,pages,from+1,Math.min(from+PSIZE,L.length)):"";$("pgt").innerHTML=pgh;$("pgb").innerHTML=pgh;
 $("llist").innerHTML=h||'<div class="empty">沒有符合的公告。試試清除篩選或換一個關鍵字。</div>';
-var t="";SRC.forEach(function(x){t+='<tr><td>'+esc(x.n)+'</td><td><a href="'+x.u+'" target="_blank" rel="noopener">'+esc(x.u)+'</a></td><td>'+esc(x.c)+'</td><td>'+esc(x.m)+'</td><td>'+LIVE.filter(function(d){return d.k===x.k}).length+'</td></tr>'});$("srcb").innerHTML=t}
+var t="";SRC.forEach(function(x){t+='<tr><td>'+esc(x.n)+'</td><td><a href="'+x.u+'" target="_blank" rel="noopener">'+esc(x.u)+'</a></td><td>'+esc(x.c)+'</td><td>'+esc(x.m)+'</td><td>'+LIVE.filter(function(d){return d.k===x.k}).length+'</td><td>'+health(x.k)+'</td></tr>'});$("srcb").innerHTML=t}
 ["lq","lf","lr","ls"].forEach(function(i){$(i).addEventListener("input",lrender)});
 document.addEventListener("click",function(e){var b=e.target.closest("[data-kw],[data-kc],[data-kx],#kwclr,#kwall");if(!b)return;
 if(b.id==="kwclr"){SEL={};ALLKW=false}
@@ -330,7 +352,7 @@ doc.querySelectorAll("item").forEach(function(it){var g=function(t){var e=it.get
 out.push(mk({uid:"import:"+g("link"),k:"import",sn:"手動匯入",date:isNaN(dt)?"":dt.toISOString().slice(0,10),dept:g("DeptName"),title:g("title"),url:g("link").split("&utm_")[0]}))});
 if(!out.length)throw 0;LIVE=out.concat(LIVE);$("lm").innerHTML='<div class="ok">已匯入 '+out.length+' 則。</div>';lrender()}
 catch(e){$("lm").innerHTML='<div class="note">無法解析。請確認貼上的是完整的 RSS XML（以 &lt;rss 開頭）。</div>'}};
-fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){UPD=j.updated||"";LIVE=(j.items||[]).map(mk);lrender()}).catch(function(){lrender()});
+fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){UPD=j.updated||"";SRCOK=j.src_ok||{};LIVE=(j.items||[]).map(mk);lrender()}).catch(function(){lrender()});
 function nrm(s){return String(s||"").replace(/[\s\u3000、，,。．.：:；;「」『』“”"'（）()\[\]【】<>《》\-－—_\/]/g,"").toLowerCase()}
 var RICH=[],LASTMISS=[],ADD=[],SERVERADD=[],LISTURL="https://law.moj.gov.tw/News/NewsList.aspx?type=all";
 try{ADD=JSON.parse(localStorage.getItem("moj_add")||"[]")}catch(e){}

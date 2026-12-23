@@ -38,8 +38,11 @@ for it in items.values():
 bad = set(old.get("moj_bad", []))
 gazette_done = set(old.get("gazette_done", [])) if old.get("schema") == 2 else set()
 
+SEEN = set()   # 這次執行有讀到資料的來源
 def put(k, sn, id_, date, dept, title, url, dl=None, mc="", url2=None, nd=None, lk=0):
     uid = f"{k}:{id_}"
+    if not str(id_).startswith("gz-"):
+        SEEN.add(k)
     items[uid] = {"uid": uid, "k": k, "sn": sn, "date": date, "dept": dept, "title": title, "url": url, "dl": dl, "mc": mc, "url2": url2, "nd": nd, "lk": lk}
 
 for i in load("out/mohw_items.json").get("all_new", []):
@@ -104,5 +107,6 @@ for i in moj.get("food_related", []):
 
 rows = sorted(items.values(), key=lambda x: (x.get("date") or ""), reverse=True)[:8000]
 tw = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
-json.dump({"updated": tw, "schema": 2, "moj_boiler": sorted(boiler)[-300:], "moj_bad": sorted(bad)[-3000:], "moj_cooldown_until": moj_cool, "gazette_done": sorted(gazette_done)[-400:], "items": rows}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+src_ok = dict(old.get("src_ok", {}), **{k: tw for k in SEEN})
+json.dump({"src_ok": src_ok, "updated": tw, "schema": 2, "moj_boiler": sorted(boiler)[-300:], "moj_bad": sorted(bad)[-3000:], "moj_cooldown_until": moj_cool, "gazette_done": sorted(gazette_done)[-400:], "items": rows}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"共 {len(rows)} 則，更新時間 {tw}")
