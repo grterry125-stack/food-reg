@@ -138,6 +138,7 @@ header.top .logo{font-size:30px;line-height:1.35}#v-live h1{font-size:20px;margi
 <div class="filters" style="grid-template-columns:2fr auto auto auto">
 <input id="lq" type="search" placeholder="搜尋標題或單位" aria-label="搜尋">
 <select id="ls" aria-label="來源網站"><option value="">全部來源</option></select>
+<select id="lc" aria-label="法規性質"><option value="">全部法規性質（食品相關）</option></select>
 <label class="chip" style="display:none"><input type="checkbox" id="lf"> 只看食品相關</label>
 <label class="chip" style="display:none"><input type="checkbox" id="lr"> 只看法規類</label>
 </div>
@@ -277,7 +278,7 @@ function within(v,a,b){return !!v&&v>=a&&v<=b}
 function recent(d){return within(d.date,shift(7),twToday())}
 var CARDS={n:["近 7 天發布",recent],f:["近 7 天食品相關",function(d){return d.food&&recent(d)}],p:["預告・意見徵詢中",function(d){return within(d.dl,twToday(),"9999")}],s:["7 天內截止",function(d){return within(d.dl,twToday(),shift(-7))}]};
 $("sum").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;CARD=CARD===b.dataset.card?"":b.dataset.card;
-$("lq").value="";$("ls").value="";$("lf").checked=$("lr").checked=false;$("d1").value=$("d2").value="";PAGE=1;lrender()});
+$("lc").value="";$("lq").value="";$("ls").value="";$("lf").checked=$("lr").checked=false;$("d1").value=$("d2").value="";PAGE=1;lrender()});
 function load(s,k){try{return JSON.parse(s.getItem(k))}catch(e){return null}}
 function save(s,k,v){try{s.setItem(k,JSON.stringify(v))}catch(e){}}
 var STAR=load(localStorage,"rims_star")||{},READ=load(localStorage,"rims_read")||{},ONLY=false,BASE,LASTL=[];
@@ -287,10 +288,15 @@ function isNew(d){if(BASE===undefined){var a=load(sessionStorage,"rims_base")||l
 return !!BASE&&!any(d,BASE)}
 function left(dl){var t=twToday();if(!dl||dl<t)return"";var n=Math.round((Date.parse(dl)-Date.parse(t))/864e5);return isNaN(n)?"":n?"（還剩 "+n+" 天）":"（今天截止）"}
 function cell(v){v=String(v||"");if(/^[=+\-@]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'}
-function csvText(){return"\ufeff"+[["發布日期","類型","標題","來源","單位","意見截止","食品相關","收藏","連結"]].concat(LASTL.map(function(d){return[d.date,d.ty,d.title,grp(d).map(function(x){return x.sn}).join("、"),d.dept,d.dl,d.food?"是":"",any(d,STAR)?"★":"",d.url]})).map(function(r){return r.map(cell).join(",")}).join("\r\n")}
+/* 法規性質（第二階分類）：只分類第一階「食品相關」的公告；分不到的歸「其他」 */
+var CATS=[["衛生標準",["標準","限量","規範","規定","指引","事項","基準","限制","項目"]],["檢驗方法",["檢驗","採樣","容許量","殘留標準","試驗"]],["品名標示",["標示","包裝","標記","資訊","品目"]],["食品廣告",["廣告","宣稱","標示","零售業等網路交易定型化契約"]],["飼料法規",["飼料","寵物","動物"]],["寵物法規",["寵物","動物"]],["食品衛生",["檢驗","準則","標準","限制","規定","衛生","標示","輸入","原則","基準","通報","指引","事項","評估","措施","追溯追蹤","特殊營養","查驗登記","管理","設置","食品容器","登錄","通用名稱","保存產品","處理規範"]],["輸入食品",["輸入","進口","輸銷","外國","輸出","查驗登記"]],["食品查驗",["查驗","進口","輸入","特殊營養","健康食品申請","食品業者登入","食品安全監測計畫","食品安全管制系統","健康食品工廠","健康食品製造"]],["健康食品",["健康食品","產品標示宣傳廣告","申請案件"]],["食品添加物",["食品添加物","食品原料","貨品分類號列表","申請案件","甜味劑"]],["業者衛生管理",["指引","食品業者登錄","應接受衛生安全管理驗證","食品業者專門職業","機構認證","查驗登記","系統驗證","追溯追蹤","準則","使用限制","進口規定","查驗作業","管理措施","貨品分類號列表","食品安全監測計畫","食品業者類別","自動販賣機","買賣定型化契約","事業廢棄物再利用","責任保險","管理人員設置辦法","衛生安全管理驗證","工廠未單獨設立","檢驗週期","管理系統認證"]],["農糧法規",["農產品","農藥","豬瘟","家禽","關注化學物質","毒性化學物質","動物用藥","飼料","牧場","產銷履歷","新城病","農糧產品"]],["餐飲衛生",["餐飲"]],["CAS驗證基準",["驗證基準"]],["食品業者登錄",["登錄辦法","申請登錄","申報辦法","督導考核要點"]],["校園食品",["校園"]],["加工助劑",["加工助劑"]],["食品器具容器包裝",["食品器具","洗潔劑"]],["CNS國家標準",["CNS","國家標準"]],["食品營養",["特殊營養食品"]]];
+function cats(d){var T=grp(d).filter(function(x){return x.food}).map(function(x){return x.title.toLowerCase()});if(!T.length)return[];
+var r=CATS.filter(function(c){return c[1].some(function(k){return T.some(function(t){return t.indexOf(k.toLowerCase())>=0})})}).map(function(c){return c[0]});return r.length?r:["其他"]}
+CATS.map(function(c){return c[0]}).concat("其他").forEach(function(n){var o=document.createElement("option");o.value=o.textContent=n;$("lc").appendChild(o)});
+function csvText(){return"\ufeff"+[["發布日期","類型","標題","來源","單位","意見截止","食品相關","收藏","連結","法規性質"]].concat(LASTL.map(function(d){return[d.date,d.ty,d.title,grp(d).map(function(x){return x.sn}).join("、"),d.dept,d.dl,d.food?"是":"",any(d,STAR)?"★":"",d.url,cats(d).join("、")]})).map(function(r){return r.map(cell).join(",")}).join("\r\n")}
 $("csv").onclick=function(){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csvText()],{type:"text/csv;charset=utf-8"}));a.download="RIMS法規_"+twToday()+".csv";document.body.appendChild(a);a.click();a.remove()};
 $("onlystar").onclick=function(){ONLY=!ONLY;this.setAttribute("aria-pressed",ONLY);PAGE=1;lrender()};
-$("clr").onclick=function(){CARD="";ONLY=false;ALLKW=false;$("lq").value=$("ls").value=$("d1").value=$("d2").value="";Object.keys(SEL).forEach(function(k){delete SEL[k]});["onlystar","kwall"].forEach(function(i){$(i).setAttribute("aria-pressed","false")});document.querySelectorAll("#drow .chip").forEach(function(c){c.setAttribute("aria-pressed","false")});PAGE=1;lrender()};
+$("clr").onclick=function(){CARD="";ONLY=false;ALLKW=false;$("lc").value="";$("lq").value=$("ls").value=$("d1").value=$("d2").value="";Object.keys(SEL).forEach(function(k){delete SEL[k]});["onlystar","kwall"].forEach(function(i){$(i).setAttribute("aria-pressed","false")});document.querySelectorAll("#drow .chip").forEach(function(c){c.setAttribute("aria-pressed","false")});PAGE=1;lrender()};
 $("totop").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 $("llist").addEventListener("click",function(e){var it=e.target.closest(".item");if(!it)return;var u=it.dataset.uid;
 if(e.target.closest(".star")){var g=grp({uid:u}),on=any({uid:u},STAR);g.forEach(function(x){if(on)delete STAR[x.uid];else STAR[x.uid]=1});save(localStorage,"rims_star",STAR);lrender()}
@@ -311,15 +317,15 @@ function weekHtml(){var W=uniq(LIVE.filter(function(d){return d.food&&recent(d)}
 $("week").onclick=function(){$("print").innerHTML=weekHtml();window.print()};
 function health(k){var v=SRCOK[k];if(!v)return"⚪ 尚無紀錄";var hr=(Date.now()-Date.parse(v.replace(" ","T")+":00+08:00"))/36e5;return(hr<12?"🟢 ":hr<48?"🟡 ":"🔴 ")+esc(v)}
 function lrender(){var q=$("lq").value.trim(),f=$("lf").checked,r=$("lr").checked,s=$("ls").value,d1=$("d1").value,d2=$("d2").value,kt=kwTerms();
-var L=LIVE.filter(function(d){return(!ONLY||any(d,STAR))&&(!CARD||CARDS[CARD][1](d))&&(!s||d.k===s)&&(!kt.length||kt.some(function(t){return has(d.title,t)}))&&(!d1||(d.date&&d.date>=d1))&&(!d2||(d.date&&d.date<=d2))&&(!f||d.food)&&(!r||d.reg)&&(!q||(d.title+d.dept+d.sn).indexOf(q)>=0)});
+var L=LIVE.filter(function(d){return(!ONLY||any(d,STAR))&&(!CARD||CARDS[CARD][1](d))&&(!s||d.k===s)&&(!$("lc").value||cats(d).indexOf($("lc").value)>=0)&&(!kt.length||kt.some(function(t){return has(d.title,t)}))&&(!d1||(d.date&&d.date>=d1))&&(!d2||(d.date&&d.date<=d2))&&(!f||d.food)&&(!r||d.reg)&&(!q||(d.title+d.dept+d.sn).indexOf(q)>=0)});
 $("lnote").textContent="共 "+LIVE.length+" 則；符合目前條件 "+L.length+" 則。每個來源各自列出，同一則公告在不同來源出現時會分別顯示。"+(UPD?"最後自動更新："+UPD+"（時間以台灣為準）。":"")+(s==="moj"?" 其中「依公報補入」"+L.filter(function(d){return d.sn.indexOf("依公報補入")>=0}).length+" 則、從內文頁讀到 "+L.filter(function(d){return d.sn.indexOf("依公報補入")<0}).length+" 則。類別："+["法律","法規命令","行政規則","地方法規","法規草案",""].map(function(c){var n=L.filter(function(d){return d.mc===c}).length;return n?(c||"未分類")+" "+n:""}).filter(Boolean).join("、")+"。注意：全國法規資料庫的網站規範不允許讀取完整的最新訊息清單，這個來源可能缺漏，請以官網為準：https://law.moj.gov.tw/":"");
 var G=groups(),SEEN={},all=L.length;L=L.filter(function(d){var g=G.of[d.uid];if(SEEN[g])return false;SEEN[g]=1;return true});
 $("lnote").textContent=$("lnote").textContent.replace("每個來源各自列出，同一則公告在不同來源出現時會分別顯示。","相同公告合併成一行（顯示 "+L.length+" 行，合併前 "+all+" 則），按來源名稱可開啟各自的連結。");
-LASTL=L;var sig=[ONLY,CARD,q,f,r,s,d1,d2,kt.join("|"),PSIZE].join("~");if(sig!==LASTSIG){PAGE=1;LASTSIG=sig}
+LASTL=L;var sig=[ONLY,CARD,q,f,r,s,$("lc").value,d1,d2,kt.join("|"),PSIZE].join("~");if(sig!==LASTSIG){PAGE=1;LASTSIG=sig}
 var pages=Math.max(1,Math.ceil(L.length/PSIZE));if(PAGE>pages)PAGE=pages;var from=(PAGE-1)*PSIZE;
 var h="",last=null;L.slice(from,from+PSIZE).forEach(function(d){
 if(d.date!==last){last=d.date;var wd=d.date?"日一二三四五六".charAt(new Date(d.date+"T00:00:00Z").getUTCDay()):"";h+='<div class="daysep">'+(d.date?esc(d.date)+"（"+wd+"）":"日期不明")+'</div>'}var m=kwMatch(d.title),p=String(d.date||"").split("-");
-h+='<div class="item irow t'+d.ty+(any(d,READ)?' read':'')+'" data-uid="'+esc(d.uid)+'" style="cursor:default"><div class="dt">'+(p.length===3?p[0]+'<b>'+p[1]+'/'+p[2]+'</b>':'日期不明')+'</div><div><h3><button class="star" aria-label="收藏">'+(any(d,STAR)?'★':'☆')+'</button> '+(isNew(d)?'<span class="tag new">新</span> ':'')+'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+hl(d.title,m)+'</a></h3>'+(m.length?kwLine(m):'')+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+'<span>來源：'+srcLinks(d)+'</span><span>'+esc(d.dept)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+left(d.dl)+'</span>':'')+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div></div>'});
+h+='<div class="item irow t'+d.ty+(any(d,READ)?' read':'')+'" data-uid="'+esc(d.uid)+'" style="cursor:default"><div class="dt">'+(p.length===3?p[0]+'<b>'+p[1]+'/'+p[2]+'</b>':'日期不明')+'</div><div><h3><button class="star" aria-label="收藏">'+(any(d,STAR)?'★':'☆')+'</button> '+(isNew(d)?'<span class="tag new">新</span> ':'')+'<a href="'+esc(d.url)+'" target="_blank" rel="noopener">'+hl(d.title,m)+'</a></h3>'+(m.length?kwLine(m):'')+'<div class="meta"><span class="tag '+tcls[d.ty]+'">'+d.ty+'</span>'+(d.food?'<span class="tag final">食品相關</span>':'')+cats(d).map(function(c){return'<span class="tag">'+esc(c)+'</span>'}).join("")+'<span>來源：'+srcLinks(d)+'</span><span>'+esc(d.dept)+'</span>'+(d.dl?'<span>意見截止 '+esc(d.dl)+left(d.dl)+'</span>':'')+(d.url2?'<a href="'+esc(d.url2)+'" target="_blank" rel="noopener">全國法規資料庫頁面</a>':'')+'</div></div></div>'});
 var G2=groups().list;
 $("sum").innerHTML=Object.keys(CARDS).map(function(k){var n=G2.filter(function(g){return g.items.some(CARDS[k][1])}).length;return'<button data-card="'+k+'" aria-pressed="'+(CARD===k)+'">'+CARDS[k][0]+'<b>'+n+' 則</b></button>'}).join("");
 $("kwon").textContent=kt.length?"　已套用 "+kt.length+" 個關鍵字":"";
@@ -329,7 +335,7 @@ kwRender();
 var pgh=L.length?pager(L.length,pages,from+1,Math.min(from+PSIZE,L.length)):"";$("pgt").innerHTML=pgh;$("pgb").innerHTML=pgh;
 $("llist").innerHTML=h||'<div class="empty">沒有符合的公告。試試清除篩選或換一個關鍵字。</div>';
 var t="";SRC.forEach(function(x){t+='<tr><td>'+esc(x.n)+'</td><td><a href="'+x.u+'" target="_blank" rel="noopener">'+esc(x.u)+'</a></td><td>'+esc(x.c)+'</td><td>'+esc(x.m)+'</td><td>'+LIVE.filter(function(d){return d.k===x.k}).length+'</td><td>'+health(x.k)+'</td></tr>'});$("srcb").innerHTML=t}
-["lq","lf","lr","ls"].forEach(function(i){$(i).addEventListener("input",lrender)});
+["lq","lf","lr","ls","lc"].forEach(function(i){$(i).addEventListener("input",lrender)});
 document.addEventListener("click",function(e){var b=e.target.closest("[data-kw],[data-kc],[data-kx],#kwclr,#kwall");if(!b)return;
 if(b.id==="kwclr"){SEL={};ALLKW=false}
 else if(b.id==="kwall"){ALLKW=!ALLKW;if(ALLKW)SEL={}}
