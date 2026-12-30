@@ -39,6 +39,12 @@ jobs:
         env:
           FORCE_MOJ: ${{ github.event_name == 'workflow_dispatch' }}
         continue-on-error: true
+      - name: 食藥署公告節錄
+        run: |
+          pip install pdfplumber==0.11.10
+          python fetch_excerpt.txt
+        continue-on-error: true
+        timeout-minutes: 5
       - name: 合併資料
         run: python build_data.txt
       - name: 存回網站
@@ -46,4 +52,5 @@ jobs:
           git config user.name "auto-update"
           git config user.email "auto-update@users.noreply.github.com"
           git add data.json
+          [ -f excerpts.json ] && git add excerpts.json
           git diff --cached --quiet || (git commit -m "更新資料" && git pull --rebase -X theirs && git push)
