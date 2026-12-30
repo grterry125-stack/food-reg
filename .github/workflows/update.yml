@@ -39,14 +39,14 @@ jobs:
         env:
           FORCE_MOJ: ${{ github.event_name == 'workflow_dispatch' }}
         continue-on-error: true
-      - name: 食藥署公告節錄
+      - name: 合併資料
+        run: python build_data.txt
+      - name: 公告節錄
         run: |
           pip install pdfplumber==0.11.10
           python fetch_excerpt.txt
         continue-on-error: true
-        timeout-minutes: 5
-      - name: 合併資料
-        run: python build_data.txt
+        timeout-minutes: 10
       - name: 存回網站
         run: |
           git config user.name "auto-update"
