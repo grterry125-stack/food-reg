@@ -67,7 +67,20 @@ def rank(f):
         return 2
     return 1
 
-def excerpt(link, desc, files):
+SKIP = r"簽審|人員|名冊|名單|聯絡|通訊錄"   # 網站共用附件，不讀
+
+def related(title, text):
+    """PDF 內文必須提到公告名稱，否則視為不相干的附件"""
+    squash = lambda s: re.sub(r"\s+", "", s)
+    text = squash(text)
+    keys = re.findall(r"「([^」]{4,})」", title) or [title]
+    for k in map(squash, keys):
+        n = min(8, len(k))
+        if any(k[i:i + n] in text for i in range(len(k) - n + 1)):
+            return True
+    return False
+
+def excerpt(title, link, desc, files):
     cands = list(files)
     if not any("總說明" in n and ".pdf" in (n + u).lower() for n, u in cands):
         try:
@@ -77,7 +90,7 @@ def excerpt(link, desc, files):
     tried = set()
     for name, url in sorted(cands, key=rank):
         url = urllib.parse.urljoin(link, url)
-        if url in tried or re.search(r"\.(odt|docx?|xlsx?|zip)\b", name, re.I):
+        if url in tried or re.search(SKIP, name) or re.search(r"\.(odt|docx?|xlsx?|zip)\b", name, re.I):
             continue
         if len(tried) >= 3:           # 每則最多下載 3 個附件
             break
@@ -87,9 +100,9 @@ def excerpt(link, desc, files):
             if data[:4] != b"%PDF":
                 continue
             t = pdf_text(data)
-            if len(t) >= 40:          # 掃描檔讀不到字，跳過
+            if len(t) >= 40 and related(title, t):
                 return t, "PDF：" + (name[:40] or "附件")
-            print("  PDF 沒有可讀文字（可能是掃描檔）：", name[:40])
+            print("  略過（掃描檔或與公告無關）：", name[:40])
         except Exception as e:
             print("  附件讀取失敗：", e)
     d = clean(desc)
@@ -98,6 +111,10 @@ def excerpt(link, desc, files):
 def main():
     old = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {}
     kw = json.loads(re.search(r"var KWL=(\[.*?\]);", open("index.html", encoding="utf-8").read()).group(1))
+    bad = [u for u, v in old.items() if re.search(SKIP, v.get("from", ""))]
+    for u in bad:                     # 清掉先前誤抓的內容
+        del old[u]
+    print("移除誤抓節錄", len(bad), "則")
     tried = added = 0
     try:
         root = ET.fromstring(get(RSS))
@@ -110,7 +127,7 @@ def main():
                 break
             tried += 1
             files = [(f.get("name") or "", f.get("url") or "") for f in it.iter("File")]
-            text, src = excerpt(link, g("description"), files)
+            text, src = excerpt(title, link, g("description"), files)
             if text:
                 old[link] = {"text": text[:SIZE] + ("…" if len(text) > SIZE else ""), "from": src, "v": 2}
                 added += 1
