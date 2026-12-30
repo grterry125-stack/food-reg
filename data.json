@@ -1,16 +1,16 @@
 {
  "src_ok": {
-  "moa": "2026-12-30 07:43",
-  "tpe": "2026-12-30 07:43",
-  "moenv": "2026-12-30 07:43",
-  "tcm": "2026-12-30 07:43",
-  "mojrss": "2026-12-30 07:43",
-  "ntpc": "2026-12-30 07:43",
-  "fda": "2026-12-30 07:43",
-  "moj": "2026-12-30 01:26",
-  "mof": "2026-12-30 07:43"
+  "moa": "2026-12-30 14:22",
+  "tpe": "2026-12-30 14:22",
+  "moenv": "2026-12-30 14:22",
+  "tcm": "2026-12-30 14:22",
+  "mojrss": "2026-12-30 14:22",
+  "ntpc": "2026-12-30 14:22",
+  "fda": "2026-12-30 14:22",
+  "moj": "2026-12-30 14:22",
+  "mof": "2026-12-30 14:22"
  },
- "updated": "2026-12-30 07:43",
+ "updated": "2026-12-30 14:22",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3049,6 +3049,48 @@
  ],
  "items": [
   {
+   "uid": "tpe:FL048198-115.12.30-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-30",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市臺北小巨蛋場館經營管理辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL048198",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tpe:FL091126-115.12.30-修正",
+   "k": "tpe",
+   "sn": "臺北市法規查詢系統（最新訊息）",
+   "date": "2026-12-30",
+   "dept": "臺北市政府",
+   "title": "修正「臺北市共享運具經營業管理辦法」",
+   "url": "https://laws.gov.taipei/Law/LawSearch/LawInformation/FL091126",
+   "dl": null,
+   "mc": "地方法規",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tcm:88915",
+   "k": "tcm",
+   "sn": "中醫藥司公告訊息",
+   "date": "2026-12-30",
+   "dept": "衛生福利部・中醫藥司",
+   "title": "116年度「第四屆高齡健康產業博覽會－中醫藥健康主題館展位設計規劃及布置」採購案招標公告",
+   "url": "https://dep.mohw.gov.tw/DOCMAP/cp-890-88915-108.html",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10124",
    "k": "moa",
    "sn": "農業部公告",
@@ -3522,6 +3564,20 @@
    "mc": "",
    "url2": null,
    "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201228",
+   "lk": 2
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201230",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-29",
+   "dept": "全國法規資料庫",
+   "title": "訂定「臺中市石虎熱區興辦工程保育措施獎勵要點」，並自即日生效，請查照。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201230",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201230",
    "lk": 2
   },
   {
@@ -5777,6 +5833,20 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201229",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-23",
+   "dept": "全國法規資料庫",
+   "title": "修正「桃園市政府青年事務局青創基地使用管理要點」第二點、第七點。",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201229",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201229",
+   "lk": 2
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10108",
