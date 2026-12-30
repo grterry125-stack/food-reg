@@ -46,32 +46,50 @@ def pdf_text(data):
         return clean("\n".join(p.extract_text() or "" for p in pdf.pages[:2]))
 
 def page_files(url):
-    """RSS 沒附件清單時，從公告頁找連結文字含「總說明」的附件"""
+    """從公告頁找附件連結（PDF 或總說明）"""
     page = get(url).decode("utf-8", "replace")
     out = []
     for attrs, text in re.findall(r"<a\b([^>]*)>(.*?)</a>", page, re.S | re.I):
         h = re.search(r'href="([^"]+)"', attrs)
-        name = clean(text) + " " + clean(" ".join(re.findall(r'title="([^"]*)"', attrs)))
-        if h and "總說明" in name:
+        if not h:
+            continue
+        name = clean(text + " " + " ".join(re.findall(r'title="([^"]*)"', attrs)))
+        if "總說明" in name or re.search(r"pdf|getfile", name + " " + h.group(1), re.I):
             out.append((name, urllib.parse.urljoin(url, html.unescape(h.group(1)))))
     return out
 
+def rank(f):
+    """先讀總說明，再讀公告／令，對照表與附表放最後"""
+    n = f[0]
+    if "總說明" in n:
+        return 0
+    if re.search(r"對照表|附表|附件", n):
+        return 2
+    return 1
+
 def excerpt(link, desc, files):
-    cands = [f for f in files if "總說明" in f[0]]
-    try:
-        cands = cands or page_files(link)
-    except Exception as e:
-        print("  公告頁讀取失敗：", e)
-    for name, url in cands:
-        if ".odt" in (name + url).lower() or ".doc" in (name + url).lower():
-            continue
+    cands = list(files)
+    if not any("總說明" in n and ".pdf" in (n + u).lower() for n, u in cands):
         try:
-            data = get(urllib.parse.urljoin(link, url))
+            cands += page_files(link)
+        except Exception as e:
+            print("  公告頁讀取失敗：", e)
+    tried = set()
+    for name, url in sorted(cands, key=rank):
+        url = urllib.parse.urljoin(link, url)
+        if url in tried or re.search(r"\.(odt|docx?|xlsx?|zip)\b", name, re.I):
+            continue
+        if len(tried) >= 3:           # 每則最多下載 3 個附件
+            break
+        tried.add(url)
+        try:
+            data = get(url)
             if data[:4] != b"%PDF":
                 continue
             t = pdf_text(data)
             if len(t) >= 40:          # 掃描檔讀不到字，跳過
-                return t, "附件總說明"
+                return t, "PDF：" + (name[:40] or "附件")
+            print("  PDF 沒有可讀文字（可能是掃描檔）：", name[:40])
         except Exception as e:
             print("  附件讀取失敗：", e)
     d = clean(desc)
@@ -86,7 +104,7 @@ def main():
         for it in root.iter("item"):
             g = lambda t: (it.findtext(t) or "").strip()
             title, link = g("title"), re.sub(r"&utm_.*", "", g("link"))
-            if not link or link in old or not any(k.lower() in title.lower() for k in kw):
+            if not link or old.get(link, {}).get("v") == 2 or not any(k.lower() in title.lower() for k in kw):
                 continue
             if tried >= LIMIT:
                 break
@@ -94,7 +112,7 @@ def main():
             files = [(f.get("name") or "", f.get("url") or "") for f in it.iter("File")]
             text, src = excerpt(link, g("description"), files)
             if text:
-                old[link] = {"text": text[:SIZE] + ("…" if len(text) > SIZE else ""), "from": src}
+                old[link] = {"text": text[:SIZE] + ("…" if len(text) > SIZE else ""), "from": src, "v": 2}
                 added += 1
             print(" -", title[:40], "→", src or "沒有可節錄的文字")
     except Exception as e:
