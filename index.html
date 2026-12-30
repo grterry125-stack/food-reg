@@ -294,7 +294,9 @@ function cats(d){var T=grp(d).filter(function(x){return x.food}).map(function(x)
 var r=CATS.filter(function(c){return c[1].some(function(k){return T.some(function(t){return t.indexOf(k.toLowerCase())>=0})})}).map(function(c){return c[0]});return r.length?r:["其他"]}
 CATS.map(function(c){return c[0]}).concat("其他").forEach(function(n){var o=document.createElement("option");o.value=o.textContent=n;$("lc").appendChild(o)});
 var EXC={};
-function excLine(d){var x=grp(d).filter(function(x){return EXC[x.url]})[0];if(!x)return"";var e=EXC[x.url];
+function excLine(d){var g=grp(d),x=g.filter(function(x){return EXC[x.url]&&EXC[x.url].text})[0];
+if(!x){if(!g.some(function(x){return x.food}))return"";var w=g.map(function(x){return EXC[x.url]&&EXC[x.url].why}).filter(Boolean)[0];
+return'<p class="sub">尚無節錄：'+esc(w||"等待下次自動抓取")+'，請點來源看原文。</p>'}var e=EXC[x.url];
 return'<details style="margin:6px 0"><summary>看節錄（'+esc(e.from)+'）</summary><p class="sub">'+esc(e.text)+'</p><p class="sub">自動擷取的原文開頭，可能不完整，請以官方原文為準。</p></details>'}
 fetch("excerpts.json?t="+Date.now()).then(function(r){return r.ok?r.json():{}}).then(function(j){EXC=j;if(LIVE.length)lrender()}).catch(function(){});
 function csvText(){return"\ufeff"+[["發布日期","類型","標題","來源","單位","意見截止","食品相關","收藏","連結","法規性質"]].concat(LASTL.map(function(d){return[d.date,d.ty,d.title,grp(d).map(function(x){return x.sn}).join("、"),d.dept,d.dl,d.food?"是":"",any(d,STAR)?"★":"",d.url,cats(d).join("、")]})).map(function(r){return r.map(cell).join(",")}).join("\r\n")}
