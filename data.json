@@ -1,16 +1,16 @@
 {
  "src_ok": {
-  "moa": "2026-12-30 14:22",
-  "tpe": "2026-12-30 14:22",
-  "moenv": "2026-12-30 14:22",
-  "tcm": "2026-12-30 14:22",
-  "mojrss": "2026-12-30 14:22",
-  "ntpc": "2026-12-30 14:22",
-  "fda": "2026-12-30 14:22",
-  "moj": "2026-12-30 14:22",
-  "mof": "2026-12-30 14:22"
+  "moa": "2026-12-30 14:29",
+  "tpe": "2026-12-30 14:29",
+  "moenv": "2026-12-30 14:29",
+  "tcm": "2026-12-30 14:29",
+  "mojrss": "2026-12-30 14:29",
+  "ntpc": "2026-12-30 14:29",
+  "fda": "2026-12-30 14:29",
+  "moj": "2026-12-30 14:29",
+  "mof": "2026-12-30 14:29"
  },
- "updated": "2026-12-30 14:22",
+ "updated": "2026-12-30 14:29",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3089,6 +3089,20 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201231",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-30",
+   "dept": "全國法規資料庫",
+   "title": "修正證券交易稅條例條文",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201231",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201231",
+   "lk": 2
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10124",
@@ -7177,6 +7191,20 @@
    "url2": null,
    "nd": null,
    "lk": 0
+  },
+  {
+   "uid": "moj:https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201232",
+   "k": "moj",
+   "sn": "全國法規資料庫最新訊息",
+   "date": "2026-12-22",
+   "dept": "全國法規資料庫",
+   "title": "司法院令：修正「公務員懲戒案件閱卷規則」",
+   "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201232",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=201232",
+   "lk": 2
   },
   {
    "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10107",
