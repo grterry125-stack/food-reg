@@ -1,16 +1,16 @@
 {
  "src_ok": {
-  "moa": "2026-12-31 14:27",
-  "tpe": "2026-12-31 14:27",
-  "moenv": "2026-12-31 14:27",
-  "tcm": "2026-12-31 14:27",
+  "moa": "2026-12-31 22:38",
+  "tpe": "2026-12-31 22:38",
+  "moenv": "2026-12-31 22:38",
+  "tcm": "2026-12-31 22:38",
   "mojrss": "2026-12-31 14:27",
-  "ntpc": "2026-12-31 14:27",
-  "fda": "2026-12-31 14:27",
+  "ntpc": "2026-12-31 22:38",
+  "fda": "2026-12-31 22:38",
   "moj": "2026-12-31 14:27",
   "mof": "2026-12-31 05:31"
  },
- "updated": "2026-12-31 14:27",
+ "updated": "2026-12-31 22:38",
  "schema": 2,
  "moj_boiler": [
   "https://www.ey.gov.tw/Page/4F152FEBB9602003",
@@ -3018,7 +3018,7 @@
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195532",
   "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=195586"
  ],
- "moj_cooldown_until": "",
+ "moj_cooldown_until": "2027-01-01T02:38:23",
  "gazette_done": [
   "2026-11-17",
   "2026-11-18",
@@ -3048,6 +3048,76 @@
   "2026-12-22"
  ],
  "items": [
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10132",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-31",
+   "dept": "農業部",
+   "title": "修正「農業部農田水利署南投管理處農田水利事業區域」(如附件)，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10132",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10131",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-31",
+   "dept": "農業部",
+   "title": "修正「農業部農田水利署新竹管理處農田水利事業區域」(如附件)，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10131",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moa:https://www.moa.gov.tw/theme_data.php?theme=publication&id=10130",
+   "k": "moa",
+   "sn": "農業部公告",
+   "date": "2026-12-31",
+   "dept": "農業部",
+   "title": "修正「農業部農田水利署臺中管理處農田水利事業區域」(如附件)，並自即日生效",
+   "url": "https://www.moa.gov.tw/theme_data.php?theme=publication&id=10130",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "moenv:gazette-170512",
+   "k": "moenv",
+   "sn": "環境部主管法規",
+   "date": "2026-12-31",
+   "dept": "環境部",
+   "title": "環境部令：修正「鋼鐵業集塵灰高溫冶煉設施戴奧辛管制及排放標準」，名稱並修正為「鋼鐵業集塵灰高溫冶煉設施空氣污染物管制及排放標準」",
+   "url": "https://gazette.nat.gov.tw/egFront/detail.do?metaid=170512&log=detailLog",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
+  {
+   "uid": "tcm:88960",
+   "k": "tcm",
+   "sn": "中醫藥司公告訊息",
+   "date": "2026-12-31",
+   "dept": "衛生福利部・中醫藥司",
+   "title": "116年度「菲律賓藥用植物實地考察計畫」採購案招標公告",
+   "url": "https://dep.mohw.gov.tw/DOCMAP/cp-890-88960-108.html",
+   "dl": null,
+   "mc": "",
+   "url2": null,
+   "nd": null,
+   "lk": 0
+  },
   {
    "uid": "tpe:FL048198-115.12.30-修正",
    "k": "tpe",
