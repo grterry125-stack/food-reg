@@ -777,11 +777,11 @@
  "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=296845": {
   "text": "",
   "why": "網站的 robots.txt 不允許或讀不到",
-  "tries": 2
+  "tries": 3
  },
  "http://www.moj.gov.tw/umbraco/surface/Ini/CountAndRedirectUrl?nodeId=296861": {
   "text": "",
   "why": "網站的 robots.txt 不允許或讀不到",
-  "tries": 2
+  "tries": 3
  }
 }
